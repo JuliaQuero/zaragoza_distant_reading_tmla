@@ -1,0 +1,93 @@
+% File: lab-report.tex
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage[T1]{fontenc}
+
+\usepackage{amssymb} % AMS fonts
+\usepackage{amsmath}
+\usepackage{amsthm}
+
+\usepackage{../common/file-config}
+\usepackage{../common/colours}
+\usepackage{../common/listings-config}
+
+\usepackage{graphicx}
+% \graphicspath{{res/}}
+
+% Tables
+\usepackage{booktabs}
+\usepackage[table]{xcolor}
+\usepackage{multirow}
+
+% Algorithms
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\floatname{algorithm}{}
+\renewcommand{\thealgorithm}{}
+
+\usepackage{url}
+\usepackage[pdftex, colorlinks=true, citecolor=cyan, linkcolor=black, 
+urlcolor=black]{hyperref}
+
+\usepackage[backend=biber, style=numeric]{biblatex}
+\addbibresource{references.bib}
+
+\begin{document}
+    
+\begin{titlepage}
+	\centering
+    % \includegraphics[width=0.5\textwidth]{logo.pdf} \par \vspace{1cm}
+	{\scshape \LARGE Asignatura \par}
+	\vspace{1cm}
+	{\huge\bfseries Práctica... \par}
+	\vspace{2cm}
+	{\Large Author:} \par
+	Contact: \texttt{julia.queroperez01@icatt.it} \par % as feedback channel
+	\vspace{2cm}
+    \textbf{Version: }
+    \vfill
+    {\Large \today \par}
+\end{titlepage}
+
+% \clearemptydoublepage
+
+\thispagestyle{empty}
+\tableofcontents
+
+\newpage
+% \clearemptydoublepage
+
+\section{Purpose and scope} % Explicit
+
+\section{Key Definitions} % Operational (checkable on data)
+
+\section{General rules}
+
+\section{Tags}
+\subsection{First tag}
+Should include:
+\begin{itemize}
+		\item Definition
+		\item Positive example
+		\item Negative example
+\end{itemize}
+
+\section{Difficult decisions} % one chapter per each of these decisions
+% justification
+% Decision procedures: flow charts, questions, priority rules...
+% Edge cases: listed with reasons
+
+\newpage
+
+\thispagestyle{empty}
+\nocite{*}
+\printbibliography
+% should include authority lists, shared guidelines...
+
+%\newpage
+
+%\appendix
+
+\end{document}

@@ -1,0 +1,2368 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="14nzVq6PP45_-dq18AQLk_KE4rMXLIiL9">
+	<ex:extension>base64;Co4BCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAAGgIIAA</ex:extension>
+	<name>Mapa Rudorff zonas de combate</name>
+	<gx:CascadingStyle kml:id="__managed_style_01EDFF3F4D43F9BAB349_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6.11391</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_01EDFF3F4D43F9BAB349">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_01EDFF3F4D43F9BAB349_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_01EDFF3F4D43F9BAB349_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_033B8418B443F9BAB34B_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.73134</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_033B8418B443F9BAB34B_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.8209</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_015E7B72A243F9BAB34C_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.73134</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_015E7B72A243F9BAB34C_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.8209</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_015E7B72A243F9BAB34C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_015E7B72A243F9BAB34C_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_015E7B72A243F9BAB34C_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_085466191E43F9BAB346">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_085466191E43F9BAB346_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_085466191E43F9BAB346_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_085466191E43F9BAB346_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.8209</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_1B1F43A02943F9BAB348">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1B1F43A02943F9BAB348_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_1B1F43A02943F9BAB348_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_18DF32A18043F9BAB34C_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.73134</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_18DF32A18043F9BAB34C_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.8209</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1B1F43A02943F9BAB348_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.73134</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0CD57F5E2343F9BAB348_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.07594</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0CD57F5E2343F9BAB348">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0CD57F5E2343F9BAB348_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0CD57F5E2343F9BAB348_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_18DF32A18043F9BAB34C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_18DF32A18043F9BAB34C_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_18DF32A18043F9BAB34C_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_01EDFF3F4D43F9BAB349_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.07594</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_033B8418B443F9BAB34B">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_033B8418B443F9BAB34B_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_033B8418B443F9BAB34B_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_1B1F43A02943F9BAB348_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.8209</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_085466191E43F9BAB346_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.73134</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0CD57F5E2343F9BAB348_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6.11391</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<Placemark id="60D58631C2000001">
+		<name>Convento de San Ildefonso. Avda César Augusto 21</name>
+		<LookAt>
+			<longitude>-0.8851370582398899</longitude>
+			<latitude>41.65270195109433</latitude>
+			<altitude>208.8750942417741</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>564.2447498539696</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8851871802126821,41.65260395558377,208.6992440780484</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000002">
+		<name>Iglesia del Carmen Avda César Augusto 20</name>
+		<LookAt>
+			<longitude>-0.8864836949863331</longitude>
+			<latitude>41.65034382218443</latitude>
+			<altitude>210.1845948436024</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>472.4591849845456</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8859292557385301,41.65087616804013,210.184599238915</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000003">
+		<name>Convento de la Encarnación. Calle Albareda 10</name>
+		<LookAt>
+			<longitude>-0.8830632756126489</longitude>
+			<latitude>41.65060759252489</latitude>
+			<altitude>210.3634654952707</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1131.447981200618</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8870953212307142,41.65062840168083,210.1785967329784</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000004">
+		<name>Plaza del Carmen. Plaza del Carmen, 5</name>
+		<LookAt>
+			<longitude>-0.8843987600813208</longitude>
+			<latitude>41.65083812147851</latitude>
+			<altitude>210.3421016420862</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>171.0883352852579</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8845852076960581,41.65084928920948,210.2648332296831</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000005">
+		<name>Santa Rosa. Calle Azoque 33</name>
+		<LookAt>
+			<longitude>-0.8835404324311458</longitude>
+			<latitude>41.65172741701788</latitude>
+			<altitude>209.4118987841826</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>321.7674500334761</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8842585386212876,41.65146375546397,209.4569801684104</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000006">
+		<name>Convento de Santa Fe (Plaza de Salamero)</name>
+		<LookAt>
+			<longitude>-0.8824338259263254</longitude>
+			<latitude>41.65294910499602</latitude>
+			<altitude>208.5965470565342</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>578.3082218174968</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8838561638773934,41.6526943178952,206.5861461243587</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000007">
+		<name>Colegio de San Diego. Calle Cinco de Marzo, 6</name>
+		<LookAt>
+			<longitude>-0.8812266078790576</longitude>
+			<latitude>41.651439465991</latitude>
+			<altitude>237.9075990314485</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>619.4881870863901</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8825588057049616,41.65164241411863,208.8946603003586</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000008">
+		<name>Convento de San Francisco. Plaza de España 2.</name>
+		<LookAt>
+			<longitude>-0.8814179038397096</longitude>
+			<latitude>41.6522091528987</latitude>
+			<altitude>206.2148242798616</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>335.2257085225211</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8813860977868082,41.65237810850135,205.6589963776044</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000009">
+		<name>Convento de Capuchinos. Avda Hernán Cortés 33.</name>
+		<LookAt>
+			<longitude>-0.8897946954556002</longitude>
+			<latitude>41.64823173649351</latitude>
+			<altitude>237.7304474053427</altitude>
+			<heading>2.282889862584426</heading>
+			<tilt>9.911649580494434</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>615.4283524273342</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0CD57F5E2343F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8895997053948523,41.64842143350016,212.3422324857698</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C200000A">
+		<name>Convento de Jerusalén. Paseo de la Independencia, 21.</name>
+		<LookAt>
+			<longitude>-0.8820785000090359</longitude>
+			<latitude>41.65059770011293</latitude>
+			<altitude>240.9188684276048</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>599.3534820361674</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0CD57F5E2343F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8817680241424097,41.65101983130283,212.66148883114</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C200000B">
+		<name>Hospital Nuestra Señora de Gracia. Plaza de España, 5.</name>
+		<LookAt>
+			<longitude>-0.8800034153627423</longitude>
+			<latitude>41.65126010345306</latitude>
+			<altitude>225.7080161983836</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1458.761761228089</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0CD57F5E2343F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8807526869599591,41.65165925611167,207.2653777504501</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C200000C">
+		<name>Monasterio de Santa Engracia. Plaza de Santa Engracia.</name>
+		<LookAt>
+			<longitude>-0.8791408567168935</longitude>
+			<latitude>41.64903632321824</latitude>
+			<altitude>204.3062032781073</altitude>
+			<heading>0.8364393864413256</heading>
+			<tilt>2.725133371835582</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>758.6598902948754</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0CD57F5E2343F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8827397159689909,41.64911566170127,207.705971137175</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C200000D">
+		<name>Monasterio de Santa Catalina. Calle Arquitecto Magdalena 1.</name>
+		<LookAt>
+			<longitude>-0.8790983471032343</longitude>
+			<latitude>41.64981476115664</latitude>
+			<altitude>213.7750330993142</altitude>
+			<heading>0.8364393337244862</heading>
+			<tilt>2.725129318835575</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>749.1802985119284</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0CD57F5E2343F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8790039294403762,41.65030356359918,212.6852200347601</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C200000E">
+		<name>Casa Blanca del Coso. Calle Coso, 56.</name>
+		<LookAt>
+			<longitude>-0.8786501841519745</longitude>
+			<latitude>41.64996437862892</latitude>
+			<altitude>209.6105106222485</altitude>
+			<heading>0.8364427201609156</heading>
+			<tilt>2.725390126167828</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1359.235388079687</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0CD57F5E2343F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8800549518952538,41.65185112678311,216.655009174249</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C200000F">
+		<name>Palacio de Sástago. Calle Coso, 44.</name>
+		<LookAt>
+			<longitude>-0.8812696767443318</longitude>
+			<latitude>41.65266018368085</latitude>
+			<altitude>204.7787631776152</altitude>
+			<heading>0.8364365482702165</heading>
+			<tilt>2.724914792036893</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>247.379315729886</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0CD57F5E2343F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8819329217187333,41.65287509299873,204.4697089383934</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000010">
+		<name>Palacio de Fuentes. Calle Coso, 36.</name>
+		<LookAt>
+			<longitude>-0.8822538023844118</longitude>
+			<latitude>41.65330103607723</latitude>
+			<altitude>240.3038171401564</altitude>
+			<heading>0.8364372098868391</heading>
+			<tilt>2.724965755240861</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>366.5900299953501</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0CD57F5E2343F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8824840066388806,41.6531059245457,204.1576521206777</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000011">
+		<name>Jardín Botánico. Plaza de Los Sitios.</name>
+		<LookAt>
+			<longitude>-0.8789379682739973</longitude>
+			<latitude>41.64896767287907</latitude>
+			<altitude>205.2415211042741</altitude>
+			<heading>0.8364401711298004</heading>
+			<tilt>2.72519382095796</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>900.0587753810396</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0CD57F5E2343F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8785939399604703,41.64921709179522,204.0264368173153</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000012">
+		<name>Palacio de Aranda. Calle Coso, 84.</name>
+		<LookAt>
+			<longitude>-0.8776927398906909</longitude>
+			<latitude>41.65043447632501</latitude>
+			<altitude>220.6814576458778</altitude>
+			<heading>0.8364375774602396</heading>
+			<tilt>2.724994058347622</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>432.7943393858005</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0CD57F5E2343F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.878201548498927,41.65123031177594,205.123071105664</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000013">
+		<name>Convento de Santa Mónica. Calle Manuela Sancho, 62</name>
+		<LookAt>
+			<longitude>-0.8699371398056444</longitude>
+			<latitude>41.64991934678726</latitude>
+			<altitude>198.3507013093619</altitude>
+			<heading>16.52203127933316</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>354.4760954467711</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.870363702542627,41.65036320608078,203.2614553052753</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000014">
+		<name>Convento de San Agustín. Plaza de San Agustín, 1.</name>
+		<LookAt>
+			<longitude>-0.870898281800897</longitude>
+			<latitude>41.65025758267683</latitude>
+			<altitude>215.4485884586214</altitude>
+			<heading>16.5220035284708</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>881.3896826487326</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8707352186890138,41.65128169948436,209.219461788765</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000015">
+		<name>Puerta Quemada (Calle Heroísmo 62)</name>
+		<LookAt>
+			<longitude>-0.875184503499935</longitude>
+			<latitude>41.64936035835394</latitude>
+			<altitude>201.994146777249</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>458.786162859833</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8748885909398096,41.64938216494725,202.1917281486406</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000016">
+		<name>San MIguel. Plaza de San MIguel.</name>
+		<LookAt>
+			<longitude>-0.8755544887310873</longitude>
+			<latitude>41.64958181257032</latitude>
+			<altitude>204.2057011656329</altitude>
+			<heading>16.52041070296256</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>211.5817221171165</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8763645743435877,41.6496709835256,203.578034837385</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000017">
+		<name>Hospicio de la Cartuja de San José. Calle Dr Palomar, 7.</name>
+		<LookAt>
+			<longitude>-0.8727241119937434</longitude>
+			<latitude>41.65169544295945</latitude>
+			<altitude>223.3146712476461</altitude>
+			<heading>16.52288088388387</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>191.33673804914</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8727327564644327,41.6516037082425,202.0335553931061</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000019">
+		<name>Colegio de La Trinidad. Calle de la Trinidad (pares)</name>
+		<LookAt>
+			<longitude>-0.872162194843753</longitude>
+			<latitude>41.65274375959341</latitude>
+			<altitude>200.5276139306447</altitude>
+			<heading>16.52316663405284</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>217.6744871936171</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8725135054255884,41.65313977624092,200.7298782451666</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C200001A">
+		<name>Puerta del Sol. Calle Coso, 177.</name>
+		<LookAt>
+			<longitude>-0.8705475329366141</longitude>
+			<latitude>41.65332705295143</latitude>
+			<altitude>196.9551329005773</altitude>
+			<heading>16.52342650143168</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>727.7915462707462</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8718954671581947,41.65402128149951,218.6169926658067</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C200001B">
+		<name>Molino de aceite. Parque Bruil.</name>
+		<LookAt>
+			<longitude>-0.8677017842501067</longitude>
+			<latitude>41.65035448798393</latitude>
+			<altitude>201.1842866114139</altitude>
+			<heading>19.34534420238811</heading>
+			<tilt>0.5663869898043152</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>805.3036501264432</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8677276144948098,41.64997839023181,194.1378347977837</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C200001C">
+		<name>Plaza de la Magdalena.</name>
+		<LookAt>
+			<longitude>-0.8728232502256572</longitude>
+			<latitude>41.65201698575208</latitude>
+			<altitude>221.5874672844823</altitude>
+			<heading>19.34364336080197</heading>
+			<tilt>0.5663300303123218</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>164.4890701299482</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8733735704204315,41.65214560972051,202.3742785695764</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C200001D">
+		<name>Iglesia de la Magdalena. Plaza de la Magdalena.</name>
+		<LookAt>
+			<longitude>-0.8728232502256572</longitude>
+			<latitude>41.65201698575208</latitude>
+			<altitude>221.5874672844823</altitude>
+			<heading>19.34364336080197</heading>
+			<tilt>0.5663300303123218</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>164.4890701299482</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.873648858640641,41.65229602769899,202.7386434858874</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C200001E">
+		<name>Casa Baluarte. Calle de las Arcadas, 1.</name>
+		<LookAt>
+			<longitude>-0.8714013678497268</longitude>
+			<latitude>41.65267072873365</latitude>
+			<altitude>205.9286751108149</altitude>
+			<heading>19.34429224089179</heading>
+			<tilt>0.5663322164452264</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>189.1136238401486</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8719663069325512,41.65305073421677,215.7553053393684</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C200001F">
+		<name>Calle de la Parra. (Calle Comandante Repollés)</name>
+		<LookAt>
+			<longitude>-0.8766611754157705</longitude>
+			<latitude>41.65016367480888</latitude>
+			<altitude>210.250299955363</altitude>
+			<heading>19.344941598481</heading>
+			<tilt>0.5663228335183694</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>83.55954513664983</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8766561051910704,41.65016020760089,209.687539336627</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000020">
+		<name>Calle de Antón Trillo. Calle Condesa Bureta</name>
+		<LookAt>
+			<longitude>-0.8831735523724027</longitude>
+			<latitude>41.65533844824526</latitude>
+			<altitude>212.2078792263058</altitude>
+			<heading>19.34452796206533</heading>
+			<tilt>0.5663228310032822</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>83.53617632209534</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8831216939236275,41.65542168284482,211.8387515000599</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000021">
+		<name>Calle de la Hilarza (Calle de Casta Álvarez)</name>
+		<LookAt>
+			<longitude>-0.8836122769695343</longitude>
+			<latitude>41.65685389319749</latitude>
+			<altitude>216.0960458226472</altitude>
+			<heading>19.34473433333907</heading>
+			<tilt>0.5663297672740358</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>161.5952193730846</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1B1F43A02943F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8837966306949896,41.65691538062178,203.0915967730839</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="60D58631C2000022">
+		<name>Casa de los Duendes. Calle Tte col Valenzuela.</name>
+		<LookAt>
+			<longitude>-0.8817169614889042</longitude>
+			<latitude>41.6520131537275</latitude>
+			<altitude>236.477348772915</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>617.1605071378872</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0CD57F5E2343F9BAB348</styleUrl>
+		<Point>
+			<coordinates>-0.8833778775729317,41.65250427140067,206.1223946264704</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06AEF8F14C43F7ECCEBE">
+		<name>Puerta de Sancho (Calle Santa Lucía, n 17)</name>
+		<LookAt>
+			<longitude>-0.8924395939855012</longitude>
+			<latitude>41.65874866160887</latitude>
+			<altitude>199.6761078004608</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>290.2990147843229</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_18DF32A18043F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8925169379330478,41.6585982572453,199.7320419852462</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05E877A8FA43F814C5A0">
+		<name>Puerta del Portillo Conde Aranda</name>
+		<LookAt>
+			<longitude>-0.8910001192826056</longitude>
+			<latitude>41.65572518654046</latitude>
+			<altitude>206.6885393501294</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000059664</gx:fovy>
+			<range>680.9297779396002</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8934704451153785,41.65615681500612,206.9033775886949</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E6AABB92543F8195C14">
+		<name>Puente de Piedra</name>
+		<LookAt>
+			<longitude>-0.8756210386413898</longitude>
+			<latitude>41.65714201740556</latitude>
+			<altitude>190.1102667960469</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000059664</gx:fovy>
+			<range>151.6181204198801</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.87542629092071,41.65701248387165,206.4786838342508</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A347D853243F82F1794">
+		<name>Calle de la Imprenta (Calle Mateo Flandro)</name>
+		<LookAt>
+			<longitude>-0.8766508717935151</longitude>
+			<latitude>41.65039204241497</latitude>
+			<altitude>215.9008507990045</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000059664</gx:fovy>
+			<range>108.5886986100741</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8769833862967868,41.65036798164143,212.209069190343</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="034893695643F8319239">
+		<name>Calle del Coso</name>
+		<LookAt>
+			<longitude>-0.879165812845667</longitude>
+			<latitude>41.65148025547705</latitude>
+			<altitude>205.3939736101792</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000059664</gx:fovy>
+			<range>199.3020445555157</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8789044223975206,41.65145496938967,205.3176013817804</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03991449EB43F83BDFA3">
+		<name>Calle de la Albarderia</name>
+		<LookAt>
+			<longitude>-0.8837908748051748</longitude>
+			<latitude>41.65391171753611</latitude>
+			<altitude>203.5395410661593</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000059664</gx:fovy>
+			<range>219.6600194203711</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8837978259455681,41.65370310293779,225.2622570405422</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08EF36808B43F83FF9C1">
+		<name>Calle los Predicadores</name>
+		<LookAt>
+			<longitude>-0.8840860453004207</longitude>
+			<latitude>41.65734669499801</latitude>
+			<altitude>202.4755978975523</altitude>
+			<heading>7.52394690696938e-17</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>166.3655981069132</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8842466912800895,41.65734122526852,202.3146614976384</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06F61F1CA843F8414FAC">
+		<name>Escuelas Pías</name>
+		<LookAt>
+			<longitude>-0.8843607956272104</longitude>
+			<latitude>41.65432384129662</latitude>
+			<altitude>213.6972605811983</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>546.335882380663</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8846650206391227,41.65456323762123,207.0878758970111</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0CF80CDEE843F8427959">
+		<name>La Torre Nueva</name>
+		<LookAt>
+			<longitude>-0.8821403942440831</longitude>
+			<latitude>41.65480388042396</latitude>
+			<altitude>203.979159034423</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>193.6584613546074</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8820799742055407,41.65477462063305,206.4756906518516</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="083E5DEBD743F845CB79">
+		<name>Puerta del Angel (Calle D. Jaime)</name>
+		<LookAt>
+			<longitude>-0.8766302782316893</longitude>
+			<latitude>41.65588770484575</latitude>
+			<altitude>226.0055363763307</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>168.7040904055175</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8761495638026162,41.65578351170198,201.0103271903465</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0CDC43C46C43F85601B8">
+		<name>Las Tenerias</name>
+		<LookAt>
+			<longitude>-0.8695638833963837</longitude>
+			<latitude>41.65294320632542</latitude>
+			<altitude>210.8094954606696</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>91.72847844220087</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8703516166775283,41.65323790456456,207.1022839707039</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05C4E51A8C43F8595C4E">
+		<name>El Arrabal</name>
+		<LookAt>
+			<longitude>-0.8742780895973601</longitude>
+			<latitude>41.65900722810693</latitude>
+			<altitude>200.0467391423428</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>283.8968519339688</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8747795923890245,41.65950127341808,207.9571023246963</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C1B37DA1D43F85AFA34">
+		<name>La Universidad (Calle Universidad)</name>
+		<LookAt>
+			<longitude>-0.8733353820810408</longitude>
+			<latitude>41.65255928736127</latitude>
+			<altitude>202.6699202330859</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>130.7367837726815</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8731314704828641,41.65253984806376,213.2705736578932</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E99F99E3243F85DA206">
+		<name>Capilla de la Sangre, Convento de San Francisco (Sede DPZ)</name>
+		<LookAt>
+			<longitude>-0.8816244623541325</longitude>
+			<latitude>41.65232848501054</latitude>
+			<altitude>231.7414260755845</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>77.51436367163478</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8816884078056964,41.6523613766062,230.0854795875829</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0516C175A943F8639258">
+		<name>Calle de Las Arcadas</name>
+		<LookAt>
+			<longitude>-0.8720146784730043</longitude>
+			<latitude>41.6528119431465</latitude>
+			<altitude>217.1736438127729</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>120.7491737781675</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8717843080791732,41.65288934696029,214.1495195363277</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0118CA1D6B43F8652F98">
+		<name>Plaza de San Felipe</name>
+		<LookAt>
+			<longitude>-0.8816753750290085</longitude>
+			<latitude>41.6544353175594</latitude>
+			<altitude>217.4916570599121</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>447.7408315297362</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8822735920511671,41.65469927226661,204.3663898351485</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02801B915A43F87017E4">
+		<name>Calle de Torresecas</name>
+		<LookAt>
+			<longitude>-0.882686891798653</longitude>
+			<latitude>41.65386211580149</latitude>
+			<altitude>217.9190204114954</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>119.084407937753</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.88254211289163,41.65396974962495,213.3245982257813</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B3B5E4AEF43F874B250">
+		<name>Portales del Mercado</name>
+		<LookAt>
+			<longitude>-0.8827487403136625</longitude>
+			<latitude>41.65617332881443</latitude>
+			<altitude>214.1628330894814</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.9999811636201</gx:fovy>
+			<range>291.4994521879635</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.882979990799353,41.65632801438829,200.9886923994568</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03F52EEEAB43F8761B8B">
+		<name>Convento de Las Arrepentidaas</name>
+		<LookAt>
+			<longitude>-0.883328158998844</longitude>
+			<latitude>41.65237464041608</latitude>
+			<altitude>222.6710744223188</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>576.0725105832535</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.883978348433776,41.65205678995567,207.8433026417657</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06C337A67543F87867D8">
+		<name>Casa de los Gigantes (Palacio de Los Luna)</name>
+		<LookAt>
+			<longitude>-0.8837045966804102</longitude>
+			<latitude>41.65403190021487</latitude>
+			<altitude>225.6108741701023</altitude>
+			<heading>8.173319705851863e-05</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99999999999496</gx:fovy>
+			<range>603.6236765870127</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.8837998534696268,41.65402642542269,214.5772383437847</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00B046995E43F880E1EC">
+		<name>Hospital Civil</name>
+		<LookAt>
+			<longitude>-0.8869944196253032</longitude>
+			<latitude>41.65200965252446</latitude>
+			<altitude>230.4868979352916</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>239.5867518715386</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.886844199447766,41.65200641457935,223.2828619815204</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="030C92DCED43F88229B8">
+		<name>Cruz del Coso</name>
+		<LookAt>
+			<longitude>-0.8809144531024804</longitude>
+			<latitude>41.65255936913913</latitude>
+			<altitude>227.7627248096261</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>346.7366546461562</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8807986238001508,41.6523686459761,208.0151046759275</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="01BDB18D2643F8834C6E">
+		<name>Calle S. Gil (Don Jaime)</name>
+		<LookAt>
+			<longitude>-0.8802674748517969</longitude>
+			<latitude>41.65203005549976</latitude>
+			<altitude>205.8927572870043</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>368.6066202052461</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8798760992391885,41.6521511160287,214.9875074575887</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06C3E304AE43F88516A8">
+		<name>Arco Cineja (Calle de Los Martires)</name>
+		<LookAt>
+			<longitude>-0.8804437975874591</longitude>
+			<latitude>41.65239641855706</latitude>
+			<altitude>236.1342804644769</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>126.9598548914109</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8805706214576547,41.65237375811359,206.0752222504449</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04B272DDBC43F88829C9">
+		<name>Calle del Refugio</name>
+		<LookAt>
+			<longitude>-0.8776457258756099</longitude>
+			<latitude>41.65340623061086</latitude>
+			<altitude>204.3062331102127</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>386.5146301073764</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8777814612328139,41.65332002445002,204.3063299202612</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="038224DB2D43F8887068">
+		<name>Real Seminario de San Carlos</name>
+		<LookAt>
+			<longitude>-0.8755205070632777</longitude>
+			<latitude>41.65146768647472</latitude>
+			<altitude>224.2066270108091</altitude>
+			<heading>0.0001354812614508634</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>256.2239571783721</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.875899161110365,41.6514101274602,207.3846093083488</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="031D919E9043F88A53F0">
+		<name>Calle Quemada (o de la Puerta Quemada, calle del Heroísmo)</name>
+		<LookAt>
+			<longitude>-0.8737277088756523</longitude>
+			<latitude>41.65048325017835</latitude>
+			<altitude>210.0586575099503</altitude>
+			<heading>0.0001345689193459009</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>412.7033009327715</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.8741306228271251,41.6505836042762,205.4790182033636</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04FB142E9943F8907F31">
+		<name>Torre del Pino (Pza Aragón)</name>
+		<LookAt>
+			<longitude>-0.8840588416965212</longitude>
+			<latitude>41.64955137114197</latitude>
+			<altitude>242.7239291045133</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>850.0625612228762</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.8846236656449435,41.64839005646614,209.8572714813012</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04E7FC14B643F891D447">
+		<name>Convento de las Carmelitas Descalzas de San José</name>
+		<LookAt>
+			<longitude>-0.8847426102579825</longitude>
+			<latitude>41.6502417988147</latitude>
+			<altitude>210.4876294893497</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>520.3090143763984</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.8847198683984969,41.65013211592253,210.4936770320327</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B4FF8D13E43F893C6BF">
+		<name>Monasterio de Jesús</name>
+		<LookAt>
+			<longitude>-0.8717423487402098</longitude>
+			<latitude>41.65804263466067</latitude>
+			<altitude>198.0844750863977</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>1403.485504514974</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8695485040745776,41.65830365147114,213.4332122122727</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="068397C2D243F8947940">
+		<name>Templo del Pilar</name>
+		<LookAt>
+			<longitude>-0.8768831351524309</longitude>
+			<latitude>41.65635065086691</latitude>
+			<altitude>223.0101151249119</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>1378.559757901094</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.87847672680337,41.65680449582418,253.7598302129699</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05B79CD3E543F8968F93">
+		<name>Palacio de la Aljafería</name>
+		<LookAt>
+			<longitude>-0.8919156286074059</longitude>
+			<latitude>41.65618532240016</latitude>
+			<altitude>233.5029787854827</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1402.360649262846</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.8967413424573367,41.65627398539262,212.2402328024517</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A958637A943F89762CC">
+		<name>Callejón del Órgano</name>
+		<LookAt>
+			<longitude>-0.8739444308884381</longitude>
+			<latitude>41.65267220072597</latitude>
+			<altitude>212.8538436496321</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>144.1763147614438</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8740375344503482,41.65259694305156,212.4186127394689</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03FC6D7BC643F8992E41">
+		<name>Calle de las Urreas</name>
+		<LookAt>
+			<longitude>-0.8782973290835006</longitude>
+			<latitude>41.65085991096097</latitude>
+			<altitude>212.4167354020188</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005364</gx:fovy>
+			<range>525.235969382702</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8780364977319932,41.65064915082095,219.4445334256211</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="01CDE0F4B443F89AC65C">
+		<name>Catedral de La Seo</name>
+		<LookAt>
+			<longitude>-0.876246760757301</longitude>
+			<latitude>41.65481841068351</latitude>
+			<altitude>213.2388764007984</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>489.0055804570875</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8756598307778429,41.65472453793645,230.3553249182767</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0CE7F3A68E43F89B53AE">
+		<name>Calle de Sta Engracia (Pso Independencia)</name>
+		<LookAt>
+			<longitude>-0.88424061575053</longitude>
+			<latitude>41.6510005824801</latitude>
+			<altitude>208.6237652906507</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>907.8161324659595</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8821989429364374,41.65082178847297,208.0028691018291</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F0F1B26D143F8AF0268">
+		<name>Calle del Azoque</name>
+		<LookAt>
+			<longitude>-0.8841437361490689</longitude>
+			<latitude>41.65152640197606</latitude>
+			<altitude>210.48755899742</altitude>
+			<heading>359.9996180147579</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>649.5151378985611</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01EDFF3F4D43F9BAB349</styleUrl>
+		<Point>
+			<coordinates>-0.8842293007988045,41.6518499335522,207.5008871383922</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C9B29529F43F8B33D16">
+		<name>Collado de La Bernadona</name>
+		<LookAt>
+			<longitude>-0.9098772668572574</longitude>
+			<latitude>41.65498638110855</latitude>
+			<altitude>233.0007337144194</altitude>
+			<heading>-0.5488703564397402</heading>
+			<tilt>11.02923105146416</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1223.491049198929</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01EDFF3F4D43F9BAB349</styleUrl>
+		<Point>
+			<coordinates>-0.9125978016824754,41.65480974205391,222.8741710381526</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E94DE199D43F8C30458">
+		<name>Convento de las Facetas (Carmelitas Descalzas de Zaragoza)</name>
+		<LookAt>
+			<longitude>-0.8915426229738255</longitude>
+			<latitude>41.65821550538246</latitude>
+			<altitude>199.1959287136069</altitude>
+			<heading>-0.5488530892402933</heading>
+			<tilt>11.02720459829416</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>45.38917955582292</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01EDFF3F4D43F9BAB349</styleUrl>
+		<Point>
+			<coordinates>-0.8914987349661474,41.65820997314023,199.8351554283216</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06DD592FF743F8C70B5B">
+		<name>Convento de los Agustinos descalzos</name>
+		<LookAt>
+			<longitude>-0.892803207752827</longitude>
+			<latitude>41.65610284088101</latitude>
+			<altitude>207.3849958850727</altitude>
+			<heading>-1.463657499147768</heading>
+			<tilt>11.74452510202163</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>805.3186692108286</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01EDFF3F4D43F9BAB349</styleUrl>
+		<Point>
+			<coordinates>-0.8938542373610825,41.65501721944571,207.7060627087805</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0ED1EBD13F43F8D23FF0">
+		<name>Calle Palomar</name>
+		<LookAt>
+			<longitude>-0.8729855041259627</longitude>
+			<latitude>41.65159934016496</latitude>
+			<altitude>224.7723993792045</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>282.3717427184965</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8723779508380636,41.65139505421003,201.8335984083176</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07E261DB9943F8D3686C">
+		<name>Calle Pabostre</name>
+		<LookAt>
+			<longitude>-0.8717200582733475</longitude>
+			<latitude>41.64991630749865</latitude>
+			<altitude>204.1086099472781</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>473.118912172722</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8717697712262718,41.64986471563493,205.3367132392036</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="042ED507CB43F8D8001B">
+		<name>Convento de los Trinitarios</name>
+		<LookAt>
+			<longitude>-0.8893416456472614</longitude>
+			<latitude>41.65022591725769</latitude>
+			<altitude>246.1762015936198</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>349.0969686545577</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01EDFF3F4D43F9BAB349</styleUrl>
+		<Point>
+			<coordinates>-0.8901195189396505,41.65022477275613,210.6656443395668</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09695CDDD843F8DCE990">
+		<name>Calle Añón</name>
+		<LookAt>
+			<longitude>-0.8736859095427374</longitude>
+			<latitude>41.65059395723189</latitude>
+			<altitude>217.5525869213199</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>289.7841939473438</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8734397489509871,41.6506004335263,211.1451095113746</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04A0AB07C143F8E30029">
+		<name>Batería de los Mártires</name>
+		<LookAt>
+			<longitude>-0.8826982240707937</longitude>
+			<latitude>41.648261965805</latitude>
+			<altitude>206.7665944513361</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>989.283725428395</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01EDFF3F4D43F9BAB349</styleUrl>
+		<Point>
+			<coordinates>-0.8825135667226014,41.64845279289071,207.2523668457601</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D1F05EFA343F8E54100">
+		<name>Puente de Santa Engracia</name>
+		<LookAt>
+			<longitude>-0.8826311237131435</longitude>
+			<latitude>41.64781229757973</latitude>
+			<altitude>237.6818728255807</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1301.003616606613</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01EDFF3F4D43F9BAB349</styleUrl>
+		<Point>
+			<coordinates>-0.8846996843721866,41.64739356290989,220.6800379768922</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F7BA8F2A243F8E59890">
+		<name>Batería del PIlar</name>
+		<LookAt>
+			<longitude>-0.8826311237131435</longitude>
+			<latitude>41.64781229757973</latitude>
+			<altitude>237.6818728255807</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1301.003616606613</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01EDFF3F4D43F9BAB349</styleUrl>
+		<Point>
+			<coordinates>-0.8853484754967611,41.64619963391302,210.796719181075</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C0A10AEB743F8E69484">
+		<name>Puente de la Huerva</name>
+		<LookAt>
+			<longitude>-0.8777328155734532</longitude>
+			<latitude>41.649165858799</latitude>
+			<altitude>222.889242655506</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1750.404381447297</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01EDFF3F4D43F9BAB349</styleUrl>
+		<Point>
+			<coordinates>-0.8777678365028896,41.64741251151186,210.4919326969957</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="044D953A6E43F8E7B353">
+		<name>Calle de la Sombra</name>
+		<LookAt>
+			<longitude>-0.8832835186582499</longitude>
+			<latitude>41.65490144533664</latitude>
+			<altitude>223.446009682005</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>73.57418336927367</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8833912364956598,41.65489945315756,205.91369895535</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A3CBCFAA143F8E7BCD1">
+		<name>Puente de la Huerva (2)</name>
+		<LookAt>
+			<longitude>-0.8732756512590223</longitude>
+			<latitude>41.64967105103094</latitude>
+			<altitude>216.0419000193913</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1757.251600560558</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_01EDFF3F4D43F9BAB349</styleUrl>
+		<Point>
+			<coordinates>-0.8709371933179955,41.6481860103814,205.9351989585403</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09C65DD21E43F8ECEFC1">
+		<name>Colegio del Carmen o de San José</name>
+		<LookAt>
+			<longitude>-0.885313219258812</longitude>
+			<latitude>41.65013098039256</latitude>
+			<altitude>236.0179551616625</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>808.1029478667188</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.8864091244947514,41.64920388265557,215.8691176848168</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07B4D7C14543F8EDE88C">
+		<name>Calle Rufas</name>
+		<LookAt>
+			<longitude>-0.8772388510260476</longitude>
+			<latitude>41.6507443961973</latitude>
+			<altitude>237.4789820934309</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>292.6196719202198</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8773036876349294,41.65039244458176,204.2734122841887</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="095DE7E55E43F8F1F040">
+		<name>Puerta de San Ildefonso. La Triperia</name>
+		<LookAt>
+			<longitude>-0.8816433630132603</longitude>
+			<latitude>41.65756853524469</latitude>
+			<altitude>200.2036830182773</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>178.8084227904073</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.881699966124958,41.65756775209237,199.9347850436644</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08CD7B771F43F8F34094">
+		<name>Recinto de Torrero</name>
+		<LookAt>
+			<longitude>-0.8821239953851023</longitude>
+			<latitude>41.63357376977535</latitude>
+			<altitude>246.7493467982451</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1423.949470541702</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.8832459385948088,41.63424204344098,237.0559132112104</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0737559C5243F8F4289E">
+		<name>Puente de América</name>
+		<LookAt>
+			<longitude>-0.8849878707270564</longitude>
+			<latitude>41.63328507553212</latitude>
+			<altitude>237.9815212288714</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>332.5977164191136</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.884981263727479,41.63327223643775,237.9371499726759</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="028E80130E43F8F50918">
+		<name>Monte de Torrero</name>
+		<LookAt>
+			<longitude>-0.8839471953781708</longitude>
+			<latitude>41.63142339838799</latitude>
+			<altitude>239.2679808708141</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>3002.122872644104</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.8851659113757904,41.6287259261474,262.6020649654045</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0308A10AD443F8F593F8">
+		<name>Barranco de La Muerte</name>
+		<LookAt>
+			<longitude>-0.874088319360965</longitude>
+			<latitude>41.62459512299696</latitude>
+			<altitude>238.3401194993293</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1128.481341192964</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.8729332078258423,41.62322766187378,235.2016262260228</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="009A0DAB2B43F8FA7578">
+		<name>La Casa-Blanca</name>
+		<LookAt>
+			<longitude>-0.9089539568885363</longitude>
+			<latitude>41.62885321758157</latitude>
+			<altitude>259.3035230929819</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>603.4299582115636</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.9091983550597271,41.62902851473754,241.2423985714956</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00A52117D843F8FAEFCE">
+		<name>Calle de los Clavos</name>
+		<LookAt>
+			<longitude>-0.8741386338693447</longitude>
+			<latitude>41.65001400720823</latitude>
+			<altitude>220.7309442268278</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>169.5747916918663</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.8742012870305638,41.65011309999665,211.8881158723641</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A736F017A43F8FE7356">
+		<name>Frente Frances Barcelona Juslibol</name>
+		<LookAt>
+			<longitude>-0.8711024635499554</longitude>
+			<latitude>41.66494039416198</latitude>
+			<altitude>207.2284609118431</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>910.6947903064429</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.8802399981619335,41.66661424004086,198.1125886755346</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="031E25A1B643F900161F">
+		<name>Calle de San Pedro</name>
+		<LookAt>
+			<longitude>-0.8777879142931599</longitude>
+			<latitude>41.65371827798968</latitude>
+			<altitude>225.585702100405</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>370.1747934003288</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.8780513746573848,41.65370779442613,203.448475508706</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05B652F70143F90066EC">
+		<name>Calle de La Cuchillería</name>
+		<LookAt>
+			<longitude>-0.8766038497604578</longitude>
+			<latitude>41.65528297553936</latitude>
+			<altitude>201.3195139990991</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>596.6156049341953</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.8767294307729467,41.65523517587199,201.6679754282125</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02B0368EEC43F9021DC9">
+		<name>Plaza de la Seo</name>
+		<LookAt>
+			<longitude>-0.8765480906114798</longitude>
+			<latitude>41.65517892932054</latitude>
+			<altitude>216.8669241833641</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>235.8896698200624</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8762190768065092,41.65532014734819,201.0988788143265</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="004C8B872043F90269B9">
+		<name>Iglesia de San Juan de los Panetes</name>
+		<LookAt>
+			<longitude>-0.8814816068537334</longitude>
+			<latitude>41.65746446228709</latitude>
+			<altitude>201.358424139544</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>358.4478088730611</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8812160061259722,41.65733181543743,202.3965652969366</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="006E7B468343F9031F68">
+		<name>Arboleda de Macanaz</name>
+		<LookAt>
+			<longitude>-0.8793026934941328</longitude>
+			<latitude>41.65917211950098</latitude>
+			<altitude>195.0217782767624</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>941.3367818952247</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8800775253110504,41.65935948510827,194.4659715051084</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0189E4E59C43F904E458">
+		<name>Monasterio de Altabás.</name>
+		<LookAt>
+			<longitude>-0.8749419476858911</longitude>
+			<latitude>41.65881003194247</latitude>
+			<altitude>202.7518470487135</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>641.3473982393771</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8740826274182778,41.65923799025055,219.0043931705833</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0874C3B6B243F9068FF4">
+		<name>Convento de San Lázaro</name>
+		<LookAt>
+			<longitude>-0.8744947641008194</longitude>
+			<latitude>41.65857133776867</latitude>
+			<altitude>202.024452023149</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>529.7592169633572</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8741560112785662,41.65828680767729,202.3285950685508</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D99310B0043F90BC124">
+		<name>Camino de Juslibol</name>
+		<LookAt>
+			<longitude>-0.8744275788832101</longitude>
+			<latitude>41.66195151292421</latitude>
+			<altitude>197.7083564294768</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>2356.05897200061</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8761135259008335,41.66081720120949,209.9677129700089</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A3FD9004F43F9102561">
+		<name>Camino de Barcelona</name>
+		<LookAt>
+			<longitude>-0.871789876833351</longitude>
+			<latitude>41.66062516966317</latitude>
+			<altitude>198.0869895729985</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>2355.680342737469</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8696349681291038,41.65995491745944,226.5598076985156</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03174EEA9543F91773C9">
+		<name>Camino de La Muela</name>
+		<LookAt>
+			<longitude>-0.8995605830596465</longitude>
+			<latitude>41.65202843742256</latitude>
+			<altitude>209.1232524056359</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>821.995230081375</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8998316855623034,41.65224564618941,209.1243441025368</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F4E778DFF43F918CE68">
+		<name>Camino de Alagón</name>
+		<LookAt>
+			<longitude>-0.9014756871999174</longitude>
+			<latitude>41.65468082974267</latitude>
+			<altitude>210.5795861225119</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>2595.345805736433</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.9046191101666001,41.65505810916716,212.3629150881396</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02DAEF34E443F925B361">
+		<name>Calle de los Viejos</name>
+		<LookAt>
+			<longitude>-0.8741566827510039</longitude>
+			<latitude>41.650365692371</latitude>
+			<altitude>217.8503196218959</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>262.7761718069814</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.8737449628679173,41.65034603032807,216.1635343533507</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="027C37546A43F928D30F">
+		<name>Seminario conciliar de S Valero y S Braulio</name>
+		<LookAt>
+			<longitude>-0.8748942899346657</longitude>
+			<latitude>41.65147355478591</latitude>
+			<altitude>235.652798619425</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00025891444048</gx:fovy>
+			<range>629.0237295941915</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8748680597796876,41.65158301233312,219.1084398161823</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D7FDDFC0443F9336598">
+		<name>Calle de Pomar (Calle Tomás Castellano)</name>
+		<LookAt>
+			<longitude>-0.8828938478163362</longitude>
+			<latitude>41.64880755676609</latitude>
+			<altitude>219.4224915993624</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>238.8114843505537</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_033B8418B443F9BAB34B</styleUrl>
+		<Point>
+			<coordinates>-0.8832512069869214,41.64883035142798,210.0212647213775</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F0BFA6A1343F93C91D3">
+		<name>Fuerte de San José</name>
+		<LookAt>
+			<longitude>-0.8692745575857841</longitude>
+			<latitude>41.64874870324502</latitude>
+			<altitude>198.5758277976755</altitude>
+			<heading>7.034033735867157</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>724.0166570182191</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8689330750577295,41.64782593907669,201.2154381494986</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D167D4DFD43F93F5118">
+		<name>Casa de las Monas</name>
+		<LookAt>
+			<longitude>-0.8840806210978136</longitude>
+			<latitude>41.65449453638976</latitude>
+			<altitude>202.7355377724521</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>542.2129582961497</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8842061933249201,41.6542521817578,203.2036930538289</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D02083ECB43F9443E0C">
+		<name>Casa de González</name>
+		<LookAt>
+			<longitude>-0.8692541136998899</longitude>
+			<latitude>41.65242110727264</latitude>
+			<altitude>198.8517127971192</altitude>
+			<heading>7.035512941046536</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>455.315410066105</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8699048114745322,41.65261018917951,199.9792715965336</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00B6C36BFC43F94705D9">
+		<name>Iglesia de San Pablo</name>
+		<LookAt>
+			<longitude>-0.8845591610213011</longitude>
+			<latitude>41.65587792166027</latitude>
+			<altitude>211.1531030373212</altitude>
+			<heading>7.029679510606239</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>528.0494981689844</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.8865233506515346,41.65614391376242,202.8134003866953</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02232546B743F94CC3B8">
+		<name>Subida del Trenque (Calle Alfonso)</name>
+		<LookAt>
+			<longitude>-0.8819627632977811</longitude>
+			<latitude>41.65307805508668</latitude>
+			<altitude>221.692470536548</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>149.8537372574174</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8820312962790511,41.65311389974891,204.2728283045979</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D9883298843F94FC500">
+		<name>Batería Alta de Palafox</name>
+		<LookAt>
+			<longitude>-0.8720821425238201</longitude>
+			<latitude>41.64981162098162</latitude>
+			<altitude>217.1784991760792</altitude>
+			<heading>7.038177209533428</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>701.7758962245717</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_015E7B72A243F9BAB34C</styleUrl>
+		<Point>
+			<coordinates>-0.872159386984358,41.64946549830791,203.3182191983222</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0CC69B405643F954F45F">
+		<name>Palacio de los Urriés (Palacio de Fuenclara)</name>
+		<LookAt>
+			<longitude>-0.8821724445776202</longitude>
+			<latitude>41.65410171577722</latitude>
+			<altitude>216.7048560138042</altitude>
+			<heading>0.0002192702826861982</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>98.2693592247233</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8823465381841111,41.65413284302744,204.6189508063914</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08942FBF9F43F95A3A98">
+		<name>Huerta de Campo Real</name>
+		<LookAt>
+			<longitude>-0.8766719770474696</longitude>
+			<latitude>41.64963354260981</latitude>
+			<altitude>220.7940384069184</altitude>
+			<heading>0.0002189092944144093</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>887.7992159756832</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8775815888484007,41.64893236240695,203.7595317654146</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05DBB3A82943F9638064">
+		<name>Audiencia de Zaragoza</name>
+		<LookAt>
+			<longitude>-0.8757232736669551</longitude>
+			<latitude>41.65570776909687</latitude>
+			<altitude>222.0957587368022</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>257.4103026016019</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_085466191E43F9BAB346</styleUrl>
+		<Point>
+			<coordinates>-0.8759197657734807,41.65566478042471,206.3211501800818</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>

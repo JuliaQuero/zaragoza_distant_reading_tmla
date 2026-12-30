@@ -1,0 +1,7 @@
+tools/
+data/
+ref/
+src/preprocessing/epubsource/
+src/preprocessing/txtoutput/
+src/preprocessing/locdb/.venv/
+data_zaragoza/capitulos/

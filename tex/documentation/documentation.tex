@@ -1,0 +1,224 @@
+% File: lab-report.tex
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage[T1]{fontenc}
+
+\usepackage{amssymb} % AMS fonts
+\usepackage{amsmath}
+\usepackage{amsthm}
+
+\usepackage{../common/file-config}
+\usepackage{../common/colours}
+\usepackage{../common/listings-config}
+
+\usepackage{graphicx}
+% \graphicspath{{res/}}
+
+% Tables
+\usepackage{booktabs}
+\usepackage[table]{xcolor}
+\usepackage{multirow}
+
+% Algorithms
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\floatname{algorithm}{}
+\renewcommand{\thealgorithm}{}
+
+\usepackage{url}
+\usepackage[pdftex, colorlinks=true, citecolor=cyan, linkcolor=black, 
+urlcolor=black]{hyperref}
+
+\usepackage[backend=biber, style=numeric]{biblatex}
+\addbibresource{references.bib}
+
+\begin{document}
+    
+\begin{titlepage}
+	\centering
+    % \includegraphics[width=0.5\textwidth]{logo.pdf} \par \vspace{1cm}
+	{\scshape \LARGE Theory and Method of Linguistic Annotation \par}
+	\vspace{1cm}
+		{\huge\bfseries Documentation of subject project Annotation of characters and spatio-temporal events in Spanish language historical novels for the application of Distant Reading techniques. Case study: elaboration of maps, graphs and diagrams about \textit{Zaragoza}, by Benito Pérez Galdós. \par}
+	\vspace{2cm}
+	{\Large Author:} Julia Quero Pérez\par
+	Contact: \texttt{julia.queroperez01@icatt.it} \par % as feedback channel
+	\vspace{2cm}
+    \textbf{Version: }0
+    \vfill
+    {\Large \today \par}
+\end{titlepage}
+
+% \clearemptydoublepage
+
+\thispagestyle{empty}
+\tableofcontents
+
+\newpage
+% \clearemptydoublepage
+
+\section{Curation rationale}
+%Why these texts. Sampling method.
+The choice of the book Zaragoza stems from being one of the longest
+historical series of novels ... 
+
+Controlled space, easy to perform linking task for a first manual
+annotation project. Instances of every war/sitting situation
+interesting to historical (war) novels. 
+
+Whole book??? If I choose some chapters, still to decide on which ones
+(because I should be able to find examples of everything for the guidelines)
+
+\section{Texts description}
+Language variety -> historical novel / prose, fiction
+
+language (idioma) -> spanish, 
+
+period (written and/or pretended?). % TODO ask
+
+Speaker demographic % narrator ? % TODO ask, 1st person book
+
+author demographic. 
+
+\subsection{Text characteristics}
+Genre,  % TODO ask is there any else to specify?
+
+physical (medium, time, place) % TODO ask of the writing of the book
+
+audience. % TODO ask: general/young-adult audience?
+
+\section{Collection and processing of the texts}
+\subsection{Sources}
+sources, % ver cabecera output calibre
+acquisition date,
+Also rights, license, limitations
+
+\subsection{Preprocessing}
+%cleaning, normalization etc etc
+
+From epub to txt: Calibre tool 
+%https://calibre-ebook.com/download_linux
+% Gemini me dio el comando, buscar docu para citar
+% de todas formas está tb explicado en la conversación con Gemini
+
+\begin{verbatim}
+ebook-convert "libro.epub" "libro.txt" --txt-output-formatting=plain --max-line-length=0 --sr1-search='<sup[^>]*>.*?</sup>' --sr1-replace=''
+\end{verbatim}
+
+\item Abrir como texto plano, 1 frase en cada línea (párrafos en vdd).
+% TODO: verbatim every vim command used for this steps :D 
+\begin{enumerate}
+		\item Manually delete additional editorial content before and
+				after the main text.
+%		\item 
+%Create a Python script with regular expressions to find every possible 
+%person title in the text (every last word before a full stop that starts
+%with a capital letter) and manualy curate the complete list of titles and
+%				abbreviations -> use that of RAE, it is enough.
+%% https://www.rae.es/buen-uso-espa%C3%B1ol/lista-de-abreviaturas
+		\item Get rid of carriage return, tabs and other spacing characters
+				except for regular spaces and line returns.
+				\begin{verbatim}
+$ sed -e "s/[[:space:]]\+/ /g" \
+txtoutput/zaragoza.txt > txtoutput/zaragoza_no_trail.txt
+				\end{verbatim}
+% https://serverfault.com/questions/431167/sed-replace-all-tabs-and-spaces-with-a-single-space
+				%%
+				%%
+				%%
+				%%
+				% cosas que no hicimos al final
+		%\item Add 1 space before and after each punctuation mark, putting
+		%		... together and keeping abbreviation dots next to the word.
+		%\item Add a line return after every full stop that has a space before  and after it.
+				%% %% %% %% 
+				% opcional:
+		\item Apply \texttt{separar\_capitulos.py} script to separate the
+				book in its chapters.
+				\begin{itemize}
+		\item Trim additional consecutive and at beginning and end of line 
+				regular spaces.
+		\item Trim line returns until the maximum number of consecutive line returns is 2.
+				% por capítulos sí que quiero separar:
+		\item Separate the document in chapters using regular expressions to identify roman numbers inside the - characters.
+				\end{itemize}
+\end{enumerate}
+
+We will open each chapter of the book as a different chapter to improve
+the organization of the workload, using the option "plain text with 1
+sentence in each line" so that we will consider a whole paragraph a 
+sentence in terms of INCEpTION processing and restriction setting, 
+because labels may span across whole paragraphs, as we are
+considering broad topics to label.
+
+Previous to the annotation work, more data had to be found and
+loaded in the INCEpTION tool:
+\begin{itemize}
+		\item Knowledge Bases for entity linking.
+				\begin{itemize}
+						\item For the spatial grounding we opt for following 
+								Zaragoza's town hall's open link data portal's
+								callejero database, designating a street
+								name and number for each historical location
+								in order to obtain a geospatial localization.
+								We ... explain what dad did % TODO
+						\item For person grounding, we use Wikidata's already
+								integrated content in INCEpTION for 
+								historical characters and manually create a
+								fictional character database after a close
+								reading of the book. 
+								% TODO lo que hizo mamá
+						\item For events, we use... 
+				\end{itemize}
+		\item Temporal grounding of each chapter. As the temporal discourse
+				flows across chapters, we additionally mark the chapter
+				number of each document with the date in which the main
+				narrated events take place. The dates have been manually
+				obtained with a close reading of the book and contrasted
+				with Pilar Esterán's tepmoralization.% TODO ref
+\end{itemize}
+
+\subsection{Annotation}
+annotator demographic.
+
+Native speakers of Spanish, have read some Spanish 19th century
+novels, like La Regenta and some of the episodios nacionales.
+
+method % TODO write hehe
+
+
+\subsection{Tools}
+INCEpTION % very probably
+
+\subsection{Versions}
+\begin{table}
+		\centering
+		\begin{tabular}{|l|l|l|l|}
+				\hline
+				Doc v & Guidelines v & Data v & Comments \\
+				\hline
+				NA & 0 & callejero, wikidata, personajes.ttl & We realized Wikidata was not enough.
+				\hline
+				NA & 0.1 & callejero, personajes\_zgz.ttl & We changed TIMEX substituting T\_mod for T\_despues\_de and added extern to L\_type tagset. \\
+				\hline
+				NA & 0.2 & lugares.ttl, personajes\_zgz.ttl & Due to the unreliable availability of geolocalization of callejero DB objects we made our own DB with only places inside the city in the
+				book. We got rid of T\_despues\_de and L\_type because they made things too complicated. We will stick to mapping things and basing out guidelines on that.\\
+				\hline
+				NA & 0.3 & lugares.tll, personajes\_zgz.ttl & Change span selection according to other standards. \\
+				\hline
+		\end{tabular}
+		\caption{Versions of documentation, guidelines and data with some comments.}
+		\label{tab:versions}
+\newpage
+
+\thispagestyle{empty}
+\nocite{*}
+\printbibliography
+
+%\newpage
+
+%\appendix
+
+\end{document}

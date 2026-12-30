@@ -1,0 +1,958 @@
+@prefix : <http://ejemplo.org/zaragoza/personajes#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix wd:  <http://www.wikidata.org/entity/> .
+
+# --- CLASES ---
+:Personaje a rdfs:Class ;
+    rdfs:label "Personaje"@es .
+
+:Individuo a rdfs:Class ;
+	rdfs:subClassOf :Personaje ;
+	rdfs:label "Individuo"@es .
+
+:Generico a rdfs:Class ;
+	rdfs:subClassOf :Personaje ;
+	rdfs:label "Genérico"@es .
+
+:Grupo a rdfs:Class ;
+	rdfs:subClassOf :Personaje ;
+	rdfs:label "Grupo"@es .
+
+:Artilleria a rdfs:Class ;
+	rdfs:subClassOf :Personaje ;
+	rdfs:label "Artillería"@es .
+
+:Afiliacion a rdfs:Class ;
+    rdfs:label "Afiliación"@es .
+
+:Espanol a rdfs:Class ;
+    rdfs:subClassOf :Afiliacion ;
+    rdfs:label "Español"@es .
+
+:Frances a rdfs:Class ;
+    rdfs:subClassOf :Afiliacion ;
+    rdfs:label "Francés"@es .
+
+:Veracidad a rdfs:Class ;
+	rdfs:label "Veracidad"@es .
+
+:Historico a rdfs:Class ;
+	rdfs:subClassOf :Veracidad ;
+	rdfs:label "Histórico"@es .
+
+:Ficticio a rdfs:Class ;
+	rdfs:subClassOf :Veracidad ;
+	rdfs:label "Ficticio"@es .
+
+# --- PROPIEDADES ---
+:tieneAfiliacion a rdf:Property ;
+    rdfs:label "Afiliación"@es ;
+    rdfs:domain :Personaje ;
+    rdfs:range :Afiliacion .
+
+:tieneVeracidad a rdf:Property ;
+    rdfs:label "Veracidad"@es ;
+    rdfs:domain :Personaje ;
+    rdfs:range :Veracidad .
+
+# --- INSTANCIAS (PERSONAJES) ---
+:Gabriel_Araceli a :Individuo ;
+    rdfs:label "Gabriel Araceli"@es ;
+	skos:altLabel "Gabriel"@es, "Araceli"@es, "Gabrielillo"@es, "Señor de Araceli"@es, "Sr. de Araceli"@es ;
+	owl:sameAs wd:Q50809724 ;
+	:tieneVeracidad :Ficticio ;
+    :tieneAfiliacion :Espanol .
+
+:Andresillo_Marijuan a :Individuo ;
+	rdfs:label "Andresillo Marijuán"@es ;
+	skos:altLabel "Andres Marijuan"@es, "Andrés Marijuán"@es ;
+	:tieneVeracidad :Ficticio ;
+    :tieneAfiliacion :Espanol .
+
+:Don_Roque a :Individuo ;
+	rdfs:label "D. Roque"@es ;
+	skos:altLabel "Roque"@es, "Don Roque"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Jose_Montoria a :Individuo ;
+	rdfs:label "José Montoria"@es ;
+	skos:altLabel "Jose Montoria"@es, "Jose"@es, "Montoria"@es, "Administrador de bienes del común"@es, "Administrador de bienes del comun"@es, "Presidente de la Junta de Abastos"@es, "Presidente junta abastos"@es, "Contratista de arbitrios"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Sursum_Corda a :Individuo ;
+	rdfs:label "Sursum Corda"@es ;
+	skos:altLabel "Pepe Pallejas"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Esteban_Lopez a :Individuo ;
+	rdfs:label "Esteban López"@es ;
+	skos:altLabel "soldado de la 10"@es, "soldado de la décima"@es, "soldado de la decima"@es, "Esteban"@es, "López"@es, "Lopez"@es, "Esteban Lopez"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Sitiadores a :Grupo ;
+	rdfs:label "Sitiadores"@es ;
+	skos:altLabel "Franceses"@es, "Gabachos"@es, "enemigo"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Frances .
+
+:Agustina_Aragon a :Individuo ;
+	rdfs:label "Agustina Aragón"@es ;
+	skos:altLabel "Agustina"@es, "Agustina Zaragoza"@es, "Agustina de Aragón"@es, "Agustina Aragon"@es, "Agustina de Aragon"@es, "La Artillera"@es ;
+	owl:sameAs wd:Q718272 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Andres_Gurpide a :Individuo ;
+	rdfs:label "D. Andrés Gurpide"@es ;
+	skos:altLabel "D. Andrés Guspide"@es, "Gurpide"@es, "Andrés Guspide"@es, "Andres Guspide"@es, "Andres"@es, "Andrés"@es, "Guspide"@es, "D. Andrés"@es, "D. Andres"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Francisco_Quilez a :Individuo ;
+	rdfs:label "Francisco Quílez"@es ;
+	skos:altLabel "Francisco Quilez"@es, "Francisco"@es, "Quilez"@es, "Quílez"@es, "sargento primero"@es, "sargento primero de la primera compañía del primer batallón de fusileros"@es, "sargento primero de la primera compañia del primer batallon de fusileros"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Miguel_Gila a :Individuo ;
+	rdfs:label "Miguel Gila"@es ;
+	skos:altLabel "subteniente"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Felipe_San_Clemente_Romeu a :Individuo ;
+	rdfs:label "Felipe San Clemente y Romeu"@es ;
+	skos:altLabel "natural de Barbastro"@es, "comerciante"@es, "vecino"@es, "individuo de las dos Juntas Supremas de Aragón"@es, "Junta Suprema de Aragon"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Miguel_Salamero a :Individuo ;
+	rdfs:label "Miguel Salamero Buesa"@es ;
+	skos:altLabel "fabricante de ropas de seda"@es ;
+	owl:sameAs wd:Q13049602 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Mariano_Cerezo a :Individuo ;
+	rdfs:label "Mariano Cerezo"@es ;
+	skos:altLabel "Mariano Cereso"@es ;
+	owl:sameAs wd:Q54469583 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Antonio_Quadros a :Individuo ;
+	rdfs:label "Antonio Quadros"@es ;
+	skos:altLabel "Antonio María de Quadros y Alonso"@es, "D. Antonio Quadros"@es ;
+	owl:sameAs wd:Q130215081 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Jose_Ruiz a :Individuo ;
+	rdfs:label "José Ruiz"@es ;
+	skos:altLabel "Jose Ruiz"@es, "Pepe Ruiz"@es, "Pepillo Ruiz"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Santiago_Sas a :Individuo ;
+	rdfs:label "Santiago Sas y Casayau"@es ;
+	skos:altLabel "D. Santiago Sas"@es, "Don Santiago Sas"@es ;
+	owl:sameAs wd:Q9074296 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Lorenzo_Calvo a :Individuo ;
+	rdfs:label "Lorenzo Calvo"@es ;
+	skos:altLabel "D. Lorenzo Calvo"@es, "Lorenzo Calvo de Rozas"@es ;
+	owl:sameAs wd:Q5978985 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Marcos_Simono a :Individuo ;
+	rdfs:label "Marcos Simonó"@es ;
+	skos:altLabel "Marcos María de Simonó"@es, "Marcos Maria de Simono"@es ;
+	owl:sameAs wd:Q130215449 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Mariano_Renovales a :Individuo ;
+	rdfs:label "Mariano Renovales"@es ;
+	owl:sameAs wd:Q5997917 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Martin_Abanto a :Individuo ;
+	rdfs:label "Martín Abanto"@es ;
+	skos:altLabel "Martín Albantos"@es, "Martin Albantos"@es, "albéitar"@es, "albeitar"@es ;
+	owl:sameAs wd:Q99519506 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Vicente_Code a :Individuo ;
+	rdfs:label "Vicente Codé"@es ;
+	skos:altLabel "Vicente Code"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Vicente_Marraco a :Individuo ;
+	rdfs:label "Vicente Marraco"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Condesa_Bureta a :Individuo ;
+	rdfs:label "Condesa de Bureta"@es ;
+	skos:altLabel "María de la Consolación Azlor y Villavicencio"@es, "Maria Consolacion"@es ;
+	owl:sameAs wd:Q5782528 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Virgen_Pilar a :Individuo ;
+	rdfs:label "Nuestra Señora del Pilar"@es ;
+	skos:altLabel "Virgen del Pilar"@es, "Pilarica"@es, "madre, ama y reina de los zaragozanos"@es, "la señora del Pilar"@es ;
+	owl:sameAs wd:Q1479965 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Palafox a :Individuo ;
+	rdfs:label "Palafox"@es ;
+	skos:altLabel "José Rebolledo de Palafox"@es, "excelentísimo sr. José"@es, "Jose Palafox"@es, "Duque de Zaragoza"@es ;
+	owl:sameAs wd:Q332481 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Antonio_Laste a :Individuo ;
+	rdfs:label "Antonio Laste"@es;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Hilario_Lafuente a :Individuo ;
+	rdfs:label "Hilario Lafuente"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Francisco_Ipas a :Individuo ;
+	rdfs:label "Francisco Ipas"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Jefes_Facultativos a :Grupo ;
+	rdfs:label "jefes facultativos"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Leocadia_Sarriera a :Individuo ;
+	rdfs:label "Leocadia Sarriera"@es ;
+	skos:altLabel "Leocadia de Montoria"@es, "madre familia Montoria"@es, "esposa José Montoria"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Primogenito_Montoria a :Individuo ;
+	rdfs:label "Manuel de Montoria"@es ;
+	skos:altLabel "vástago mayor"@es, "primogénito"@es, "primogenito"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Senora_Manuel_Montoria a :Individuo ;
+	rdfs:label "Esposa de Manuel de Montoria"@es ;
+	skos:altLabel "Señora de Manuel de Montoria"@es, "Viuda de Manuel Montoria"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+	
+:Hijo_Manuel_Montoria a :Individuo ;
+	rdfs:label "Nieto Montoria"@es ;
+	skos:altLabel "Hijo de Manuel de Montoria"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+	
+:Hija_Montoria a :Individuo ;
+	rdfs:label "Hembra Montoria"@es ;
+	skos:altLabel "vástago hembra"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+	
+:Agustin_Montoria a :Individuo ;
+	rdfs:label "Agustín Montoria"@es ;
+	skos:altLabel "Agustin Montoria"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+	
+:Agustin_Arcediano a :Individuo ;
+	rdfs:label "tío Agustín"@es ;
+	skos:altLabel "tio Agustin"@es, "Agustín Arcediano de la Seo"@es ;
+	rdfs:comment "el tío de Agustín Montoria, es obispo de la Seo"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+		
+# --- Generales franceses al mando del sitio --- 
+:Moncey a :Individuo ;
+	rdfs:label "Moncey"@es ;
+	skos:altLabel "Bon Adrien Jeannot de Moncey"@es, "Bon-Adrien"@es ;
+	owl:sameAs wd:Q350662 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Frances .
+
+:Junot a :Individuo ;
+	rdfs:label "Junot"@es ;
+	skos:altLabel "mariscal Junot duque de Abrantes"@es, "Duque de Abrantes"@es, "Jean-Andoch Junot"@es, "Jean-Andoche Junot"@es, "Jean Andoche Junot"@es ;
+	owl:sameAs wd:Q353907 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Frances .
+
+:Lefebvre a :Individuo ;
+	rdfs:label "Lefebvre Desnouettes"@es ;
+	skos:altLabel "Charles Lefebvre-Desnouettes"@es ;
+	owl:sameAs wd:Q2362056 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Frances .
+# ---------
+
+:Jeronimo_Candiola a :Individuo ;
+	rdfs:label "Jerónimo Candiola"@es ;
+	skos:altLabel "Jeronimo Candiola"@es, "tío Candiola"@es, "tio Candiola"@es, "insolente judío"@es, "judio"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Padre_Rincon a :Individuo ;
+	rdfs:label "Padre Rincón"@es ;
+	skos:altLabel "Padre Rincon"@es ;
+	rdfs:comment "Hermano de la madre de María Candiola"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Horacio a :Individuo ;
+	rdfs:label "Horacio"@es;
+	owl:sameAs wd:Q6197 .
+
+:Virgilio a :Individuo ;
+	rdfs:label "Virgilio"@es;
+	owl:sameAs wd:Q1398 .
+
+:Maria_Rincon a :Individuo ;
+	rdfs:label "María Rincón"@es ;
+	skos:altLabel "Maria Rincon"@es, "Doña María del Rincón"@es, "Maria del Rincon"@es ;
+	rdfs:comment "Madre de María Candiola"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Maria_Candiola a :Individuo ;
+    rdfs:label "María Candiola"@es ;
+	skos:altLabel "Mariquilla"@es, "La Candiola"@es, "María"@es, "Maria"@es, "Candiola"@es, "Maria Candiola"@es ;
+	:tieneVeracidad :Ficticio ;
+    :tieneAfiliacion :Espanol .
+
+:Guedita a :Individuo ;
+	rdfs:label "Guedita"@es ;
+	skos:altLabel "Tía Guedita"@es, "Tia Guedita"@es, "criada de Candiola"@es ;
+	:tieneVeracidad :Ficticio ;
+    :tieneAfiliacion :Espanol .
+
+:Juan_Pirli a :Individuo ;
+	rdfs:label "Juan Pirli"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+	
+:Tio_Garces a :Individuo ;
+	rdfs:label "Tío Garcés"@es ;
+	skos:altLabel "Tio Garces"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+	
+:Boggiero a :Individuo ;	
+	rdfs:label "Basilio Boggiero Spotorno"@es ;
+	skos:altLabel "Padre Boggiero"@es, "Padre Basilio Boggiero"@es ;
+	owl:sameAs wd:Q8243562 ;
+	:tieneVeracidad :Historico ;
+    :tieneAfiliacion :Espanol .
+
+:Felipe_Saint_March a :Individuo ;
+	rdfs:label "Felipe Saint-March"@es ;
+	skos:altLabel "Felipe Augusto de Saint-March"@es, "Saint-Marcq"@es, "Felipe de Saint Marc"@es, "Felipe de Saint Marco"@es ;
+	owl:sameAs wd:Q3323927 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:O_Neille a :Individuo ;
+	rdfs:label "O'Neille"@es ;
+	skos:altLabel "Juan O'Neille y Varela"@es, "O'Neylle"@es ;
+	owl:sameAs wd:Q6300621 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Voluntarios_Borbon a :Grupo ;
+	rdfs:label "Voluntarios de Borbón"@es ;
+	skos:altLabel "Voluntarios de Borbon"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Voluntarios_Castilla a :Grupo ;
+	rdfs:label "Voluntarios de Castilla"@es ;
+	owl:sameAs wd:Q5680879 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Voluntarios_Campo_Segorbino a :Grupo ;
+	rdfs:label "Voluntarios del Campo Segorbino"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Voluntarios_Alicante a :Grupo ;
+	rdfs:label "Voluntarios de Alicante"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Voluntarios_Soria a :Grupo ;
+	rdfs:label "Voluntarios de Soria"@es ;
+	skos:altLabel "Voluntarios del provincial de Soria"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Cazadores_F7 a :Grupo ;
+	rdfs:label "Cazadores de Fernando VII"@es ;
+	skos:altLabel "Cazadores de Fernando séptimo"@es, "Cazadores de Fernando septimo"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Regimiento_Murcia a :Grupo ;
+	rdfs:label "Regimiento de Murcia"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Voluntarios_Huesca a :Grupo ;
+	rdfs:label "Voluntarios de Huesca"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Voluntarios_Catalunya a :Grupo ;
+	rdfs:label "Voluntarios de Cataluña"@es ;
+	skos:altLabel "Voluntarios de Catalunya"@es, "Catalugna"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Regimiento_Suizo a :Grupo ;
+	rdfs:label "Regimiento Suizo de Aragón"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Cazadores_Orihuela a :Grupo ;
+	rdfs:label "Cazadores voluntarios de Orihuela"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Cazadores_Valencia a :Grupo ;
+	rdfs:label "Cazadores voluntarios de Valencia"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Cazadores_Olivenza a :Grupo ; 
+	rdfs:label "Cazadores de Olivenza"@es ;
+	skos:altLabel "Regimiento de Caballería Olivenza primero de Cazadores"@es,
+"Escuadrón de caballería de Olivenza"@es, "Escuadron de caballeria Olivenza"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Guardias_Walonas a :Grupo ;
+	rdfs:label "Guardias Walonas"@es ;
+	skos:altLabel "Guardias Valonas"@es ;
+	owl:sameAs wd:Q2086101 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Caballeria_Numancia a :Grupo ;
+	rdfs:label "Escuadrón de caballería de Numancia"@es ;
+	skos:altLabel "escuadron de caballeria de Numancia"@es, "Grupo de Caballería Acorazado Ruedas II/11 Numancia"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Granaderos_Palafox a :Grupo ;
+	rdfs:label "Granaderos de Palafox"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Voluntarios_Zaragozanos a :Grupo ;
+	rdfs:label "Voluntarios de Zaragoza"@es ;
+	rdfs:comment "En general cuando se nombre grupo de voluntarios zaragozanos"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Voluntarios_San_Pedro a :Grupo ;
+	rdfs:label "Voluntarios de las Peñas de San Pedro"@es ;
+	skos:altLabel "Batallón de Araceli"@es, "Batallon Araceli"@es ;
+	rdfs:comment "Batallón al que primero ingresa Araceli en el capítulo 4."@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Capitan_San_Pedro a :Individuo ;
+	rdfs:label "Capitán de los voluntarios de las Peñas de San Pedro"@es ;
+	skos:altLabel "los jefes"@es ;
+	rdfs:comment "Salían distintos comandantes para varios cuerpos según el día. No sale en Ibieca el nombre del capitán de los voluntarios en particular."@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Jefes_Extremadura a :Grupo ;
+	rdfs:label "los jefes del batallón de Extremadura"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Batallon_Extremadura a :Grupo ;
+	rdfs:label "Batallón de Extremadura"@es ;
+	skos:altLabel "Batallon de Extremadura"@es ;
+	rdfs:comment "Batallón al que forma parte Araceli del cap 23 en adelante tras los Agustinos"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Defensores a :Generico ;
+	rdfs:label "Defensores"@es ;
+	skos:altLabel "Compañías de varios regimientos"@es, "Compañias de varios regimientos"@es ;
+	rdfs:comment "Cuando no especifica el batallón pero son fuerzas españolas"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Soldados_Resguardo a :Grupo ;
+	rdfs:label "Soldados del resguardo"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Ingenieros_Zgz a :Grupo ;
+	rdfs:label "Ingenieros zaragozanos"@es ;
+	skos:altLabel "Ingenieros de Zaragoza"@es, "Ingenieros"@es, "Ingenieros aliados"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Ingenieros_Franc a :Grupo ;
+	rdfs:label "Ingenieros franceses"@es ;
+	skos:altLabel "Cuadrilla de ingenieros franceses"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Frances .
+	
+:Jose_Manso a :Individuo ;
+	rdfs:label "José Manso"@es ;
+	skos:altLabel "José Manso Ginabreda y Solá"@es, "Jose Manso Ginabreda y Sola"@es, "Josep Manso Ginabreda i Solà"@ca ;
+	owl:sameAs wd:Q21480738 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Adriano_Walker a :Individuo ;
+	rdfs:label "Adriano Walker"@es ;
+	skos:altLabel "Adriano Walquer"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Pedro_Villacampa a :Individuo ;
+	rdfs:label "Pedro Villacampa y Periel"@es ;
+	owl:sameAs wd:Q3898720 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+# --- Otros voluntarios de Huesca
+:Mendieta a :Individuo ;
+	rdfs:label "Pedro Mendieta"@es;	
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Francisco_Paul a :Individuo ;
+	rdfs:label "Francisco Paúl"@es;	
+	skos:altLabel "Francisco Paul"@es, "Paúl"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Benedicto a :Individuo ;
+	rdfs:label "Benedicto"@es;	
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Oliva a :Individuo ;
+	rdfs:label "Oliva"@es;	
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+# ---
+	
+:Napoleon_Bonaparte a :Individuo ;
+	rdfs:label "Napoleón Bonaparte"@es ;
+	skos:altLabel "Napoleon Bonaparte"@es ;
+	owl:sameAs wd:Q517 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Frances .
+
+:Jose_Bonaparte a :Individuo ;
+	rdfs:label "José Bonaparte"@es ;
+	skos:altLabel "Jose Bonaparte"@es, "Pepe Botella"@es, "Jose I Bonaparte"@es, "José I de España"@es ;
+	owl:sameAs wd:Q7726 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Frances .
+
+:Brigadier_Butron a :Individuo ;
+	rdfs:label "Brigadier Butrón"@es ;
+	skos:altLabel "brigadier Butron"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Domingo_Larripa a :Individuo ;
+	rdfs:label "Domingo Larripa"@es ;
+	skos:altLabel "Domingo Larripa Laplaza"@es ;
+	owl:sameAs wd:Q130215116 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Francisco_Betbeze a :Individuo ;
+	rdfs:label "Francisco Betbezé"@es ;
+	skos:altLabel "Francisco Betbeze"@es ;
+	rdfs:comment "en wikipedia hay otro militar español que murió en 1802, este proviene de una referencia a Alcaide sin mayores notas, también bajo Berbecey."@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Mateo_Busto a :Individuo ;
+	rdfs:label "Fray Mateo del Busto"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Pedro_Ric a :Individuo ;
+	rdfs:label "Pedro María Ric y Monserrat"@es ;
+	owl:sameAs wd:Q6069478 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Padre_Loshoyos a :Individuo ;
+	rdfs:label "Padre Loshoyos"@es ;
+	rdfs:comment "no hay referencias de Pilar, pintaza de ficticio"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Manuela_Sancho a :Individuo ;
+	rdfs:label "Manuela Sancho"@es ;
+	skos:altLabel "Manuela Sancho Bonafonte"@es, "Manuela Sancho y Bonafonte"@es ;
+	owl:sameAs wd:Q5994910 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Casta_Alvarez a :Individuo ;
+	rdfs:label "Casta Álvarez"@es ;
+	skos:altLabel "Casta Álvarez Barceló"@es, "Casta Alvarez Barcelo"@es, "Casta Álvarez Bravo"@es ;
+	owl:sameAs wd:Q5756701 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:San_Genis a :Individuo ;
+	rdfs:label "Antonio de San Genís y Torres"@es ;
+	skos:altLabel "San Genis"@es, "ingeniero"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Ignacio_Asso a :Individuo ;
+	rdfs:label "Ignacio Jordán de Asso del Río"@es ;
+	skos:altLabel "Ignacio Jordan de Asso del Rio"@es ;
+	rdfs:comment "Redactor de la Gaceta. Tiene estatua en el Paraninfo."@es ;
+	owl:sameAs wd:Q544052 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+# --- Gente demasiado famosa --- 
+:Reding a :Individuo ;
+	rdfs:label "Teodoro Reding"@es ;
+	skos:altLabel "Theodor von Reding"@es ;
+	owl:sameAs wd:Q124311 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Marques_Lazan a :Individuo ;
+	rdfs:label "Marqués de Lazán"@es ;
+	skos:altLabel "Marques de Lazan"@es, "Luis Rebolledo de Palafox y Melzi"@es ;
+	owl:sameAs wd:Q6701038 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Duque_Infantado a :Individuo ;
+	rdfs:label "El duque del Infantado"@es ;
+	skos:altLabel "Pedro de Alcántara Álvarez de Toledo y Salm-Salm"@es, "XIII duque del Infantado"@es ;
+	owl:sameAs wd:Q1959653 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Blake a :Individuo ;
+	rdfs:label "Blake"@es ;
+	skos:altLabel "Joaquín Blake y Joyes"@es ;
+	owl:sameAs wd:Q3176687 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:La_Romana a :Individuo ;
+	rdfs:label "Pedro Caro y Sureda tercer marqués de la Romana"@es ;
+	owl:sameAs wd:Q717699 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Benito_Piedrafita a :Individuo ;
+	rdfs:label "Benito Piedrafita"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Francisco_Escobar a :Individuo ;
+	rdfs:label "Francisco Escobar"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Manuel_Leiva a :Individuo ;
+	rdfs:label "Manuel de Leiva y de Eguiarreta"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+# --- Más mariscales franceses --- 
+:Suchet a :Individuo ;
+	rdfs:label "Louis-Gabriel Suchet"@es ;
+	skos:altLabel "Louis Gabriel Suchet"@es ;
+	owl:sameAs wd:Q316518 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Frances .
+
+:Berthier a :Individuo ;
+	rdfs:label "Louis Alexandre Berthier"@es ;
+	skos:altLabel "Luis Alejandro Berthier"@es, "Louis-Alexandre Berthier"@es ;
+	owl:sameAs wd:Q155734 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Frances .
+	
+:Ney a :Individuo ;
+	rdfs:label "Michel Ney"@es ;
+	owl:sameAs wd:Q40756 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Frances .
+	
+:Savary a :Individuo ;
+	rdfs:label "Anne Jean Marie René Savary"@es ;
+	owl:sameAs wd:Q564763 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Frances .
+	
+:Lannes a :Individuo ;
+	rdfs:label "Mariscal Jean Lannes"@es ;
+	owl:sameAs wd:Q273032 ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Frances .
+	
+# --- Curas guerreros --- 
+:Manuel_Lasartes a :Individuo ;
+	rdfs:label "Manuel Lasartes"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Antonio_La_Casa a :Individuo ;
+	rdfs:label "Antonio La Casa"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Jose_Martinez a :Individuo ;
+	rdfs:label "José Martínez"@es ;
+	skos:altLabel "Jose Martinez"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Vicente_Casanova a :Individuo ;
+	rdfs:label "Vicente Casanova"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+# ------------------
+
+:Luengo a :Individuo ;
+	rdfs:label "Padre Luengo"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Juan_Gallart a :Individuo ;
+	rdfs:label "Juan Gallart"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Pedro_Pizcueta a :Individuo ;
+	rdfs:label "Pedro Pizcueta"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Victoriano_Gonzalez a :Individuo ;
+	rdfs:label "Victoriano González"@es ;
+	skos:altLabel "Victoriano Gonzalez"@es;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+	
+:Fernando_Estallo a :Individuo ;
+	rdfs:label "Fernando Estallo"@es ;
+	skos:altLabel "guarda almacén de la Casa utensilios"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+# --- Genéricos --- 
+:Paisanos a :Generico ;
+	rdfs:label "paisanos"@es;
+	skos:altLabel "zaragozanos"@es, "españoles"@es, "el pueblo"@es, "las familias habitadoras de las casas del arrabal"@es ;
+	rdfs:comment "Cualquier grupo de paisanos que apoyen activamente realizando alguna acción. No la mención como colectivo."@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+:Hombre a :Generico ;
+	rdfs:label "Hombre"@es;
+	skos:altLabel "Compañía Montoria"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Anciana a :Generico ;
+	rdfs:label "Una vieja"@es ;
+	skos:altLabel "Ancianas"@es, "Anciana"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Anciano a :Generico ;
+	rdfs:label "Un viejo"@es ;
+	skos:altLabel "anciano"@es, "ancianos"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+	
+:Amigas_Mariquilla a :Generico ;
+	rdfs:label "Amigas de María Candiola"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Deudores_Candiola a :Generico ;
+	rdfs:label "Los deudores de Candiola"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Mujer a :Generico ;
+	rdfs:label "Mujer"@es;
+	skos:altLabel "Compañía Manuela Sancho"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Chiquillos a :Generico ;
+	rdfs:label "Chiquillos"@es ;
+	skos:altLabel "Niños"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Frailes a :Generico ;
+	rdfs:label "Frailes"@es ;
+	skos:altLabel "frailes"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+	
+:Monjas a :Generico ;
+	rdfs:label "Monjas"@es ;
+	skos:altLabel "monjas"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Madre_Manuela a :Individuo ;
+	rdfs:label "Madre de Manuela Sancho"@es ;
+	skos:altLabel "Anciana"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
+# --- Individuos sin nombre que aparecen pocas veces ---
+:Herido_Negado_Muerto a :Individuo ;
+	rdfs:label "herido del 4 de agosto negado por Candiola muerto"@es ;
+	rdfs:comment "Cuando tras el 4 de agosto se asignaron heridos a las casas, Jerónimo Candiola despachó de su casa sus 2 heridos correspondientes. Este terminó muerto en la calle."@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Herido_Negado_Vivo a :Individuo ;
+	rdfs:label "herido del 4 de agosto negado por Candiola vivo"@es ;
+	rdfs:comment "Cuando tras el 4 de agosto se asignaron heridos a las casas, Jerónimo Candiola despachó de su casa sus 2 heridos correspondientes. Este consiguió llegar al mercado."@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Nigno_Ocho_Agnos a :Individuo ;
+	rdfs:label "Niño de ocho o diez años"@es ;
+	rdfs:comment "Primer encuentro en capítulo 24, segundo en el 29"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+# --- Normalmente se especifica en la situación... 
+# hasta qué punto son ficticios ?? 
+:Enfermos a :Generico ;
+	rdfs:label "Enfermos"@es;
+	skos:altLabel "enferma"@es, "enfermo"@es ;
+	:tieneVeracidad :Ficticio ; 
+	:tieneAfiliacion :Espanol .
+	
+:Muertos a :Generico ;
+	rdfs:label "Muertos"@es;
+	skos:altLabel "muerta"@es, "muerto"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+	
+:Heridos a :Generico ;
+	rdfs:label "Heridos"@es;
+	skos:altLabel "herida"@es, "herido"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+	
+:Persona_Espanyola a :Generico ;
+	rdfs:label "Español"@es ;
+	skos:altLabel "persona"@es, "personas"@es, "hombre"@es, "hombres"@es, "mujer"@es, "mujeres"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Espanol .
+
+:Persona_Francesa a :Generico ;
+	rdfs:label "Francés"@es ;
+	skos:altLabel "persona"@es, "personas"@es, "hombre"@es, "hombres"@es, "mujer"@es, "mujeres"@es ;
+	:tieneVeracidad :Ficticio ;
+	:tieneAfiliacion :Frances .
+
+# --- Artillería --- 
+:Zapa_Fr a :Artilleria ;
+	rdfs:label "Zapa francesa"@es ;
+	skos:altLabel "Material de ingeniero"@es, "piqueta"@es, "Material de construcción"@es, "Otras armas pequeñas o improvisadas, armas blancas como dientes"@es ;
+	:tieneAfiliacion :Frances .
+	
+:Fusil_Fr a :Artilleria ;
+	rdfs:label "Bayoneta francesa"@es ;
+	skos:altLabel "fusil fusiles"@es, "escopeta"@es, "bala de fusil"@es ;
+	rdfs:comment "armas de fuego de mano"@es ;
+	:tieneAfiliacion :Frances .
+
+:Cagnon_Fr a :Artilleria ;
+	rdfs:label "Cañón Francés"@es ;
+	skos:altLabel "cañon"@es, "proyectil de cañón"@es ;
+	:tieneAfiliacion :Frances .
+
+:Bomba_Fr a :Artilleria ;
+	rdfs:label "Bomba francesa"@es ;
+	skos:altLabel "Bombas de las que vuelan"@es ;
+	:tieneAfiliacion :Frances .
+	
+:Mina_Fr a :Artilleria ;
+	rdfs:label "Mina francesa"@es ;
+	skos:altLabel "minas"@es, "hornillos"@es, "horno"@es, "hornos"@es ;
+	rdfs:comment "Incluir hornos si son usados para volar algo por los aires, no si son para producir pólvora, pan, etc."@es ;
+	:tieneAfiliacion :Frances .
+
+:Zapa_Es a :Artilleria ;
+	rdfs:label "Zapa española"@es ;
+	skos:altLabel "Material de ingeniero"@es, "piqueta"@es, "Material de construcción"@es, "Otras armas pequeñas o improvisadas, armas blancas como dientes"@es ;
+	:tieneAfiliacion :Espanol .
+	
+:Fusil_Es a :Artilleria ;
+	rdfs:label "Bayoneta española"@es ;
+	skos:altLabel "fusil"@es, "fusiles"@es, "escopeta"@es, "bala de fusil"@es ;
+	rdfs:comment "armas de fuego de mano"@es ;
+	:tieneAfiliacion :Espanol .
+
+:Cagnon_Es a :Artilleria ;
+	rdfs:label "Cañón español"@es ;
+	skos:altLabel "cañon"@es, "proyectil de cañón"@es ;
+	:tieneAfiliacion :Espanol .
+
+:Bomba_Es a :Artilleria ;
+	rdfs:label "Bomba española"@es ;
+	skos:altLabel "Bombas de las que vuelan"@es ;
+	:tieneAfiliacion :Espanol .
+	
+:Mina_Es a :Artilleria ;
+	rdfs:label "Mina española"@es ;
+	skos:altLabel "minas"@es, "hornillos"@es, "hornillo"@es, "horno"@es, "hornos"@es ;
+	rdfs:comment "Incluir hornos si son usados para volar algo por los aires, no si son para producir pólvora, pan, etc."@es ;
+	:tieneAfiliacion :Espanol .
+

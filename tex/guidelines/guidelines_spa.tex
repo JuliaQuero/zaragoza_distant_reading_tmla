@@ -1,0 +1,539 @@
+% File: lab-report.tex
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage[T1]{fontenc}
+
+\usepackage{amssymb} % AMS fonts
+\usepackage{amsmath}
+\usepackage{amsthm}
+
+\usepackage{../common/file-config}
+\usepackage{../common/colours}
+\usepackage{../common/listings-config}
+
+\usepackage{graphicx}
+% \graphicspath{{res/}}
+
+% Tables
+\usepackage{booktabs}
+\usepackage[table]{xcolor}
+\usepackage{multirow}
+
+% Algorithms
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\floatname{algorithm}{}
+\renewcommand{\thealgorithm}{}
+
+\usepackage{url}
+\usepackage[pdftex, colorlinks=true, citecolor=cyan, linkcolor=black, 
+urlcolor=black]{hyperref}
+
+\usepackage[backend=biber, style=numeric]{biblatex}
+\addbibresource{references.bib}
+
+% aliases
+\newcommand{\zgz}{\textit{Zaragoza}}
+
+\begin{document}
+    
+\begin{titlepage}
+	\centering
+    % \includegraphics[width=0.5\textwidth]{logo.pdf} \par \vspace{1cm}
+	{\scshape \LARGE Theory and Method of Linguistic Annotation\par}
+	\vspace{1cm}
+		{\huge\bfseries Pautas para la anotación del trabajo de asignatura Anotación de personajes y sucesos espaciotemporales en novelas históricas en español para la aplicación de técnicas de Distant Reading. Caso de estudio: elaboración de mapas, grafos y gráficos sobre \textit{Zaragoza}, de Benito Pérez Galdós.\par}
+	\vspace{2cm}
+	{\Large Author:} Julia Quero Pérez\par
+	Contact: \texttt{julia.queroperez01@icatt.it} \par % as feedback channel
+	\vspace{2cm}
+    \textbf{Version: }0.3
+    \vfill
+    {\Large \today \par}
+\end{titlepage}
+
+% \clearemptydoublepage
+
+\thispagestyle{empty}
+\tableofcontents
+
+\newpage
+% \clearemptydoublepage
+
+\section{Propósito y alcance} % Explicit - Purpose and scope
+Las presentes pautas pretenden ofrecer una base y 
+metodología para la anotación de los personajes y sucesos espaciotemporales en
+novelas históricas en idioma español con el objeto de proveer información
+para la aplicación de técnicas de Distant Reading, en concreto la elaboración
+de mapas, grafos y gráficas. 
+
+Partiendo de una estructura común a las novelas históricas, adaptamos las
+pautas y las propiedades de las etiquetas para cuantificar y visualizar los
+resultados del estudio en Close Reading de la novela \zgz, de Benito
+Pérez Galdós, realizado por Pilar Esterán... en ... % TODO bibliografia
+\zgz es el sexto de los \textit{Episodios Nacionales} % TODO intro episodios
+En \zgz  se narra el segundo sitio de la ciudad de Zaragoza a manos de las
+tropas francesas entre el 20 de diciembre de 1808 y el 21 de febrero de 1809,
+en el contexto de la Guerra de la Independencia. A la trama histórica que
+narra los sucesos de la guerra se contrapone una trama trágica de amor 
+novelesca.
+
+El análisis realizado por Esterán aborda el rigor histórico de la novela, en
+cuanto a espacio, tiempo y los sucesos acontecidos, recogiendo en mapas de
+Zaragoza un vistazo general de los espacios principales de la novela y la
+relación de nombres de las calles en el tiempo de la novela con los actuales;
+y un análisis de personajes, con una caracterización basada en sus acciones y
+comportamiento en la novela y su modo de hablar en los casos pertinentes.
+Planteamos el siguiente estudio a partir de los resultados del
+análisis observados:
+\begin{enumerate}
+		\item\label{rq:mapa}
+				Visualización de los sucesos de la novela en espacio y tiempo.
+				Consideramos que añadir la dimensión temporal a los mapas
+				de la ciudad de Zaragoza apoyan en mayor medida a la 
+				comprensión de la lectura.
+		\item\label{rq:tramas}
+				Ritmo de las tramas histórica y novelesca.
+				Para apoyar la clasificación en capítulos que hace Esterán
+				de la novela según si predominan los sucesos históricos o los
+				sucesos puramente novelescos, valorar el equilibrio entre 
+				estos y el uso por parte del autor del turno entre las tramas
+				como recurso literario y narrativo.
+		\item\label{rq:grafos}
+				Interacción espacial de los personajes y dinámicas de escenas.
+				Esterán señala los contrastes y paralelismos entre pares de
+				personajes, y los destaca como parte del proceso creativo
+				del autor. Con la elaboración de grafos de personajes y el
+				estudio de sus entradas y salidas de escena pretendemos
+				estudiar si podemos justificar o ver indicios de estos 
+				contrastes y paralelismos, ver si podemos establecer 
+				relaciones entre más de 2 personajes simultáneamente y 
+				estudiar el uso de la estructuración de la escena como
+				recurso del autor.		
+		\item\label{rq:fasespacio}
+				Periodización de las fases del sitio en la novela, tanto en
+				cuanto al tipo de espacio como al tipo de metralla utilizada.
+				En el análisis de Esterán se enuncia una periodización del
+				sitio en cuanto a que las batallas se acontecieron primero en
+				puntos fortificados, después en el interior de las casas y por
+				último en el subterráneo (minando). 
+				Galdós escribe en el capítulo 29 de su novela
+				``A falta de fortalezas, habían servido los conventos; a falta
+				de conventos, los palacios; a falta de palacios, las casas 
+				humildes''. 
+				Además Esterán niega de la existencia de espacios privados en
+				la novela, y si bien es cierto que las escenas en el interior
+				de viviendas son en su mayoría de batallas entre ejércitos y
+				que los coloquios de los amantes de la novela tienen lugar
+				en el jardín de ella, queremos considerar estos lugares sin
+				testigos voluntarios ni involuntarios como privados, dada la
+				situación de sitio de la ciudad y las limitaciones de 
+				omnisciencia del narrador en primera persona. Así, y para 
+				localizar también muertos y enfermos durante el sitio aparte
+				de las batallas, se propone una nueva clasificación de los
+				espacios de la que poder recuperar las realizadas por ambos
+				autores.
+		\item\label{rq:montoria}
+				Evolución del personaje José Montoria y del ánimo
+				general durante el sitio, como reflejo el uno del otro.
+				José Montoria es (citas requeridas: representación Zgz) %TODO
+				A lo largo de la novela vemos que su carácter cambia conforme
+				suceden los hechos de la novela. La población de la ciudad 
+				también evoluciona en cuanto a su estado y organización, por
+				lo que proponemos recoger por un lado la situación de
+				combatientes, muertos y enfermos en la ciudad y por otro las
+				labores que realizan los personajes de la novela
+				(combatir, labores humanitarias, religiosas...)
+				para estudiar la correlación temporal entre los hechos y la
+				psique de Montoria.
+\end{enumerate}
+
+Con el objetivo de realizar este estudio se propone una anotación en 4 capas
+de Named Entity Recognition, para personajes, localizaciones, tiempo y 
+situaciones o sucesos. 
+
+\section{Definiciones clave}
+Las 4 capas de anotación se llaman PER, LOC, TIMEX y SIT, respectivamente,
+y denotan personajes, localizaciones, instantes de tiempo y situaciones,
+respectivamente.
+
+Por \textbf{personaje}, entendemos tanto a quellos personajes que se sitúan en algún
+momento en la acción como a las menciones en los diálogos de otros personajes.
+Además de personas individuales, consideramos, al poder situarse, a las 
+menciones genéricas de personas,  
+a personajes recurrentes sin nombre,
+a los batallones y tropas, 
+a la metralla por su protagonismo en el libro como bombas y minas, 
+y a las alusiones a la Virgen del Pilar. 
+
+Como \textbf{localización} se anotarán todas las menciones a lugares en el interior de
+la ciudad de Zaragoza, desde habitaciones, estancias o partes de casas y
+propiedades hasta calles y barrios, asignando a cada localización 
+el correspondiente objeto creado específicamente en la base de datos
+lugares.ttl.
+Las menciones a la ciudad de Zaragoza en sí, otras ciudades o caminos
+externos a la ciudad y sus inmediaciones y entidades geopolíticas de orden
+superior se anotarán pero no se referenciarán de ningún modo.
+
+Las expresiones \textbf{temporales} a anotar son las referentes a fechas y 
+horas, tanto explícitas como implícitas (``el 20 de diciembre'', 
+``al amanecer''),
+ignorando expresiones relativas a duración o eventos periódicos.
+
+Tanto personas como localizaciones tendrán un enlace a una base de 
+datos para
+resolver la entidad correspondiente, pero el tiempo estará instanciado con
+su valor normalizado en formato TIMEX3 para español. 
+Para enlazar los personajes, se ha construido una base de datos particular 
+personajes\_zgz.ttl. Si no aparece una entrada 
+correspondiente al personaje en cuestión. 
+
+Una situación representa la referencia de un personaje en una localización
+en un tiempo determinados.  
+Las situaciones unirán instancias de un personaje, una
+localización y un tiempo cuando dicho personaje se encuentre en dicha
+localización en dicho momento, y no estarán relacionadas entre ellas de
+ninguna manera, sino que se empleará un procesamiento posterior para obtener
+los elementos para el Distant Reading deseados.
+
+\section{Reglas generales}
+Las anotaciones pueden sobreponerse tan solo por completo (\textbf{stacking}).
+
+No hacer anotación \textbf{anidada}. Por ejemplo, para anotar voluntarios de Huesca,
+no anotamos Huesca, lo anotamos todo junto. %TODO Escribir bonito.
+
+Mínimo span para persona, lugar y situación, para el tiempo el máximo 
+consecutivo.
+
+Solo anotar situación del verbo si se pueden recuperar PER, LOC y TIMEX, 
+aunque no estén en la misma frase ni párrafo.
+
+Anotar todos los TIMEX posibles, como ayuda al anotador. 
+Anotar solo los LOC y PER que pertenezcan a SIT.
+
+Solo anotar situaciones que suceden realmente, no anotar instrucciones que no
+se cumplen ni hipótesis o descripciones de rutas o lugares, o sucesos que se
+describen como mentira tras su exposición.
+
+A una situación solo puede unirse un tiempo y lugar, pero puede unirse
+más de una persona si van juntas o aparecen simultáneamente. 
+No existen relaciones entre las situaciones.
+
+No anotar \textbf{correferencia}. 
+En caso de expresarse de varias formas la situación
+de un mismo personaje en una misma localización y tiempo, anotar las 
+instancias más específicas en todas las capas.
+No se incluye ningún tipo de \textbf{desambiguación} (es decir, no se
+anotan pronombres como ``la'' al final de un verbo o ``allí'' para un lugar).
+% (Ej. ``un fraile'' luego se descubre que es ``Mateo del Busto''...
+% Ej. tb del cap 6 que se describen los batallones en todas sus posiciones y
+% luego se habla en general de todos sobre artilleros, caballería etc.
+
+No inferir el tipo de lugar a raíz de la situación, sino anotar su tipo
+\textbf{literal}. Por ejemplo,
+cuando dan misa en la calle del Coso, el lugar es calle y la labor de la
+situación es religiosa.
+En general, las anotaciones son del significado literal, sin desambiguar
+por el contexto.
+
+\subsection{Características opcionales}
+Para facilitar el proceso de anotación, se pone a disposición de los
+anotadores en todas las capas dos características extra para su uso
+voluntario:
+\begin{itemize}
+		\item \texttt{solicita\_revision}: con valor predeterminado falso,
+				cuando se marca como cierto significa que el anotador no 
+				está seguro de la anotación revisada o tiene pendiente
+				terminarla. Recomendado usarlo.
+		\item \texttt{comentario}: cuadro de texto para dejar el comentario
+				que considere oportuno el anotador sobre la anotación. 
+\end{itemize}
+Se recomienda usar estas características en caso de duda sobre la anotación
+revisada para agilizar el proceso de acordar. %TODO leer diapos cómo se llama
+Por ejemplo, si no se ha enlazado todavía con las bases de datos.
+
+\section{Descripción de las capas y tagset} % Operational (checkable on data)
+\subsection{PER}
+Por personaje, entendemos tanto a las personas con nombre que se sitúan en 
+algún momento en la acción como a las menciones en los diálogos de otros 
+personajes.
+%ejemplos TODO
+
+De cara a seleccionar el texto correspondiente a la persona, intentaremos
+minimizar el span sin comprometer la identificación del personaje, 
+teniendo en cuenta las siguientes pautas:
+\begin{itemize}
+		\item Anotar nombre y apellidos.
+		\item No incluir títulos honoríficos genéricos 
+				como ``Don'', ``Señor'' o sus abreviaciones.
+		\item Sí incluir títulos religiosos, como ``padre'', cuando no
+				estén abreviados.
+		\item Si aparecen juntos el nombre, apellidos y el título o sobrenombre, 
+				anotar solo el nombre y apellidos.
+				Si no aparecieran apellidos, anotar nombre y título, de forma
+				continua aunque aparezca puntuación y determinantes en medio.
+				Por título o sobrenombre entendemos uno dado habitualmente a
+				dicha persona, no un rol específico (``jefe de abastos'')
+				ni descripciones puntuales.
+		\item Si aparece el título, no incluir el artículo.
+		\item Anotación de la primera persona: cuando no aparezca de forma
+				explícita el sujeto en una oración involucrada en una situación, ni pueda encontrarse una mención más específica a la persona en el
+				capítulo, se anotará sobre el verbo en primera persona
+				(siguiendo las reglas de anotar verbos de las situaciones, en
+				la sección \ref{sec:sit}) al orador del diálogo o al narrador
+				(Gabriel de Araceli), según como corresponda.
+\end{itemize}
+
+Además de personas individuales, consideramos una definición más amplia de
+personaje y decidimos anotar otros elementos que pueden situarse.
+Estos incluyen menciones genéricas a referentes identificables pero
+indistinguibles, menciones a personajes identificables sin nombre,
+menciones a grupos de personas como tropas, a la Virgen del Pilar y a la
+metralla.
+En las subsecciones \ref{ss:gen}, \ref{ss:noname}, \ref{ss:tropa}, 
+\ref{ss:pilarica} y \ref{ss:artilleria}, respectivamente,
+detallamos las pautas para anotar estos elementos situables
+distintos de las personas. 
+
+Todas las instancias de personaje de la capa PER deben ir enlazadas 
+(mediante la característica \texttt{P\_link}) a uno de
+los elementos de la base de datos personajes\_zgz.ttl. 
+Si no aparece una entrada correspondiente o adecuada al personaje en cuestión
+no se anotará. 
+En la subsección \ref{ss:bdd} detallamos las características de la base de
+datos.
+\subsubsection{Base de datos}
+\label{ss:bdd}
+La base de datos tiene la clase principal \texttt{Personaje}, de la que
+heredan 4 clases según el tipo de personaje:
+\begin{itemize}
+		\item \texttt{Individuo}. Recoge las personas nombradas, 
+				la Virgen del Pilar
+				y los personajes recurrentes sin nombre, a los que asigna
+				una etiqueta según su descripción.
+		\item \texttt{Grupo}. Para las tropas y batallones.
+		\item \texttt{Generico}. Para todos aquellos individuos o grupos
+				indiferenciables y sin una organización establecida.
+		\item \texttt{Artilleria}. Para los diferentes tipos de artillería,
+				como se describen en la sección \ref{ss:artilleria}.
+\end{itemize}
+Las anotaciones de PER deberán enlazarse a las instancias de estas clases.
+
+Las clases tienen 2 propiedades, \texttt{tieneAfiliacion} y 
+\texttt{tieneVeracidad}, opacas para el anotador salvo en el caso de la 
+artillería (ver sección \ref{ss:artilleria}), para en el posterior tratamiento
+de los datos distinguir entre personajes franceses y españoles, e históricos
+y ficticios, respectivamente.
+
+\subsubsection{Menciones genéricas}
+\label{ss:gen}
+Además de personas individuales, consideramos, al poder situarse, a las 
+menciones genéricas de personas (``dos mujeres con dos fusiles'', ``los frailes'', ``unas mujeres''). %TODO 
+Las menciones genéricas han de anotarse cuando se refieren a un grupo 
+concreto de personas, y no a un colectivo. Por ejemplo, en el capítulo 2,
+ponemos solo en negrita cuando hay que anotar la persona.
+
+[...] los \textbf{paisanos} despedazaban a los \textbf{franceses}.
+
+Era preciso saberlo entender, cediendo a sus excentricidades, si bien en
+rigor no debe llamarse excéntrico el que tanto se parecía a la generalidad
+de sus paisanos.
+
+Sobre la selección del texto, seleccionar solo el sustantivo principal,
+sin adjetivos ni artículos ni numerales:
+\begin{itemize}
+		\item ``dos \textbf{mujeres} con dos fusiles''
+		\item ``los \textbf{frailes}''
+		\item ``unas \textbf{mujeres}''
+		\item ``columnas \textbf{francesas}''
+\end{itemize}
+
+\subsubsection{Personajes recurrentes sin nombre}
+\label{ss:noname}
+Ocurre en un par de ocasiones en la novela, que se narra en más de una
+ocasión o más de un suceso sobre personajes que pueden identificarse aunque
+no se les asigne un nombre propio. 
+Estos son los heridos que se niega a tratar Jerónimo Candiola y el niño de
+entre 8 y 10 años que Gabriel se encuentra vagando por el Coso
+(``un \textbf{niño} de ocho o diez años'', ``al mismo \textbf{niño}'').
+
+\subsubsection{Batallones y tropas}
+\label{ss:tropa}
+En numerosas ocasiones se sitúan batallones y tropas que participan en la
+defensa de la ciudad sitiada. Estos batallones tienen cada uno una instancia
+de clase Grupo en la base de datos para enlazarse.
+
+Para seleccionar el span del texto, seleccionaremos el máximo texto 
+consecutivo que intersecciona con el título completo del batallón o tropa, sin
+artículos.
+Por ejemplo, ``Los \textbf{voluntarios de Borbón}, \textbf{de Castilla},
+[...] y \textbf{el provincial de Soria}: 
+los \textbf{cazadores de Fernando VII}, el \textbf{regimiento de Murcia} y 
+otros cuerpos que no recuerdo, rompieron el fuego''. % (Capítulo 6).
+
+\subsubsection{Alusiones a la Virgen del Pilar} %si quitamos menciones, dejar solo la imagen en la basílica
+\label{ss:pilarica}
+En el estudio de Esterán se discute la escena del capítulo 7 en la que 
+Araceli confunde la imagen de la Virgen del Pilar en la Basílica del Pilar
+con la de María Candiola, sobre la que le habla Agustín, como recurso para
+caracterizar a María como un ser sagrado y sin maldad. % TODO ver adj lit
+Además de poder ubicarse la imagen de la Virgen en la Basílica del Pilar,
+los zaragozanos hacen varias alusiones a la Virgen, personificándola, como
+en la popular estrofa
+\begin{verbatim}
+La Virgen del Pilar
+no quiere ser francesa,
+quiere ser capitana
+de la tropa aragonesa.
+\end{verbatim}
+Es muy comentada, como se ha observado en (ref paper religion) %TODO ref paper
+explicar paper: ... 
+
+La selección de texto es análoga al caso anterior expuesto en \ref{ss:tropa}.
+
+\subsubsection{Artillería}
+\label{ss:artilleria}
+El uso de artillería durante el segundo sitio de Zaragoza fue extensivo hasta
+el punto de recogerse la cifra de 80000kg de pólvora utilizada solo por los
+franceses. % TODO contrastar este factazo
+La anotación del tipo de artillería, además de servir para periodizar 
+el sitio como se comenta en el estudio \ref{rq:fasespacio}, permite estudiar
+su uso como recurso literario. 
+Un ejemplo que motiva estudiar el tipo de artillería es el uso de las bombas 
+en los capítulos 14 y 16 que caen por la zona de la casa de Jerónimo Candiola
+como incentivo de Agustín para comprobar que su amada se encuentra bien,
+generando nuevos encuentros que avanzan la trama novelesca.
+
+La artillería tendrá la afiliación de quien la porte, use o prepare.
+No consideramos la distinción entre artillería ficticia e histórica, ya que
+la artillería no situada en situaciones (históricas o novelescas) nos es
+indiferente.
+De esta forma, definimos 10 instancias de la clase \texttt{Artilleria}:
+% TODO tabla
+y al uso de material de artillería y armas, como son armas pequeñas e 
+improvisadas como zapas y piquetas, fusiles o bayonetas, bombas y minas 
+u hornilloss. 
+
+La selección de texto es análoga al caso de \ref{ss:gen}.
+
+\subsubsection{Otros casos}
+No se anotarán las alusiones a personajes religiosos que formen parte de
+expresiones o elogios (Dios, ángeles y Mariquilla en los discursos de 
+Agustín). No incluimos menciones así que no debería de haber confusión...
+
+\subsection{LOC}
+Como localización se anotarán todas las menciones a lugares en el interior de
+la ciudad de Zaragoza, desde casas (no habitaciones) 
+hasta calles y barrios, asignando a cada localización 
+(en la característica \texttt{L\_link}) la entrada de la base de datos creada
+específicamente para el libro, lugares.ttl.
+No se anotará el nombre de la ciudad de Zaragoza en sí, ni de ninguna otra
+ciudad o camino completamente externo a la ciudad y sus inmediaciones.
+
+Las otras características de las localizaciones son \texttt{L\_sub} y
+\texttt{L\_type}. \texttt{L\_sub} es un \textit{flag} para indicar si la 
+acción ocurre bajo tierra (\texttt{true}), como sería el caso de las minas o
+soldados minando, o en la superficie. \texttt{L\_type} recoge el tipo de
+localización con respecto a la siguiente clasificación:
+\begin{itemize}
+		\item fortificado. Como el reducto del Pilar.
+		\item vivienda\_humilde y vivienda\_palacio. Casa nº 1 de la calle Pabostre, bajo el ciprés de la casa de Jerónimo Candiola en Antón Trillo.
+		\item religioso. Santa Mónica, San Agustín...
+		\item edificio\_publico. Edificio público sin carácter religioso, como la Universidad o la Torre Nueva.
+		\item calle. Coso, Calle Pabostre (exterior) % TODO ejemplos...
+\end{itemize}
+Mientras el \textit{flag} \texttt{L\_sub} recoge el periodo de guerra
+subterránea o minas presentado por Esterán, la correspondencia con el
+resto de clasificaciones se recoge en la Tabla \ref{tab:spacelabels}.
+\begin{table}[ht]
+		\centering
+		\begin{tabular}{|l|l|l|}
+				\hline
+				\textbf{Anotación} & \textbf{Esterán} & \textbf{Galdós} \\
+				\hline
+				fortificado & puntos fortificados & fortalezas \\
+				\hline
+				religioso & NA & conventos \\
+				\hline
+				vivienda\_palacio & interior de las casas & palacios \\
+				\hline
+				vivienda\_humilde & interior de las casas & casas humildes \\
+				\hline
+				calle & NA & NA \\ 
+				\hline
+\end{tabular}
+		\caption{Correspondencia entre las clasificaciones de lugares de Esterán y Galdós en el proyecto de anotación.}
+		\label{tab:spacelabels}
+\end{table}
+
+Para anotar lugares seguimos las reglas análogas a \ref{ss:tropa}.
+
+\subsubsection{Ejemplos de anotación de LOC y \texttt{L\_link}}
+
+\subsubsection{Ejemplos de anotación de \texttt{L\_sub}}
+
+\subsubsection{Ejemplos de anotación de \texttt{L\_type}}
+
+\subsection{TIMEX}
+Las expresiones temporales a anotar son las referentes a fechas y horas,
+ignorando expresiones relativas a duración (``tres días''), % TODO ground ex
+o eventos periódicos (``cada día'').
+Para marcar su tipo utilizamos la característica \texttt{T\_type}, que puede
+tomar valor \texttt{DATE} o \texttt{TIME}, y para marcar el valor usamos
+un subconjunto de la notación normalizada de TIMEX3 y ciertos valores fuzzy
+específicos del caso de estudio (relativos a los sitios), 
+en la característica \texttt{T\_value}.
+
+Evitar anotar expresiones como ``más tarde'', o ``mientras'', que no aportan
+información más específica ni información nueva, respectivamente.
+
+Sobre el \textbf{span}: coged hora entera, como ``las diez'', 
+en vez de solo ``diez'',
+y ``al amanecer'' en vez de solo ``amanecer'', también incluyendo la 
+preposición si está articulada.
+
+\subsubsection{Casos extremos y proceso de toma de decisiones}
+Decidir fechas: se anota tras una leída exhaustiva la fecha en la que se
+suceden la mayoría de los eventos narrados en cada capítulo. 
+
+\subsection{SIT}
+\label{sec:sit}
+Una situación representa la referencia de un personaje en una localización
+en un tiempo determinados. Textualmente se anota en la forma verbal de una
+frase, aunque alguno de los referentes de personaje, localización o tiempo
+estén fuera de la frase. 
+
+Se preferirá anotar de la forma verbal más informativa
+sobre la labor que realizan aquella que esté en la misma frase que el
+personaje más específico, y la forma verbal completa, mientras esta no 
+esté interrumpida por otras palabras ajenas a la conjugación o perífrasis, 
+en cuyo caso se preferirá el verbo principal.
+
+% TODO PARA TODOS LOS DE ARRIBA:::
+%Should include:
+%\begin{itemize}
+%		\item Definition
+%		\item Positive example
+%		\item Negative example
+%\end{itemize}
+
+% si hay comunes para todos, pero no creo que haya después de todo eso...
+\section{Casos extremos y procesos de toma de decisiones} % one chapter per each of these decisions
+% justification
+% Decision procedures: flow charts, questions, priority rules...
+% Edge cases: listed with reasons
+
+\newpage
+
+\thispagestyle{empty}
+\nocite{*}
+\printbibliography
+% should include authority lists, shared guidelines...
+
+%\newpage
+
+%\appendix
+
+\end{document}
