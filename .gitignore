@@ -3,5 +3,5 @@ data/
 ref/
 src/preprocessing/epubsource/
 src/preprocessing/txtoutput/
-src/preprocessing/locdb/.venv/
+src/locdb/.venv/
 data_zaragoza/capitulos/
