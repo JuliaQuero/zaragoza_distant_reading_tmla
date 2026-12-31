@@ -49,7 +49,7 @@ urlcolor=black]{hyperref}
 	{\Large Author:} Julia Quero Pérez\par
 	Contact: \texttt{julia.queroperez01@icatt.it} \par % as feedback channel
 	\vspace{2cm}
-    \textbf{Version: }0.3
+    \textbf{Version: }0.4
     \vfill
     {\Large \today \par}
 \end{titlepage}
@@ -159,36 +159,37 @@ Las 4 capas de anotación se llaman PER, LOC, TIMEX y SIT, respectivamente,
 y denotan personajes, localizaciones, instantes de tiempo y situaciones,
 respectivamente.
 
-Por \textbf{personaje}, entendemos tanto a quellos personajes que se sitúan en algún
-momento en la acción como a las menciones en los diálogos de otros personajes.
+Por \textbf{personaje}, entendemos tanto a las personas que se sitúan en
+algún momento en la acción como a las menciones en los diálogos de otros 
+personajes.
 Además de personas individuales, consideramos, al poder situarse, a las 
 menciones genéricas de personas,  
 a personajes recurrentes sin nombre,
 a los batallones y tropas, 
-a la metralla por su protagonismo en el libro como bombas y minas, 
+al armamento por su protagonismo en el libro como bombas y minas, 
 y a las alusiones a la Virgen del Pilar. 
 
 Como \textbf{localización} se anotarán todas las menciones a lugares en el interior de
 la ciudad de Zaragoza, desde habitaciones, estancias o partes de casas y
 propiedades hasta calles y barrios, asignando a cada localización 
 el correspondiente objeto creado específicamente en la base de datos
-lugares.ttl.
+lugares.ttl, pensado en tener la granularidad de casas y edificios.
 Las menciones a la ciudad de Zaragoza en sí, otras ciudades o caminos
 externos a la ciudad y sus inmediaciones y entidades geopolíticas de orden
-superior se anotarán pero no se referenciarán de ningún modo.
+superior no se anotarán.
+Sí será susceptible a anotarse las posiciones de los franceses alrededor de
+la ciudad.
 
 Las expresiones \textbf{temporales} a anotar son las referentes a fechas y 
 horas, tanto explícitas como implícitas (``el 20 de diciembre'', 
 ``al amanecer''),
 ignorando expresiones relativas a duración o eventos periódicos.
+Se anotan expresiones desde horas y minutos hasta décadas.
 
 Tanto personas como localizaciones tendrán un enlace a una base de 
 datos para
 resolver la entidad correspondiente, pero el tiempo estará instanciado con
 su valor normalizado en formato TIMEX3 para español. 
-Para enlazar los personajes, se ha construido una base de datos particular 
-personajes\_zgz.ttl. Si no aparece una entrada 
-correspondiente al personaje en cuestión. 
 
 Una situación representa la referencia de un personaje en una localización
 en un tiempo determinados.  
@@ -204,10 +205,11 @@ Las anotaciones pueden sobreponerse tan solo por completo (\textbf{stacking}).
 No hacer anotación \textbf{anidada}. Por ejemplo, para anotar voluntarios de Huesca,
 no anotamos Huesca, lo anotamos todo junto. %TODO Escribir bonito.
 
-Mínimo span para persona, lugar y situación, para el tiempo el máximo 
-consecutivo.
+No anotar \textbf{correferencia}. 
+No se incluye ningún tipo de \textbf{desambiguación} (es decir, no se
+anotan pronombres como ``la'' al final de un verbo o ``allí'' para un lugar).
 
-Solo anotar situación del verbo si se pueden recuperar PER, LOC y TIMEX, 
+Solo anotar SIT si se pueden recuperar tanto PER como LOC como TIMEX, 
 aunque no estén en la misma frase ni párrafo.
 
 Anotar todos los TIMEX posibles, como ayuda al anotador. 
@@ -215,21 +217,11 @@ Anotar solo los LOC y PER que pertenezcan a SIT.
 
 Solo anotar situaciones que suceden realmente, no anotar instrucciones que no
 se cumplen ni hipótesis o descripciones de rutas o lugares, o sucesos que se
-describen como mentira tras su exposición.
+describen como mentira tras su exposición (ver proclama del 16 de enero).%TODO
 
 A una situación solo puede unirse un tiempo y lugar, pero puede unirse
 más de una persona si van juntas o aparecen simultáneamente. 
 No existen relaciones entre las situaciones.
-
-No anotar \textbf{correferencia}. 
-En caso de expresarse de varias formas la situación
-de un mismo personaje en una misma localización y tiempo, anotar las 
-instancias más específicas en todas las capas.
-No se incluye ningún tipo de \textbf{desambiguación} (es decir, no se
-anotan pronombres como ``la'' al final de un verbo o ``allí'' para un lugar).
-% (Ej. ``un fraile'' luego se descubre que es ``Mateo del Busto''...
-% Ej. tb del cap 6 que se describen los batallones en todas sus posiciones y
-% luego se habla en general de todos sobre artilleros, caballería etc.
 
 No inferir el tipo de lugar a raíz de la situación, sino anotar su tipo
 \textbf{literal}. Por ejemplo,
@@ -237,6 +229,11 @@ cuando dan misa en la calle del Coso, el lugar es calle y la labor de la
 situación es religiosa.
 En general, las anotaciones son del significado literal, sin desambiguar
 por el contexto.
+
+En caso de expresarse de varias formas la situación
+de un mismo personaje en una misma localización y tiempo, anotar las 
+instancias más específicas en todas las capas.
+% (Ej. ``un fraile'' luego se descubre que es ``Mateo del Busto''...
 
 \subsection{Características opcionales}
 Para facilitar el proceso de anotación, se pone a disposición de los
@@ -286,12 +283,21 @@ teniendo en cuenta las siguientes pautas:
 				(Gabriel de Araceli), según como corresponda.
 \end{itemize}
 
+De cara a seleccionar el texto del personaje, se marcará la referencia con
+el nombre si aparece en todo el capítulo, la más cercana a la anotación
+de la situación. Si no aparece el nombre del personaje, 
+se marcará sobre el grupo al que pertenece.
+Si tampoco apareciera ningún grupo al que pertenece, entonces se marcaría
+el texto sobre el verbo en primera persona si es orador o está incluido en 
+la oración de algún orador, preferentemente el verbo de la
+situación o el más cercano a la situación.
+
 Además de personas individuales, consideramos una definición más amplia de
 personaje y decidimos anotar otros elementos que pueden situarse.
 Estos incluyen menciones genéricas a referentes identificables pero
 indistinguibles, menciones a personajes identificables sin nombre,
-menciones a grupos de personas como tropas, a la Virgen del Pilar y a la
-metralla.
+menciones a grupos de personas como tropas, a la Virgen del Pilar y al
+armamento.
 En las subsecciones \ref{ss:gen}, \ref{ss:noname}, \ref{ss:tropa}, 
 \ref{ss:pilarica} y \ref{ss:artilleria}, respectivamente,
 detallamos las pautas para anotar estos elementos situables
@@ -323,9 +329,10 @@ Las anotaciones de PER deberán enlazarse a las instancias de estas clases.
 
 Las clases tienen 2 propiedades, \texttt{tieneAfiliacion} y 
 \texttt{tieneVeracidad}, opacas para el anotador salvo en el caso de la 
-artillería (ver sección \ref{ss:artilleria}), para en el posterior tratamiento
-de los datos distinguir entre personajes franceses y españoles, e históricos
-y ficticios, respectivamente.
+artillería (ver sección \ref{ss:artilleria}), pero recogidos ya que
+para en el posterior tratamiento
+de los datos interesa distinguir entre personajes franceses y españoles, 
+e históricos y ficticios, respectivamente.
 
 \subsubsection{Menciones genéricas}
 \label{ss:gen}
@@ -393,30 +400,49 @@ explicar paper: ...
 
 La selección de texto es análoga al caso anterior expuesto en \ref{ss:tropa}.
 
-\subsubsection{Artillería}
+\subsubsection{Armamento}
 \label{ss:artilleria}
-El uso de artillería durante el segundo sitio de Zaragoza fue extensivo hasta
+El uso de armamento durante el segundo sitio de Zaragoza fue extensivo hasta
 el punto de recogerse la cifra de 80000kg de pólvora utilizada solo por los
 franceses. % TODO contrastar este factazo
-La anotación del tipo de artillería, además de servir para periodizar 
+La anotación del tipo de armamento, además de servir para periodizar 
 el sitio como se comenta en el estudio \ref{rq:fasespacio}, permite estudiar
 su uso como recurso literario. 
-Un ejemplo que motiva estudiar el tipo de artillería es el uso de las bombas 
+Un ejemplo que motiva estudiar el tipo de armamento es el uso de las bombas 
 en los capítulos 14 y 16 que caen por la zona de la casa de Jerónimo Candiola
 como incentivo de Agustín para comprobar que su amada se encuentra bien,
 generando nuevos encuentros que avanzan la trama novelesca.
 
-La artillería tendrá la afiliación de quien la porte, use o prepare.
-No consideramos la distinción entre artillería ficticia e histórica, ya que
-la artillería no situada en situaciones (históricas o novelescas) nos es
+El armamento tendrá la afiliación de quien la porte, use o prepare.
+No consideramos la distinción entre armamento ficticia e histórica, ya que
+el armamento no situada en situaciones (históricas o novelescas) nos es
 indiferente.
-De esta forma, definimos 10 instancias de la clase \texttt{Artilleria}:
-% TODO tabla
-y al uso de material de artillería y armas, como son armas pequeñas e 
-improvisadas como zapas y piquetas, fusiles o bayonetas, bombas y minas 
-u hornilloss. 
+De esta forma, definimos 10 instancias de la clase \texttt{Artilleria},
+cuyo uso y descripción detallamos en la Tabla \ref{tab:armas}.
+\begin{table}
+		\centering
+		\begin{tabular}{|l|l|l|}
+				\hline
+				Arma francesa & Arma española & Descripción \\
+				\hline
+				Zapa\_Fr & Zapa\_Es & Zapas, piquetas, material de construcción y otros tipos de arma blanca, como dientes. \\ 
+				\hline
+				Bayoneta\_Fr & Bayoneta\_Es & Fusil, bayoneta y armas de fuego accionadas por una persona. \\
+				\hline
+				Cagnon\_Fr & Cagnon\_Es & Cañón, balas de cañón. \\
+				\hline
+				Bomba\_Fr & Bomba\_Es & Bombas. \\
+				\hline
+				Mina\_Fr & Mina\_Es & Minas, hornillos y grandes fuegos. \\
+				\hline
+		\end{tabular}
+		\caption{Clases en personajes\_zgz.ttl para anotar armamento.}
+		\label{tab:armas}
+\end{table}
 
 La selección de texto es análoga al caso de \ref{ss:gen}.
+Se ha de anotar el armamento sólo cuando es utilizado, no cuando es descrito
+en baterías ni similar.
 
 \subsubsection{Otros casos}
 No se anotarán las alusiones a personajes religiosos que formen parte de
@@ -435,15 +461,27 @@ ciudad o camino completamente externo a la ciudad y sus inmediaciones.
 Las otras características de las localizaciones son \texttt{L\_sub} y
 \texttt{L\_type}. \texttt{L\_sub} es un \textit{flag} para indicar si la 
 acción ocurre bajo tierra (\texttt{true}), como sería el caso de las minas o
-soldados minando, o en la superficie. \texttt{L\_type} recoge el tipo de
+soldados minando, o en la superficie. 
+\texttt{L\_type} recoge el tipo de
 localización con respecto a la siguiente clasificación:
 \begin{itemize}
-		\item fortificado. Como el reducto del Pilar.
-		\item vivienda\_humilde y vivienda\_palacio. Casa nº 1 de la calle Pabostre, bajo el ciprés de la casa de Jerónimo Candiola en Antón Trillo.
-		\item religioso. Santa Mónica, San Agustín...
-		\item edificio\_publico. Edificio público sin carácter religioso, como la Universidad o la Torre Nueva.
-		\item calle. Coso, Calle Pabostre (exterior) % TODO ejemplos...
+		\item fortificado. 
+				Cualquier lugar preparado específicamente para la guerra. Por ejemplo, reductos, murallas, frentes...
+		\item vivienda\_humilde.
+				Propiedad privada de personas humildes. Por ejemplo, interior de las casas de la calle Pabostre, propiedad privada como el jardín (porque ningún transeúnte curioso puede sorprender a los amantes bajo el árbol) o el interior de la casa de Jerónimo Candiola en la calle Antón Trillo.
+		\item vivienda\_palacio. 
+				Propiedad privada de personas relevantes en la ciudad por su 
+				título o familia. Por ejemplo, interior de casas que pertenezcan a nobles de la ciudad, como la de José Montoria. En especial, palacios.
+		\item religioso. 
+				Edificio público de carácter religioso, como son conventos, iglesias... Aunque el edificio haya sido fortificado, si su función original antes de los sitios era religiosa, se marcará como religioso.
+		\item edificio\_publico. 
+				Edificios públicos que carezcan de carácter religioso, como la Universidad, y que no sean fortificaciones.
+		\item calle. 
+				Vía pública, como el exterior de la calle Paboste, Puerta Quemada, calle Antón Trillo.
 \end{itemize}
+Al tratarse de categorías excluyentes, ha de anotarse la más específica
+que mejor se ajuste a la localización.
+
 Mientras el \textit{flag} \texttt{L\_sub} recoge el periodo de guerra
 subterránea o minas presentado por Esterán, la correspondencia con el
 resto de clasificaciones se recoge en la Tabla \ref{tab:spacelabels}.
@@ -469,12 +507,14 @@ resto de clasificaciones se recoge en la Tabla \ref{tab:spacelabels}.
 \end{table}
 
 Para anotar lugares seguimos las reglas análogas a \ref{ss:tropa}.
+Sobre qué anotar como localización, se eligirá la referencia que mejor 
+identifique la casa o estancia en la que están los personajes en conjunto.
 
-\subsubsection{Ejemplos de anotación de LOC y \texttt{L\_link}}
-
-\subsubsection{Ejemplos de anotación de \texttt{L\_sub}}
-
-\subsubsection{Ejemplos de anotación de \texttt{L\_type}}
+%\subsubsection{Ejemplos de anotación de LOC y \texttt{L\_link}}
+%
+%\subsubsection{Ejemplos de anotación de \texttt{L\_sub}}
+%
+%\subsubsection{Ejemplos de anotación de \texttt{L\_type}}
 
 \subsection{TIMEX}
 Las expresiones temporales a anotar son las referentes a fechas y horas,
@@ -486,6 +526,69 @@ un subconjunto de la notación normalizada de TIMEX3 y ciertos valores fuzzy
 específicos del caso de estudio (relativos a los sitios), 
 en la característica \texttt{T\_value}.
 
+El formato estándar para un valor temporal de tipo \texttt{TIME} (hora), que 
+suponemos siempre expresado en la zona horaria de Zaragoza, es 
+YYYY-MM-DDTHH:NN, donde Y son los dígitos para el año, M son los dígitos del
+día del mes, D son los dígitos del día, H son los dígitos de la hora y
+N son los dígitos del minuto. Por ejemplo,
+1808-12-18T22:00 son las 10 de la noche del 18 de diciembre de 1808.
+Si no se conociera la hora del día precisa, pero se conoce el 
+momento del día, este se anotará con formato YYYY-MM-DDTCC, con CC el
+código como queda recogido en la Tabla \ref{tab:momday}.
+
+\begin{table}
+		\begin{tabular}{|c|c|l|}
+				\hline
+				Código & Significado & Ejemplo \\
+				\hline
+				DA & amanecer & Al amanecer  \\
+				\hline
+				MO & mañana & A la mañana siguiente \\
+				\hline
+				MI & mediodía & el mediodía del 23 de junio  \\
+				\hline
+				AF & tarde & Esa misma tarde \\
+				\hline
+				EV & anochecer & Al caer la tarde. Al anochecer. \\
+				\hline
+				NI & noche & Por la noche. Desde la madrugada. \\
+				\hline
+				DT & mañana y tarde & Desde la mañana hasta bien avanzada la tarde \\
+				\hline
+		\end{tabular}
+\end{table}
+
+Si no se conociera parte de esta
+información se enmascara con la letra ``X''. Por ejemplo, ``una tarde de
+septiembre de 1808'' sería 1808-09-XXTAF. (ver cap 5)
+
+Las expresiones de tipo \texttt{DATE} (día)
+siguen el formato análogo
+YYYY-MM-DD, donde Y son los dígitos para el año, M son los dígitos del
+día del mes y D son los dígitos del día, admitiendo también el 
+enmascaramiento. Pueden anotarse expresiones temporales superiores acortando
+la expresión general, obteniendo meses (1808-09), años (1808) y décadas (180),
+siguiendo el ejemplo anterior.
+
+Las estaciones del año se pueden anotar con YYYY-EE, donde Y son los dígitos
+para el año y EE representa el código de la estación, entre SP para primavera,
+SU para verano, FA para otoño y WI para invierno. 
+
+Por último, se admiten 5 momentos fuzzy relacionados con los sitios de 
+Zaragoza:
+\begin{itemize}
+		\item PRE\_1\_SITIO. Ocurrido antes del primer sitio 
+				(antes del 14 de junio de 1808).
+		\item EN\_1\_SITIO. Ocurrido durante el primer sitio 
+				(15 de junio al 14 de agosto de 1808).
+		\item ENTRE\_SITIOS. Ocurrido entre el primer y el segundo sitio 
+				(15 de agosto a 20 de diciembre de 1808).
+		\item EN\_2\_SITIO. Ocurrido durante el segundo sitio 
+				(21 de diciembre de 1808 a 21 de febrero de 1809).
+		\item POST\_2\_SITIO. Ocurrido tras el segundo sitio 
+				(21 de febrero de 1809 en adelante).
+\end{itemize}
+
 Evitar anotar expresiones como ``más tarde'', o ``mientras'', que no aportan
 información más específica ni información nueva, respectivamente.
 
@@ -495,8 +598,10 @@ y ``al amanecer'' en vez de solo ``amanecer'', también incluyendo la
 preposición si está articulada.
 
 \subsubsection{Casos extremos y proceso de toma de decisiones}
-Decidir fechas: se anota tras una leída exhaustiva la fecha en la que se
-suceden la mayoría de los eventos narrados en cada capítulo. 
+Decidir fechas: se pone a disposición del anotador la fecha en la que se
+suceden la mayoría de los eventos narrados en cada capítulo,
+obtenida tras una leída exhaustiva de la novela y contrastado con el estudio
+temporal de Esterán.
 
 \subsection{SIT}
 \label{sec:sit}
@@ -505,11 +610,67 @@ en un tiempo determinados. Textualmente se anota en la forma verbal de una
 frase, aunque alguno de los referentes de personaje, localización o tiempo
 estén fuera de la frase. 
 
-Se preferirá anotar de la forma verbal más informativa
-sobre la labor que realizan aquella que esté en la misma frase que el
-personaje más específico, y la forma verbal completa, mientras esta no 
+Se ha de anotar la forma verbal completa, mientras esta no 
 esté interrumpida por otras palabras ajenas a la conjugación o perífrasis, 
 en cuyo caso se preferirá el verbo principal.
+
+De cara a seleccionar la forma verbal entre las presentes en el texto, se
+primará por utilizar una perteneciente a una oración en la que se describa
+la situación del personaje en el espacio y el tiempo. Es preferible que la 
+forma verbal, de ser posible, describa el tipo de situación. Primaremos la
+proximidad a la referencia del lugar a la proximidad a la referencia del
+personaje, y a su vez esta a la proximidad a la referencia del tiempo.
+(ejemplo: Al entrar en el reducto Mateo del Busto... párrafo 12 cap 9).
+
+Las características de un SIT son:
+\begin{itemize}
+		\item S\_cuando. Enlace con un TIMEX.
+		\item S\_donde. Enlace con un LOC.
+		\item S\_quien. Enlace(s) con un(os) PER.
+		\item S\_que. Tipo de labor realizada. 
+		\item S\_novelesco. Flag con valor falso si los hechos son históricos
+				de forma contrastada por el autor o para aportar una visión
+				de la situación histórica del sitio. 
+\end{itemize}
+
+Sobre el tipo de labor realizado en la situación, distinguimos estos tipos:
+\begin{itemize}
+		\item comer.
+				El personaje PER (quien) se alimenta a uno mismo durante el TIMEX (cuando) de la situación SIT.
+		\item cuidar\_enfermos.
+				Labor humanitaria de cuidar enfermos de tisis o heridos por la guerra realizada por el personaje PER unido a la SIT.
+		\item curar\_heridos.
+				Labor humanitaria de atención, curación y cuidado de heridos realizada por el personaje PER unido a la SIT.
+		\item destruir\_lugar.
+				Acción destructiva que tiene como efecto la destrucción del lugar LOC.
+		\item enfermar.
+				PER relacionado con esta SIT cae enfermo de la epidemia de la ciudad. No confundir con herirse, reservada para heridas contraídas en la batalla, o con estar\_enfermo, para gente ya enferma o nombrar a los enfermos en los hospitales etc.
+		\item enterrar\_muertos.
+				PER relacionado con la SIT realiza la labor de enterrar muertos. También mover y organizar cadáveres, no necesariamente soterrándolos.
+		\item estar\_enfermo.
+				PER mencionado (normalmente genérica) yace enferma en el lugar LOC y tiempo (cuando) que une la SIT. Normalmente ya ha caído enferma con anterioridad / en menciones anteriores.
+		\item estar\_muerto.
+				PER mencionado (normalmente genérica) tiene situado su cadáver en el lugar LOC y tiempo (cuando) que une la SIT.
+		\item herirse.
+				PER relacionado con esta SIT acaba de recibir una herida durante la lucha, o está en un estado propio de condiciones de profunda extenuación o inanición, o aparece por primera vez muy desmejorado. No confundir con enfermar, reservado a la epidemia, ni con estar\_enfermo, para los momentos en los que se reitera que la persona está enferma, no que haya contraído la enfermedad.
+		\item llevar\_alimentos.
+				PER unida a la SIT lleva alimento a los soldados o a cualquier parte de la ciudad.
+		\item llevar\_municion.
+				PER unida a la SIT lleva munición a los soldados o a cualquier parte de la ciudad.
+		\item luchar.
+				PER relacionado con SIT batalla cuerpo a cuerpo, o mina o realiza labores ofensivas o defensivas en frentes de batalla.
+		\item morir.
+				PER relacionado con esta SIT muere. No confundir con estar\_muerto, para gente ya muerta o nombrar a los cadáveres.
+		\item posicion.
+				Tipo neutro de situación SIT que no se refiere a ninguna de las actividades restantes, como ir a hablar con tu amada en su jardín.
+		\item religiosa.
+				PER unida a SIT realiza una labor religiosa como dar la extremaunción, dar misa, confesar, etc. Acudir a oír misa no es una labor religiosa.
+\end{itemize}
+Ha de elegirse el que mejor se ajuste a la situación, utilizando posición
+como el por defecto cuando no se realiza ninguna de las labores especificadas.
+En el caso de describirse una posición seguida de una labor concreta para los
+mismos personajes en el mismo espacio y tiempo, se anotará solo la labor
+concreta.
 
 % TODO PARA TODOS LOS DE ARRIBA:::
 %Should include:
@@ -520,7 +681,7 @@ en cuyo caso se preferirá el verbo principal.
 %\end{itemize}
 
 % si hay comunes para todos, pero no creo que haya después de todo eso...
-\section{Casos extremos y procesos de toma de decisiones} % one chapter per each of these decisions
+%\section{Casos extremos y procesos de toma de decisiones} % one chapter per each of these decisions
 % justification
 % Decision procedures: flow charts, questions, priority rules...
 % Edge cases: listed with reasons

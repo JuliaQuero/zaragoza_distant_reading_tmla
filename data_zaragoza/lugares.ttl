@@ -19,54 +19,54 @@
     wgs84:long -8.800034e-01 .
 
 :lugar_100 a wgs84:SpatialThing ;
-    rdfs:label "Camino de Juslibol"@es ;
-    wgs84:lat 4.166195e+01 ;
-    wgs84:long -8.744276e-01 .
-
-:lugar_101 a wgs84:SpatialThing ;
     rdfs:label "Camino de Barcelona"@es ;
     wgs84:lat 4.166063e+01 ;
     wgs84:long -8.717899e-01 .
 
-:lugar_102 a wgs84:SpatialThing ;
+:lugar_101 a wgs84:SpatialThing ;
     rdfs:label "Camino de La Muela"@es ;
     wgs84:lat 4.165203e+01 ;
     wgs84:long -8.995606e-01 .
 
-:lugar_103 a wgs84:SpatialThing ;
+:lugar_102 a wgs84:SpatialThing ;
     rdfs:label "Camino de Alagón"@es ;
     wgs84:lat 4.165468e+01 ;
     wgs84:long -9.014757e-01 .
 
-:lugar_104 a wgs84:SpatialThing ;
+:lugar_103 a wgs84:SpatialThing ;
     rdfs:label "Calle de los Viejos"@es ;
     wgs84:lat 4.165037e+01 ;
     wgs84:long -8.741567e-01 .
 
-:lugar_105 a wgs84:SpatialThing ;
+:lugar_104 a wgs84:SpatialThing ;
     rdfs:label "Seminario conciliar de S Valero y S Braulio"@es ;
     wgs84:lat 4.165147e+01 ;
     wgs84:long -8.748943e-01 .
 
-:lugar_106 a wgs84:SpatialThing ;
+:lugar_105 a wgs84:SpatialThing ;
     rdfs:label "Calle de Pomar (Calle Tomás Castellano)"@es ;
     wgs84:lat 4.164881e+01 ;
     wgs84:long -8.828938e-01 .
 
-:lugar_107 a wgs84:SpatialThing ;
+:lugar_106 a wgs84:SpatialThing ;
     rdfs:label "Fuerte de San José"@es ;
     wgs84:lat 4.164875e+01 ;
     wgs84:long -8.692746e-01 .
 
-:lugar_108 a wgs84:SpatialThing ;
+:lugar_107 a wgs84:SpatialThing ;
     rdfs:label "Casa de las Monas"@es ;
     wgs84:lat 4.165449e+01 ;
     wgs84:long -8.840806e-01 .
 
-:lugar_109 a wgs84:SpatialThing ;
+:lugar_108 a wgs84:SpatialThing ;
     rdfs:label "Casa de González"@es ;
     wgs84:lat 4.165242e+01 ;
     wgs84:long -8.692541e-01 .
+
+:lugar_109 a wgs84:SpatialThing ;
+    rdfs:label "Iglesia de San Pablo"@es ;
+    wgs84:lat 4.165588e+01 ;
+    wgs84:long -8.845592e-01 .
 
 :lugar_11 a wgs84:SpatialThing ;
     rdfs:label "Monasterio de Santa Engracia. Plaza de Santa Engracia."@es ;
@@ -74,34 +74,34 @@
     wgs84:long -8.791409e-01 .
 
 :lugar_110 a wgs84:SpatialThing ;
-    rdfs:label "Iglesia de San Pablo"@es ;
-    wgs84:lat 4.165588e+01 ;
-    wgs84:long -8.845592e-01 .
-
-:lugar_111 a wgs84:SpatialThing ;
     rdfs:label "Subida del Trenque (Calle Alfonso)"@es ;
     wgs84:lat 4.165308e+01 ;
     wgs84:long -8.819628e-01 .
 
-:lugar_112 a wgs84:SpatialThing ;
+:lugar_111 a wgs84:SpatialThing ;
     rdfs:label "Batería Alta de Palafox"@es ;
     wgs84:lat 4.164981e+01 ;
     wgs84:long -8.720821e-01 .
 
-:lugar_113 a wgs84:SpatialThing ;
+:lugar_112 a wgs84:SpatialThing ;
     rdfs:label "Palacio de los Urriés (Palacio de Fuenclara)"@es ;
     wgs84:lat 4.16541e+01 ;
     wgs84:long -8.821724e-01 .
 
-:lugar_114 a wgs84:SpatialThing ;
+:lugar_113 a wgs84:SpatialThing ;
     rdfs:label "Huerta de Campo Real"@es ;
     wgs84:lat 4.164963e+01 ;
     wgs84:long -8.76672e-01 .
 
-:lugar_115 a wgs84:SpatialThing ;
+:lugar_114 a wgs84:SpatialThing ;
     rdfs:label "Audiencia de Zaragoza"@es ;
     wgs84:lat 4.165571e+01 ;
     wgs84:long -8.757233e-01 .
+
+:lugar_115 a wgs84:SpatialThing ;
+    rdfs:label "Calle del Rincón"@es ;
+    wgs84:lat 4.165043e+01 ;
+    wgs84:long -8.748592e-01 .
 
 :lugar_12 a wgs84:SpatialThing ;
     rdfs:label "Monasterio de Santa Catalina. Calle Arquitecto Magdalena 1."@es ;
@@ -459,7 +459,7 @@
     wgs84:long -8.736859e-01 .
 
 :lugar_77 a wgs84:SpatialThing ;
-    rdfs:label "Batería de los Mártires"@es ;
+    rdfs:label "Batería de los Mártires. Reducto de Santa Engracia."@es ;
     wgs84:lat 4.164826e+01 ;
     wgs84:long -8.826982e-01 .
 
@@ -469,7 +469,7 @@
     wgs84:long -8.826311e-01 .
 
 :lugar_79 a wgs84:SpatialThing ;
-    rdfs:label "Batería del PIlar"@es ;
+    rdfs:label "Batería del Pilar. Reducto inconquistable del Pilar"@es ;
     wgs84:lat 4.164781e+01 ;
     wgs84:long -8.826311e-01 .
 
@@ -489,44 +489,44 @@
     wgs84:long -8.832835e-01 .
 
 :lugar_82 a wgs84:SpatialThing ;
-    rdfs:label "Puente de la Huerva (2)"@es ;
-    wgs84:lat 4.164967e+01 ;
-    wgs84:long -8.732757e-01 .
-
-:lugar_83 a wgs84:SpatialThing ;
     rdfs:label "Colegio del Carmen o de San José"@es ;
     wgs84:lat 4.165013e+01 ;
     wgs84:long -8.853132e-01 .
 
-:lugar_84 a wgs84:SpatialThing ;
+:lugar_83 a wgs84:SpatialThing ;
     rdfs:label "Calle Rufas"@es ;
     wgs84:lat 4.165074e+01 ;
     wgs84:long -8.772389e-01 .
 
-:lugar_85 a wgs84:SpatialThing ;
+:lugar_84 a wgs84:SpatialThing ;
     rdfs:label "Puerta de San Ildefonso. La Triperia"@es ;
     wgs84:lat 4.165757e+01 ;
     wgs84:long -8.816434e-01 .
 
-:lugar_86 a wgs84:SpatialThing ;
-    rdfs:label "Recinto de Torrero"@es ;
+:lugar_85 a wgs84:SpatialThing ;
+    rdfs:label "Recinto de Torrero. Fortificacion defensores. Cuartel de San Fernando"@es ;
     wgs84:lat 4.163357e+01 ;
     wgs84:long -8.82124e-01 .
 
-:lugar_87 a wgs84:SpatialThing ;
+:lugar_86 a wgs84:SpatialThing ;
     rdfs:label "Puente de América"@es ;
     wgs84:lat 4.163329e+01 ;
     wgs84:long -8.849879e-01 .
 
-:lugar_88 a wgs84:SpatialThing ;
-    rdfs:label "Monte de Torrero"@es ;
+:lugar_87 a wgs84:SpatialThing ;
+    rdfs:label "Monte de Torrero. Frente Frances"@es ;
     wgs84:lat 4.163142e+01 ;
     wgs84:long -8.839472e-01 .
 
-:lugar_89 a wgs84:SpatialThing ;
+:lugar_88 a wgs84:SpatialThing ;
     rdfs:label "Barranco de La Muerte"@es ;
     wgs84:lat 4.16246e+01 ;
     wgs84:long -8.740883e-01 .
+
+:lugar_89 a wgs84:SpatialThing ;
+    rdfs:label "La Casa-Blanca"@es ;
+    wgs84:lat 4.162885e+01 ;
+    wgs84:long -9.08954e-01 .
 
 :lugar_9 a wgs84:SpatialThing ;
     rdfs:label "Convento de Jerusalén. Paseo de la Independencia, 21."@es ;
@@ -534,52 +534,52 @@
     wgs84:long -8.820785e-01 .
 
 :lugar_90 a wgs84:SpatialThing ;
-    rdfs:label "La Casa-Blanca"@es ;
-    wgs84:lat 4.162885e+01 ;
-    wgs84:long -9.08954e-01 .
-
-:lugar_91 a wgs84:SpatialThing ;
     rdfs:label "Calle de los Clavos"@es ;
     wgs84:lat 4.165001e+01 ;
     wgs84:long -8.741386e-01 .
 
-:lugar_92 a wgs84:SpatialThing ;
+:lugar_91 a wgs84:SpatialThing ;
     rdfs:label "Frente Frances Barcelona Juslibol"@es ;
     wgs84:lat 4.166494e+01 ;
     wgs84:long -8.711025e-01 .
 
-:lugar_93 a wgs84:SpatialThing ;
+:lugar_92 a wgs84:SpatialThing ;
     rdfs:label "Calle de San Pedro"@es ;
     wgs84:lat 4.165372e+01 ;
     wgs84:long -8.777879e-01 .
 
-:lugar_94 a wgs84:SpatialThing ;
+:lugar_93 a wgs84:SpatialThing ;
     rdfs:label "Calle de La Cuchillería"@es ;
     wgs84:lat 4.165528e+01 ;
     wgs84:long -8.766038e-01 .
 
-:lugar_95 a wgs84:SpatialThing ;
+:lugar_94 a wgs84:SpatialThing ;
     rdfs:label "Plaza de la Seo"@es ;
     wgs84:lat 4.165518e+01 ;
     wgs84:long -8.765481e-01 .
 
-:lugar_96 a wgs84:SpatialThing ;
+:lugar_95 a wgs84:SpatialThing ;
     rdfs:label "Iglesia de San Juan de los Panetes"@es ;
     wgs84:lat 4.165746e+01 ;
     wgs84:long -8.814816e-01 .
 
-:lugar_97 a wgs84:SpatialThing ;
+:lugar_96 a wgs84:SpatialThing ;
     rdfs:label "Arboleda de Macanaz"@es ;
     wgs84:lat 4.165917e+01 ;
     wgs84:long -8.793027e-01 .
 
-:lugar_98 a wgs84:SpatialThing ;
+:lugar_97 a wgs84:SpatialThing ;
     rdfs:label "Monasterio de Altabás."@es ;
     wgs84:lat 4.165881e+01 ;
     wgs84:long -8.749419e-01 .
 
-:lugar_99 a wgs84:SpatialThing ;
+:lugar_98 a wgs84:SpatialThing ;
     rdfs:label "Convento de San Lázaro"@es ;
     wgs84:lat 4.165857e+01 ;
     wgs84:long -8.744948e-01 .
+
+:lugar_99 a wgs84:SpatialThing ;
+    rdfs:label "Camino de Juslibol"@es ;
+    wgs84:lat 4.166195e+01 ;
+    wgs84:long -8.744276e-01 .
 
