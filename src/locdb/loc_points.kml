@@ -3,7 +3,129 @@
 <Document id="14nzVq6PP45_-dq18AQLk_KE4rMXLIiL9">
 	<ex:extension>base64;Co4BCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAAGgIIAA</ex:extension>
 	<name>Mapa Rudorff zonas de combate</name>
-	<gx:CascadingStyle kml:id="__managed_style_043909649843FD2990BF_highlight">
+	<StyleMap id="__managed_style_13C5F4C1BB44015091BB">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_13C5F4C1BB44015091BB_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_13C5F4C1BB44015091BB_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0F5F7CE80044015091BB_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.8209</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_09A461F92B44015091B8_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.73134</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1907DF151C44015091B9_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>5.73134</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_09A461F92B44015091B8_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.8209</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0D51F069EB44015091BC_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.8209</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_13C5F4C1BB44015091BB_highlight">
 		<ex:extension>base64;EgIYAQ</ex:extension>
 		<Style>
 			<IconStyle>
@@ -26,7 +148,7 @@
 			</BalloonStyle>
 		</Style>
 	</gx:CascadingStyle>
-	<gx:CascadingStyle kml:id="__managed_style_009623FDB043FD2990BE_highlight">
+	<gx:CascadingStyle kml:id="__managed_style_0F5F7CE80044015091BB_highlight">
 		<ex:extension>base64;EgIYAQ</ex:extension>
 		<Style>
 			<IconStyle>
@@ -49,17 +171,27 @@
 			</BalloonStyle>
 		</Style>
 	</gx:CascadingStyle>
-	<StyleMap id="__managed_style_009623FDB043FD2990BE">
+	<StyleMap id="__managed_style_0D51F069EB44015091BC">
 		<Pair>
 			<key>normal</key>
-			<styleUrl>#__managed_style_009623FDB043FD2990BE_normal</styleUrl>
+			<styleUrl>#__managed_style_0D51F069EB44015091BC_normal</styleUrl>
 		</Pair>
 		<Pair>
 			<key>highlight</key>
-			<styleUrl>#__managed_style_009623FDB043FD2990BE_highlight</styleUrl>
+			<styleUrl>#__managed_style_0D51F069EB44015091BC_highlight</styleUrl>
 		</Pair>
 	</StyleMap>
-	<gx:CascadingStyle kml:id="__managed_style_026787E66843FD2990BB_highlight">
+	<StyleMap id="__managed_style_04B886CB6D44015091B9">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_04B886CB6D44015091B9_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_04B886CB6D44015091B9_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0D51F069EB44015091BC_highlight">
 		<ex:extension>base64;EgIYAQ</ex:extension>
 		<Style>
 			<IconStyle>
@@ -82,74 +214,7 @@
 			</BalloonStyle>
 		</Style>
 	</gx:CascadingStyle>
-	<gx:CascadingStyle kml:id="__managed_style_026787E66843FD2990BB_normal">
-		<ex:extension>base64;EgIYAQ</ex:extension>
-		<Style>
-			<IconStyle>
-				<Icon>
-					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
-				</Icon>
-				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
-			</IconStyle>
-			<LabelStyle>
-			</LabelStyle>
-			<LineStyle>
-				<color>ff2dc0fb</color>
-				<width>3.8209</width>
-			</LineStyle>
-			<PolyStyle>
-				<color>40ffffff</color>
-			</PolyStyle>
-			<BalloonStyle>
-			</BalloonStyle>
-		</Style>
-	</gx:CascadingStyle>
-	<gx:CascadingStyle kml:id="__managed_style_009623FDB043FD2990BE_normal">
-		<ex:extension>base64;EgIYAQ</ex:extension>
-		<Style>
-			<IconStyle>
-				<Icon>
-					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
-				</Icon>
-				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
-			</IconStyle>
-			<LabelStyle>
-			</LabelStyle>
-			<LineStyle>
-				<color>ff2dc0fb</color>
-				<width>3.8209</width>
-			</LineStyle>
-			<PolyStyle>
-				<color>40ffffff</color>
-			</PolyStyle>
-			<BalloonStyle>
-			</BalloonStyle>
-		</Style>
-	</gx:CascadingStyle>
-	<gx:CascadingStyle kml:id="__managed_style_1B72248A9043FD2990BE_highlight">
-		<ex:extension>base64;EgIYAQ</ex:extension>
-		<Style>
-			<IconStyle>
-				<scale>1.2</scale>
-				<Icon>
-					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
-				</Icon>
-				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
-			</IconStyle>
-			<LabelStyle>
-			</LabelStyle>
-			<LineStyle>
-				<color>ff2dc0fb</color>
-				<width>5.73134</width>
-			</LineStyle>
-			<PolyStyle>
-				<color>40ffffff</color>
-			</PolyStyle>
-			<BalloonStyle>
-			</BalloonStyle>
-		</Style>
-	</gx:CascadingStyle>
-	<gx:CascadingStyle kml:id="__managed_style_043909649843FD2990BF_normal">
+	<gx:CascadingStyle kml:id="__managed_style_18B717942344015091B8_normal">
 		<ex:extension>base64;EgIYAQ</ex:extension>
 		<Style>
 			<IconStyle>
@@ -168,42 +233,11 @@
 				<color>40ffffff</color>
 			</PolyStyle>
 			<BalloonStyle>
+				<displayMode>hide</displayMode>
 			</BalloonStyle>
 		</Style>
 	</gx:CascadingStyle>
-	<gx:CascadingStyle kml:id="__managed_style_1B72248A9043FD2990BE_normal">
-		<ex:extension>base64;EgIYAQ</ex:extension>
-		<Style>
-			<IconStyle>
-				<Icon>
-					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
-				</Icon>
-				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
-			</IconStyle>
-			<LabelStyle>
-			</LabelStyle>
-			<LineStyle>
-				<color>ff2dc0fb</color>
-				<width>3.8209</width>
-			</LineStyle>
-			<PolyStyle>
-				<color>40ffffff</color>
-			</PolyStyle>
-			<BalloonStyle>
-			</BalloonStyle>
-		</Style>
-	</gx:CascadingStyle>
-	<StyleMap id="__managed_style_1A2672395443FD2990BC">
-		<Pair>
-			<key>normal</key>
-			<styleUrl>#__managed_style_1A2672395443FD2990BC_normal</styleUrl>
-		</Pair>
-		<Pair>
-			<key>highlight</key>
-			<styleUrl>#__managed_style_1A2672395443FD2990BC_highlight</styleUrl>
-		</Pair>
-	</StyleMap>
-	<gx:CascadingStyle kml:id="__managed_style_1ABA75949743FD2990BF_highlight">
+	<gx:CascadingStyle kml:id="__managed_style_04B886CB6D44015091B9_highlight">
 		<ex:extension>base64;EgIYAQ</ex:extension>
 		<Style>
 			<IconStyle>
@@ -223,20 +257,31 @@
 				<color>40ffffff</color>
 			</PolyStyle>
 			<BalloonStyle>
+				<displayMode>hide</displayMode>
 			</BalloonStyle>
 		</Style>
 	</gx:CascadingStyle>
-	<StyleMap id="__managed_style_03AF5AF5E943FD2990BC">
+	<StyleMap id="__managed_style_18B717942344015091B8">
 		<Pair>
 			<key>normal</key>
-			<styleUrl>#__managed_style_03AF5AF5E943FD2990BC_normal</styleUrl>
+			<styleUrl>#__managed_style_18B717942344015091B8_normal</styleUrl>
 		</Pair>
 		<Pair>
 			<key>highlight</key>
-			<styleUrl>#__managed_style_03AF5AF5E943FD2990BC_highlight</styleUrl>
+			<styleUrl>#__managed_style_18B717942344015091B8_highlight</styleUrl>
 		</Pair>
 	</StyleMap>
-	<gx:CascadingStyle kml:id="__managed_style_03AF5AF5E943FD2990BC_highlight">
+	<StyleMap id="__managed_style_09A461F92B44015091B8">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_09A461F92B44015091B8_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_09A461F92B44015091B8_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_18B717942344015091B8_highlight">
 		<ex:extension>base64;EgIYAQ</ex:extension>
 		<Style>
 			<IconStyle>
@@ -260,7 +305,7 @@
 			</BalloonStyle>
 		</Style>
 	</gx:CascadingStyle>
-	<gx:CascadingStyle kml:id="__managed_style_1ABA75949743FD2990BF_normal">
+	<gx:CascadingStyle kml:id="__managed_style_1907DF151C44015091B9_normal">
 		<ex:extension>base64;EgIYAQ</ex:extension>
 		<Style>
 			<IconStyle>
@@ -282,17 +327,27 @@
 			</BalloonStyle>
 		</Style>
 	</gx:CascadingStyle>
-	<StyleMap id="__managed_style_1ABA75949743FD2990BF">
+	<StyleMap id="__managed_style_0F5F7CE80044015091BB">
 		<Pair>
 			<key>normal</key>
-			<styleUrl>#__managed_style_1ABA75949743FD2990BF_normal</styleUrl>
+			<styleUrl>#__managed_style_0F5F7CE80044015091BB_normal</styleUrl>
 		</Pair>
 		<Pair>
 			<key>highlight</key>
-			<styleUrl>#__managed_style_1ABA75949743FD2990BF_highlight</styleUrl>
+			<styleUrl>#__managed_style_0F5F7CE80044015091BB_highlight</styleUrl>
 		</Pair>
 	</StyleMap>
-	<gx:CascadingStyle kml:id="__managed_style_03AF5AF5E943FD2990BC_normal">
+	<StyleMap id="__managed_style_1907DF151C44015091B9">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1907DF151C44015091B9_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_1907DF151C44015091B9_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_13C5F4C1BB44015091BB_normal">
 		<ex:extension>base64;EgIYAQ</ex:extension>
 		<Style>
 			<IconStyle>
@@ -311,65 +366,10 @@
 				<color>40ffffff</color>
 			</PolyStyle>
 			<BalloonStyle>
-				<displayMode>hide</displayMode>
 			</BalloonStyle>
 		</Style>
 	</gx:CascadingStyle>
-	<StyleMap id="__managed_style_043909649843FD2990BF">
-		<Pair>
-			<key>normal</key>
-			<styleUrl>#__managed_style_043909649843FD2990BF_normal</styleUrl>
-		</Pair>
-		<Pair>
-			<key>highlight</key>
-			<styleUrl>#__managed_style_043909649843FD2990BF_highlight</styleUrl>
-		</Pair>
-	</StyleMap>
-	<gx:CascadingStyle kml:id="__managed_style_1A2672395443FD2990BC_highlight">
-		<ex:extension>base64;EgIYAQ</ex:extension>
-		<Style>
-			<IconStyle>
-				<scale>1.2</scale>
-				<Icon>
-					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
-				</Icon>
-				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
-			</IconStyle>
-			<LabelStyle>
-			</LabelStyle>
-			<LineStyle>
-				<color>ff2dc0fb</color>
-				<width>5.73134</width>
-			</LineStyle>
-			<PolyStyle>
-				<color>40ffffff</color>
-			</PolyStyle>
-			<BalloonStyle>
-				<displayMode>hide</displayMode>
-			</BalloonStyle>
-		</Style>
-	</gx:CascadingStyle>
-	<StyleMap id="__managed_style_026787E66843FD2990BB">
-		<Pair>
-			<key>normal</key>
-			<styleUrl>#__managed_style_026787E66843FD2990BB_normal</styleUrl>
-		</Pair>
-		<Pair>
-			<key>highlight</key>
-			<styleUrl>#__managed_style_026787E66843FD2990BB_highlight</styleUrl>
-		</Pair>
-	</StyleMap>
-	<StyleMap id="__managed_style_1B72248A9043FD2990BE">
-		<Pair>
-			<key>normal</key>
-			<styleUrl>#__managed_style_1B72248A9043FD2990BE_normal</styleUrl>
-		</Pair>
-		<Pair>
-			<key>highlight</key>
-			<styleUrl>#__managed_style_1B72248A9043FD2990BE_highlight</styleUrl>
-		</Pair>
-	</StyleMap>
-	<gx:CascadingStyle kml:id="__managed_style_1A2672395443FD2990BC_normal">
+	<gx:CascadingStyle kml:id="__managed_style_04B886CB6D44015091B9_normal">
 		<ex:extension>base64;EgIYAQ</ex:extension>
 		<Style>
 			<IconStyle>
@@ -404,7 +404,7 @@
 			<range>564.2447498539696</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8851871802126821,41.65260395558377,208.6992440780484</coordinates>
 		</Point>
@@ -421,7 +421,7 @@
 			<range>472.4591849845456</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8859292557385301,41.65087616804013,210.184599238915</coordinates>
 		</Point>
@@ -438,7 +438,7 @@
 			<range>1131.447981200618</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8870953212307142,41.65062840168083,210.1785967329784</coordinates>
 		</Point>
@@ -455,7 +455,7 @@
 			<range>171.0883352852579</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8845852076960581,41.65084928920948,210.2648332296831</coordinates>
 		</Point>
@@ -472,7 +472,7 @@
 			<range>321.7674500334761</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8842585386212876,41.65146375546397,209.4569801684104</coordinates>
 		</Point>
@@ -489,7 +489,7 @@
 			<range>578.3082218174968</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8838561638773934,41.6526943178952,206.5861461243587</coordinates>
 		</Point>
@@ -506,7 +506,7 @@
 			<range>619.4881870863901</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8825588057049616,41.65164241411863,208.8946603003586</coordinates>
 		</Point>
@@ -523,7 +523,7 @@
 			<range>335.2257085225211</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8813860977868082,41.65237810850135,205.6589963776044</coordinates>
 		</Point>
@@ -540,7 +540,7 @@
 			<range>615.4283524273342</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_03AF5AF5E943FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_18B717942344015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8895997053948523,41.64842143350016,212.3422324857698</coordinates>
 		</Point>
@@ -557,7 +557,7 @@
 			<range>599.3534820361674</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_03AF5AF5E943FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_18B717942344015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8817680241424097,41.65101983130283,212.66148883114</coordinates>
 		</Point>
@@ -574,7 +574,7 @@
 			<range>1458.761761228089</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_03AF5AF5E943FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_18B717942344015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8807526869599591,41.65165925611167,207.2653777504501</coordinates>
 		</Point>
@@ -591,7 +591,7 @@
 			<range>758.6598902948754</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_03AF5AF5E943FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_18B717942344015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8827397159689909,41.64911566170127,207.705971137175</coordinates>
 		</Point>
@@ -608,7 +608,7 @@
 			<range>749.1802985119284</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_03AF5AF5E943FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_18B717942344015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8790039294403762,41.65030356359918,212.6852200347601</coordinates>
 		</Point>
@@ -625,7 +625,7 @@
 			<range>1359.235388079687</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_03AF5AF5E943FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_18B717942344015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8800549518952538,41.65185112678311,216.655009174249</coordinates>
 		</Point>
@@ -642,7 +642,7 @@
 			<range>247.379315729886</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_03AF5AF5E943FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_18B717942344015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8819329217187333,41.65287509299873,204.4697089383934</coordinates>
 		</Point>
@@ -659,7 +659,7 @@
 			<range>366.5900299953501</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_03AF5AF5E943FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_18B717942344015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8824840066388806,41.6531059245457,204.1576521206777</coordinates>
 		</Point>
@@ -676,7 +676,7 @@
 			<range>900.0587753810396</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_03AF5AF5E943FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_18B717942344015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8785939399604703,41.64921709179522,204.0264368173153</coordinates>
 		</Point>
@@ -693,7 +693,7 @@
 			<range>432.7943393858005</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_03AF5AF5E943FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_18B717942344015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.878201548498927,41.65123031177594,205.123071105664</coordinates>
 		</Point>
@@ -710,7 +710,7 @@
 			<range>354.4760954467711</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.870363702542627,41.65036320608078,203.2614553052753</coordinates>
 		</Point>
@@ -727,7 +727,7 @@
 			<range>881.3896826487326</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8707352186890138,41.65128169948436,209.219461788765</coordinates>
 		</Point>
@@ -744,7 +744,7 @@
 			<range>458.786162859833</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8748885909398096,41.64938216494725,202.1917281486406</coordinates>
 		</Point>
@@ -761,7 +761,7 @@
 			<range>211.5817221171165</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8763645743435877,41.6496709835256,203.578034837385</coordinates>
 		</Point>
@@ -778,7 +778,7 @@
 			<range>191.33673804914</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8727327564644327,41.6516037082425,202.0335553931061</coordinates>
 		</Point>
@@ -795,7 +795,7 @@
 			<range>217.6744871936171</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8725135054255884,41.65313977624092,200.7298782451666</coordinates>
 		</Point>
@@ -812,7 +812,7 @@
 			<range>727.7915462707462</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8718954671581947,41.65402128149951,218.6169926658067</coordinates>
 		</Point>
@@ -829,7 +829,7 @@
 			<range>805.3036501264432</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8677276144948098,41.64997839023181,194.1378347977837</coordinates>
 		</Point>
@@ -846,7 +846,7 @@
 			<range>164.4890701299482</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8733735704204315,41.65214560972051,202.3742785695764</coordinates>
 		</Point>
@@ -863,7 +863,7 @@
 			<range>164.4890701299482</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.873648858640641,41.65229602769899,202.7386434858874</coordinates>
 		</Point>
@@ -880,7 +880,7 @@
 			<range>189.1136238401486</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8719663069325512,41.65305073421677,215.7553053393684</coordinates>
 		</Point>
@@ -897,7 +897,7 @@
 			<range>83.55954513664983</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8766561051910704,41.65016020760089,209.687539336627</coordinates>
 		</Point>
@@ -914,7 +914,7 @@
 			<range>83.53617632209534</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8831216939236275,41.65542168284482,211.8387515000599</coordinates>
 		</Point>
@@ -931,7 +931,7 @@
 			<range>161.5952193730846</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1A2672395443FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_04B886CB6D44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8837966306949896,41.65691538062178,203.0915967730839</coordinates>
 		</Point>
@@ -948,7 +948,7 @@
 			<range>617.1605071378872</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_03AF5AF5E943FD2990BC</styleUrl>
+		<styleUrl>#__managed_style_18B717942344015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8833778775729317,41.65250427140067,206.1223946264704</coordinates>
 		</Point>
@@ -965,7 +965,7 @@
 			<range>290.2990147843229</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1ABA75949743FD2990BF</styleUrl>
+		<styleUrl>#__managed_style_0D51F069EB44015091BC</styleUrl>
 		<Point>
 			<coordinates>-0.8925169379330478,41.6585982572453,199.7320419852462</coordinates>
 		</Point>
@@ -982,7 +982,7 @@
 			<range>680.9297779396002</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8934704451153785,41.65615681500612,206.9033775886949</coordinates>
 		</Point>
@@ -999,7 +999,7 @@
 			<range>151.6181204198801</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.87542629092071,41.65701248387165,206.4786838342508</coordinates>
 		</Point>
@@ -1016,7 +1016,7 @@
 			<range>108.5886986100741</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8769833862967868,41.65036798164143,212.209069190343</coordinates>
 		</Point>
@@ -1033,7 +1033,7 @@
 			<range>199.3020445555157</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8789044223975206,41.65145496938967,205.3176013817804</coordinates>
 		</Point>
@@ -1050,7 +1050,7 @@
 			<range>219.6600194203711</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8837978259455681,41.65370310293779,225.2622570405422</coordinates>
 		</Point>
@@ -1067,7 +1067,7 @@
 			<range>166.3655981069132</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8842466912800895,41.65734122526852,202.3146614976384</coordinates>
 		</Point>
@@ -1084,7 +1084,7 @@
 			<range>546.335882380663</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8846650206391227,41.65456323762123,207.0878758970111</coordinates>
 		</Point>
@@ -1101,7 +1101,7 @@
 			<range>193.6584613546074</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8820799742055407,41.65477462063305,206.4756906518516</coordinates>
 		</Point>
@@ -1118,7 +1118,7 @@
 			<range>168.7040904055175</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8761495638026162,41.65578351170198,201.0103271903465</coordinates>
 		</Point>
@@ -1135,7 +1135,7 @@
 			<range>91.72847844220087</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8703516166775283,41.65323790456456,207.1022839707039</coordinates>
 		</Point>
@@ -1152,7 +1152,7 @@
 			<range>283.8968519339688</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8747795923890245,41.65950127341808,207.9571023246963</coordinates>
 		</Point>
@@ -1169,7 +1169,7 @@
 			<range>130.7367837726815</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8731314704828641,41.65253984806376,213.2705736578932</coordinates>
 		</Point>
@@ -1186,7 +1186,7 @@
 			<range>77.51436367163478</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8816884078056964,41.6523613766062,230.0854795875829</coordinates>
 		</Point>
@@ -1203,7 +1203,7 @@
 			<range>120.7491737781675</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8717843080791732,41.65288934696029,214.1495195363277</coordinates>
 		</Point>
@@ -1220,7 +1220,7 @@
 			<range>447.7408315297362</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8822735920511671,41.65469927226661,204.3663898351485</coordinates>
 		</Point>
@@ -1237,7 +1237,7 @@
 			<range>119.084407937753</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.88254211289163,41.65396974962495,213.3245982257813</coordinates>
 		</Point>
@@ -1254,7 +1254,7 @@
 			<range>291.4994521879635</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.882979990799353,41.65632801438829,200.9886923994568</coordinates>
 		</Point>
@@ -1271,7 +1271,7 @@
 			<range>576.0725105832535</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.883978348433776,41.65205678995567,207.8433026417657</coordinates>
 		</Point>
@@ -1288,7 +1288,7 @@
 			<range>603.6236765870127</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8837998534696268,41.65402642542269,214.5772383437847</coordinates>
 		</Point>
@@ -1305,7 +1305,7 @@
 			<range>239.5867518715386</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.886844199447766,41.65200641457935,223.2828619815204</coordinates>
 		</Point>
@@ -1322,7 +1322,7 @@
 			<range>346.7366546461562</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8807986238001508,41.6523686459761,208.0151046759275</coordinates>
 		</Point>
@@ -1339,7 +1339,7 @@
 			<range>368.6066202052461</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8798760992391885,41.6521511160287,214.9875074575887</coordinates>
 		</Point>
@@ -1356,7 +1356,7 @@
 			<range>126.9598548914109</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8805706214576547,41.65237375811359,206.0752222504449</coordinates>
 		</Point>
@@ -1373,7 +1373,7 @@
 			<range>386.5146301073764</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8777814612328139,41.65332002445002,204.3063299202612</coordinates>
 		</Point>
@@ -1390,7 +1390,7 @@
 			<range>256.2239571783721</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.875899161110365,41.6514101274602,207.3846093083488</coordinates>
 		</Point>
@@ -1407,7 +1407,7 @@
 			<range>412.7033009327715</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8741306228271251,41.6505836042762,205.4790182033636</coordinates>
 		</Point>
@@ -1424,7 +1424,7 @@
 			<range>850.0625612228762</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8846236656449435,41.64839005646614,209.8572714813012</coordinates>
 		</Point>
@@ -1441,7 +1441,7 @@
 			<range>520.3090143763984</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8847198683984969,41.65013211592253,210.4936770320327</coordinates>
 		</Point>
@@ -1458,7 +1458,7 @@
 			<range>1403.485504514974</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8695485040745776,41.65830365147114,213.4332122122727</coordinates>
 		</Point>
@@ -1475,7 +1475,7 @@
 			<range>1378.559757901094</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.87847672680337,41.65680449582418,253.7598302129699</coordinates>
 		</Point>
@@ -1492,7 +1492,7 @@
 			<range>1402.360649262846</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8967413424573367,41.65627398539262,212.2402328024517</coordinates>
 		</Point>
@@ -1509,7 +1509,7 @@
 			<range>144.1763147614438</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8740375344503482,41.65259694305156,212.4186127394689</coordinates>
 		</Point>
@@ -1526,7 +1526,7 @@
 			<range>525.235969382702</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8780364977319932,41.65064915082095,219.4445334256211</coordinates>
 		</Point>
@@ -1543,7 +1543,7 @@
 			<range>489.0055804570875</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8756598307778429,41.65472453793645,230.3553249182767</coordinates>
 		</Point>
@@ -1560,7 +1560,7 @@
 			<range>907.8161324659595</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8821989429364374,41.65082178847297,208.0028691018291</coordinates>
 		</Point>
@@ -1577,7 +1577,7 @@
 			<range>649.5151378985611</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_043909649843FD2990BF</styleUrl>
+		<styleUrl>#__managed_style_13C5F4C1BB44015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8842293007988045,41.6518499335522,207.5008871383922</coordinates>
 		</Point>
@@ -1594,7 +1594,7 @@
 			<range>1223.491049198929</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_043909649843FD2990BF</styleUrl>
+		<styleUrl>#__managed_style_13C5F4C1BB44015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.9125978016824754,41.65480974205391,222.8741710381526</coordinates>
 		</Point>
@@ -1611,7 +1611,7 @@
 			<range>45.38917955582292</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_043909649843FD2990BF</styleUrl>
+		<styleUrl>#__managed_style_13C5F4C1BB44015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8914987349661474,41.65820997314023,199.8351554283216</coordinates>
 		</Point>
@@ -1628,7 +1628,7 @@
 			<range>805.3186692108286</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_043909649843FD2990BF</styleUrl>
+		<styleUrl>#__managed_style_13C5F4C1BB44015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8938542373610825,41.65501721944571,207.7060627087805</coordinates>
 		</Point>
@@ -1645,7 +1645,7 @@
 			<range>282.3717427184965</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8723779508380636,41.65139505421003,201.8335984083176</coordinates>
 		</Point>
@@ -1662,7 +1662,7 @@
 			<range>473.118912172722</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8717697712262718,41.64986471563493,205.3367132392036</coordinates>
 		</Point>
@@ -1679,7 +1679,7 @@
 			<range>349.0969686545577</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_043909649843FD2990BF</styleUrl>
+		<styleUrl>#__managed_style_13C5F4C1BB44015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8901195189396505,41.65022477275613,210.6656443395668</coordinates>
 		</Point>
@@ -1696,7 +1696,7 @@
 			<range>289.7841939473438</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8734397489509871,41.6506004335263,211.1451095113746</coordinates>
 		</Point>
@@ -1713,7 +1713,7 @@
 			<range>989.283725428395</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_043909649843FD2990BF</styleUrl>
+		<styleUrl>#__managed_style_13C5F4C1BB44015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8825135667226014,41.64845279289071,207.2523668457601</coordinates>
 		</Point>
@@ -1730,7 +1730,7 @@
 			<range>1301.003616606613</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_043909649843FD2990BF</styleUrl>
+		<styleUrl>#__managed_style_13C5F4C1BB44015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8846996843721866,41.64739356290989,220.6800379768922</coordinates>
 		</Point>
@@ -1747,7 +1747,7 @@
 			<range>1301.003616606613</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_043909649843FD2990BF</styleUrl>
+		<styleUrl>#__managed_style_13C5F4C1BB44015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8853484754967611,41.64619963391302,210.796719181075</coordinates>
 		</Point>
@@ -1764,7 +1764,7 @@
 			<range>1750.404381447297</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_043909649843FD2990BF</styleUrl>
+		<styleUrl>#__managed_style_13C5F4C1BB44015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8777678365028896,41.64741251151186,210.4919326969957</coordinates>
 		</Point>
@@ -1781,7 +1781,7 @@
 			<range>73.57418336927367</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8833912364956598,41.65489945315756,205.91369895535</coordinates>
 		</Point>
@@ -1798,7 +1798,7 @@
 			<range>808.1029478667188</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8864091244947514,41.64920388265557,215.8691176848168</coordinates>
 		</Point>
@@ -1815,7 +1815,7 @@
 			<range>292.6196719202198</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8773036876349294,41.65039244458176,204.2734122841887</coordinates>
 		</Point>
@@ -1832,7 +1832,7 @@
 			<range>178.8084227904073</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.881699966124958,41.65756775209237,199.9347850436644</coordinates>
 		</Point>
@@ -1849,7 +1849,7 @@
 			<range>1423.949470541702</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8832459385948088,41.63424204344098,237.0559132112104</coordinates>
 		</Point>
@@ -1866,7 +1866,7 @@
 			<range>332.5977164191136</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.884981263727479,41.63327223643775,237.9371499726759</coordinates>
 		</Point>
@@ -1883,7 +1883,7 @@
 			<range>3002.122872644104</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8851659113757904,41.6287259261474,262.6020649654045</coordinates>
 		</Point>
@@ -1900,7 +1900,7 @@
 			<range>1128.481341192964</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8729332078258423,41.62322766187378,235.2016262260228</coordinates>
 		</Point>
@@ -1917,7 +1917,7 @@
 			<range>603.4299582115636</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.9091983550597271,41.62902851473754,241.2423985714956</coordinates>
 		</Point>
@@ -1934,7 +1934,7 @@
 			<range>169.5747916918663</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8742012870305638,41.65011309999665,211.8881158723641</coordinates>
 		</Point>
@@ -1951,7 +1951,7 @@
 			<range>910.6947903064429</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8802399981619335,41.66661424004086,198.1125886755346</coordinates>
 		</Point>
@@ -1968,7 +1968,7 @@
 			<range>370.1747934003288</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8780513746573848,41.65370779442613,203.448475508706</coordinates>
 		</Point>
@@ -1985,7 +1985,7 @@
 			<range>596.6156049341953</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8767294307729467,41.65523517587199,201.6679754282125</coordinates>
 		</Point>
@@ -2002,7 +2002,7 @@
 			<range>235.8896698200624</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8762190768065092,41.65532014734819,201.0988788143265</coordinates>
 		</Point>
@@ -2019,7 +2019,7 @@
 			<range>358.4478088730611</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8812160061259722,41.65733181543743,202.3965652969366</coordinates>
 		</Point>
@@ -2036,7 +2036,7 @@
 			<range>941.3367818952247</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8800775253110504,41.65935948510827,194.4659715051084</coordinates>
 		</Point>
@@ -2053,7 +2053,7 @@
 			<range>641.3473982393771</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8740826274182778,41.65923799025055,219.0043931705833</coordinates>
 		</Point>
@@ -2070,7 +2070,7 @@
 			<range>529.7592169633572</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8741560112785662,41.65828680767729,202.3285950685508</coordinates>
 		</Point>
@@ -2087,7 +2087,7 @@
 			<range>2356.05897200061</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8761135259008335,41.66081720120949,209.9677129700089</coordinates>
 		</Point>
@@ -2104,7 +2104,7 @@
 			<range>2355.680342737469</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8696349681291038,41.65995491745944,226.5598076985156</coordinates>
 		</Point>
@@ -2121,7 +2121,7 @@
 			<range>821.995230081375</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8998316855623034,41.65224564618941,209.1243441025368</coordinates>
 		</Point>
@@ -2138,7 +2138,7 @@
 			<range>2595.345805736433</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.9046191101666001,41.65505810916716,212.3629150881396</coordinates>
 		</Point>
@@ -2155,7 +2155,7 @@
 			<range>262.7761718069814</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8737449628679173,41.65034603032807,216.1635343533507</coordinates>
 		</Point>
@@ -2172,7 +2172,7 @@
 			<range>629.0237295941915</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8748680597796876,41.65158301233312,219.1084398161823</coordinates>
 		</Point>
@@ -2189,7 +2189,7 @@
 			<range>238.8114843505537</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_009623FDB043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_0F5F7CE80044015091BB</styleUrl>
 		<Point>
 			<coordinates>-0.8832512069869214,41.64883035142798,210.0212647213775</coordinates>
 		</Point>
@@ -2206,7 +2206,7 @@
 			<range>724.0166570182191</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8689330750577295,41.64782593907669,201.2154381494986</coordinates>
 		</Point>
@@ -2223,7 +2223,7 @@
 			<range>542.2129582961497</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8842061933249201,41.6542521817578,203.2036930538289</coordinates>
 		</Point>
@@ -2240,7 +2240,7 @@
 			<range>455.315410066105</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8699048114745322,41.65261018917951,199.9792715965336</coordinates>
 		</Point>
@@ -2257,7 +2257,7 @@
 			<range>528.0494981689844</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.8865233506515346,41.65614391376242,202.8134003866953</coordinates>
 		</Point>
@@ -2274,7 +2274,7 @@
 			<range>149.8537372574174</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8820312962790511,41.65311389974891,204.2728283045979</coordinates>
 		</Point>
@@ -2291,7 +2291,7 @@
 			<range>701.7758962245717</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_026787E66843FD2990BB</styleUrl>
+		<styleUrl>#__managed_style_09A461F92B44015091B8</styleUrl>
 		<Point>
 			<coordinates>-0.872159386984358,41.64946549830791,203.3182191983222</coordinates>
 		</Point>
@@ -2308,7 +2308,7 @@
 			<range>98.2693592247233</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8823465381841111,41.65413284302744,204.6189508063914</coordinates>
 		</Point>
@@ -2325,7 +2325,7 @@
 			<range>887.7992159756832</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8775815888484007,41.64893236240695,203.7595317654146</coordinates>
 		</Point>
@@ -2342,7 +2342,7 @@
 			<range>257.4103026016019</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8759197657734807,41.65566478042471,206.3211501800818</coordinates>
 		</Point>
@@ -2359,9 +2359,77 @@
 			<range>259.3547872998897</range>
 			<altitudeMode>absolute</altitudeMode>
 		</LookAt>
-		<styleUrl>#__managed_style_1B72248A9043FD2990BE</styleUrl>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
 		<Point>
 			<coordinates>-0.8748015192276892,41.65033683451238,207.7586989350719</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="051D8ADF24440142A62C">
+		<name>Segunda paralela</name>
+		<LookAt>
+			<longitude>-0.8717075349071635</longitude>
+			<latitude>41.64523988763703</latitude>
+			<altitude>209.8368753579638</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00075926279446</gx:fovy>
+			<range>3157.196587707731</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
+		<Point>
+			<coordinates>-0.868384893882137,41.64585457696535,203.0327454644705</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0980CD54154401492F81">
+		<name>Primera paralela</name>
+		<LookAt>
+			<longitude>-0.8731939581038117</longitude>
+			<latitude>41.64339537567587</latitude>
+			<altitude>223.6020476510568</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00075926279446</gx:fovy>
+			<range>1865.794894253486</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
+		<Point>
+			<coordinates>-0.8725409762337166,41.64341906208997,211.8308194193665</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="000D7E4D4A44014994E0">
+		<name>Tercera paralela</name>
+		<LookAt>
+			<longitude>-0.8761033234309445</longitude>
+			<latitude>41.64491578981042</latitude>
+			<altitude>212.757353168793</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00075926279446</gx:fovy>
+			<range>3212.54469497886</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
+		<Point>
+			<coordinates>-0.877525957183346,41.64511866294938,209.1135935315457</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07C93F9C4444014D2129">
+		<name>Camino de Monzalbarba</name>
+		<LookAt>
+			<longitude>-0.9017222662254254</longitude>
+			<latitude>41.6595683795093</latitude>
+			<altitude>215.3484848129907</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00075926279446</gx:fovy>
+			<range>4921.749132066617</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1907DF151C44015091B9</styleUrl>
+		<Point>
+			<coordinates>-0.9124844962375089,41.66299583238995,197.0122201610283</coordinates>
 		</Point>
 	</Placemark>
 </Document>

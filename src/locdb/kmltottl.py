@@ -116,7 +116,7 @@ def actualizar_rdf_desde_kml(ruta_kml, ruta_ttl='../../data_zaragoza/lugares.ttl
 
     for lugar in lugares_kml:
         nombre = lugar['name']
-        nombre_norm = nombre.strip().lower()
+        nombre_norm = nombre.strip()
 
         if nombre_norm in labels_existentes:
             #print(nombre_norm)

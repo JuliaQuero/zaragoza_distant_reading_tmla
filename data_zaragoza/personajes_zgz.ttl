@@ -96,7 +96,7 @@
 	:tieneVeracidad :Historico ;
 	:tieneAfiliacion :Espanol .
 
-:Sitiadores a :Grupo ;
+:Sitiadores a :Generico ;
 	rdfs:label "Sitiadores"@es ;
 	skos:altLabel "Franceses"@es, "Gabachos"@es, "enemigo"@es ;
 	:tieneVeracidad :Historico ;
@@ -487,14 +487,14 @@
 	:tieneVeracidad :Historico ;
 	:tieneAfiliacion :Espanol .
 
-:Capitan_San_Pedro a :Individuo ;
+:Capitan_San_Pedro a :Generico ;
 	rdfs:label "Capitán de los voluntarios de las Peñas de San Pedro"@es ;
 	skos:altLabel "los jefes"@es ;
 	rdfs:comment "Salían distintos comandantes para varios cuerpos según el día. No sale en Ibieca el nombre del capitán de los voluntarios en particular."@es ;
 	:tieneVeracidad :Historico ;
 	:tieneAfiliacion :Espanol .
 
-:Jefes_Extremadura a :Grupo ;
+:Jefes_Extremadura a :Generico ;
 	rdfs:label "los jefes del batallón de Extremadura"@es ;
 	:tieneVeracidad :Historico ;
 	:tieneAfiliacion :Espanol .
@@ -518,13 +518,13 @@
 	:tieneVeracidad :Historico ;
 	:tieneAfiliacion :Espanol .
 
-:Ingenieros_Zgz a :Grupo ;
+:Ingenieros_Zgz a :Generico ;
 	rdfs:label "Ingenieros zaragozanos"@es ;
 	skos:altLabel "Ingenieros de Zaragoza"@es, "Ingenieros"@es, "Ingenieros aliados"@es ;
 	:tieneVeracidad :Historico ;
 	:tieneAfiliacion :Espanol .
 	
-:Ingenieros_Franc a :Grupo ;
+:Ingenieros_Franc a :Generico ;
 	rdfs:label "Ingenieros franceses"@es ;
 	skos:altLabel "Cuadrilla de ingenieros franceses"@es ;
 	:tieneVeracidad :Historico ;
@@ -794,7 +794,7 @@
 
 :Hombre a :Generico ;
 	rdfs:label "Hombre"@es;
-	skos:altLabel "Compañía Montoria"@es ;
+	skos:altLabel "Hombres"@es, "Jóvenes"@es, "Jóven"@es, "Compañía Montoria"@es ;
 	:tieneVeracidad :Ficticio ;
 	:tieneAfiliacion :Espanol .
 
@@ -820,9 +820,15 @@
 	:tieneVeracidad :Ficticio ;
 	:tieneAfiliacion :Espanol .
 
+:Madre_Manuela a :Individuo ;
+	rdfs:label "Madre de Manuela Sancho"@es ;
+	skos:altLabel "Una anciana"@es ;
+	:tieneVeracidad :Historico ;
+	:tieneAfiliacion :Espanol .
+
 :Mujer a :Generico ;
 	rdfs:label "Mujer"@es;
-	skos:altLabel "Compañía Manuela Sancho"@es ;
+	skos:altLabel "Mujeres,"@es, "Compañía Manuela Sancho"@es ;
 	:tieneVeracidad :Ficticio ;
 	:tieneAfiliacion :Espanol .
 
@@ -842,12 +848,6 @@
 	rdfs:label "Monjas"@es ;
 	skos:altLabel "monjas"@es ;
 	:tieneVeracidad :Ficticio ;
-	:tieneAfiliacion :Espanol .
-
-:Madre_Manuela a :Individuo ;
-	rdfs:label "Madre de Manuela Sancho"@es ;
-	skos:altLabel "Anciana"@es ;
-	:tieneVeracidad :Historico ;
 	:tieneAfiliacion :Espanol .
 
 # --- Individuos sin nombre que aparecen pocas veces ---

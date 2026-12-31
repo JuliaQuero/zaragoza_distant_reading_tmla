@@ -49,7 +49,7 @@ urlcolor=black]{hyperref}
 	{\Large Author:} Julia Quero Pérez\par
 	Contact: \texttt{julia.queroperez01@icatt.it} \par % as feedback channel
 	\vspace{2cm}
-    \textbf{Version: }0.4
+    \textbf{Version: }0.5
     \vfill
     {\Large \today \par}
 \end{titlepage}
@@ -334,6 +334,33 @@ para en el posterior tratamiento
 de los datos interesa distinguir entre personajes franceses y españoles, 
 e históricos y ficticios, respectivamente.
 
+Para enlazar a personajes genéricos, habrá que usar el personaje más
+específico que mejor se ajuste al texto del libro, siendo estos por
+orden de mayor a menor especificidad, uno por línea:
+\begin{itemize}
+		\item Ingenieros franceses. Cuadrilla de ingenieros francesses.
+		\item Sitiadores. Franceses, gabachos, enemigo.
+		\item Persona francesa. Francés.
+		\item Capitán de los voluntarios de las Peñas de San Pedro.
+		\item Los jefes del batallón de Extremadura.
+		\item Ingenieros zaragozanos, aliados.
+		\item Amigas de María Candiola.
+		\item Los deudores de Jerónimo Candiola.
+		\item Defensores. Comapñías de varios regimientos, si no especifican batallón.
+		\item Enfermos, enfermo, enferma, enfermas.
+		\item Muertos, muerta, muerto, muertas.
+		\item Heridos, herido, herida, heridas.
+		\item Monjas.
+		\item Frailes.
+		\item Anciana, ancianas, una vieja.
+		\item Anciano, ancianos, un viejo.
+		\item Chiquillos, niños.
+		\item Hombre. Hombres, jóven, jóvenes, acompañantes, criados.
+		\item Mujer. Mujeres, acompañantes.
+		\item Paisanos. Zaragozanos, españoles, ciudadanos, el pueblo, las familias, cualquier grupo de paisanos que apoyen activamente la realizando alguna acción, nunca la mención como colectivo.
+		\item Persona española. Español.
+\end{itemize}
+
 \subsubsection{Menciones genéricas}
 \label{ss:gen}
 Además de personas individuales, consideramos, al poder situarse, a las 
@@ -441,8 +468,8 @@ cuyo uso y descripción detallamos en la Tabla \ref{tab:armas}.
 \end{table}
 
 La selección de texto es análoga al caso de \ref{ss:gen}.
-Se ha de anotar el armamento sólo cuando es utilizado, no cuando es descrito
-en baterías ni similar.
+Se ha de anotar el armamento sólo cuando es \textbf{utilizado}, 
+no cuando es descrito en baterías ni similar.
 
 \subsubsection{Otros casos}
 No se anotarán las alusiones a personajes religiosos que formen parte de
@@ -507,8 +534,12 @@ resto de clasificaciones se recoge en la Tabla \ref{tab:spacelabels}.
 \end{table}
 
 Para anotar lugares seguimos las reglas análogas a \ref{ss:tropa}.
-Sobre qué anotar como localización, se eligirá la referencia que mejor 
+Sobre qué anotar como localización, se elegirá la referencia que mejor 
 identifique la casa o estancia en la que están los personajes en conjunto.
+
+La granularidad de los espacios a considerar es aproximadamente el de un
+edificio, sin diferenciarse entre más espacios cuando no hay más puntos que
+los distingan (como las partes de una paralela del frente francés).
 
 %\subsubsection{Ejemplos de anotación de LOC y \texttt{L\_link}}
 %
@@ -630,11 +661,15 @@ Las características de un SIT son:
 		\item S\_que. Tipo de labor realizada. 
 		\item S\_novelesco. Flag con valor falso si los hechos son históricos
 				de forma contrastada por el autor o para aportar una visión
-				de la situación histórica del sitio. 
+				de la situación histórica del sitio. Solo será verdadero si
+				la situación apoya a la trama novelesca y la acción
+				es realizada o recibida por personajes ficticios principales.
 \end{itemize}
 
 Sobre el tipo de labor realizado en la situación, distinguimos estos tipos:
 \begin{itemize}
+		\item celebrar.
+				PER involucradas en la SIT realizan actividades para expresar su alegría o esperanza con el futuro del sitio, como bailar la jota.
 		\item comer.
 				El personaje PER (quien) se alimenta a uno mismo durante el TIMEX (cuando) de la situación SIT.
 		\item cuidar\_enfermos.
@@ -658,19 +693,44 @@ Sobre el tipo de labor realizado en la situación, distinguimos estos tipos:
 		\item llevar\_municion.
 				PER unida a la SIT lleva munición a los soldados o a cualquier parte de la ciudad.
 		\item luchar.
-				PER relacionado con SIT batalla cuerpo a cuerpo, o mina o realiza labores ofensivas o defensivas en frentes de batalla.
+				PER relacionado con SIT batalla cuerpo a cuerpo, o mina o realiza labores ofensivas o defensivas en frentes de batalla. Estar posicionado en el frente de batalla no es luchar, es posicion.
 		\item morir.
 				PER relacionado con esta SIT muere. No confundir con estar\_muerto, para gente ya muerta o nombrar a los cadáveres.
 		\item posicion.
 				Tipo neutro de situación SIT que no se refiere a ninguna de las actividades restantes, como ir a hablar con tu amada en su jardín.
 		\item religiosa.
-				PER unida a SIT realiza una labor religiosa como dar la extremaunción, dar misa, confesar, etc. Acudir a oír misa no es una labor religiosa.
+				PER unida a SIT realiza una labor religiosa como dar la extremaunción, dar misa, confesar, etc. También acudir a oír misa o rezar con carácter religioso por el futuro del sitio o sus defensores es una labor religiosa.
 \end{itemize}
 Ha de elegirse el que mejor se ajuste a la situación, utilizando posición
 como el por defecto cuando no se realiza ninguna de las labores especificadas.
-En el caso de describirse una posición seguida de una labor concreta para los
-mismos personajes en el mismo espacio y tiempo, se anotará solo la labor
-concreta.
+En el caso de describirse en el mismo párrafo una posición seguida de una 
+labor concreta para los mismos personajes en el mismo espacio y tiempo, 
+se anotará solo la labor concreta.
+
+En ningún caso ha de repetirse en el mismo capítulo una anotación de una SIT
+en la que coincidan tanto S\_cuando como S\_donde como S\_que como S\_quien,
+sin que haya cambiado en ninguna anotación intermedia la labor de
+ninguno de sus personajes.
+Si hubiera más de una mención idéntica en este sentido, con anotar la 
+primera aparición es suficiente. 
+Si S\_que es distinto para alguno o todos los personajes, sí que se han de 
+anotar las situaciones correspondientes.
+
+De cara a elegir al personaje involucrado en la situación, en caso de una
+escena de lucha, ha de escogerse, tomando como referencia la oración en la
+que se marca la situación:
+\begin{itemize}
+		\item El Armamento. Cuando se describe el destino del proyectil 
+				(dónde caen las bombas o las balas). 
+		\item El Individuo o Grupo, si aparecen mencionados o correferenciados con pronombres y demás.
+		\item El Generico, si aparece específicamente mencionado en la oración 
+				con algunas de las palabras que lo describen. Si aparece
+				mencionado con pronombres (``aquellos'', ``algunos''), se
+				escogerá el Generico cuando se describa el origen del
+				proyectil y el Armamento cuando se describa el destino del
+				proyectil (si compete, si la lucha es de arma blanca, será el
+				Generico).
+\end{itemize}
 
 % TODO PARA TODOS LOS DE ARRIBA:::
 %Should include:
