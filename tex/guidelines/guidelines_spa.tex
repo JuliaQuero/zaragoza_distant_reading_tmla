@@ -291,6 +291,7 @@ Si tampoco apareciera ningún grupo al que pertenece, entonces se marcaría
 el texto sobre el verbo en primera persona si es orador o está incluido en 
 la oración de algún orador, preferentemente el verbo de la
 situación o el más cercano a la situación.
+No se marcarán pronombres ni determinantes.
 
 Además de personas individuales, consideramos una definición más amplia de
 personaje y decidimos anotar otros elementos que pueden situarse.
@@ -384,6 +385,11 @@ sin adjetivos ni artículos ni numerales:
 		\item ``columnas \textbf{francesas}''
 \end{itemize}
 
+Las menciones genéricas se entienden que hacen referencia tanto a individuos
+como grupos, por lo que aunque se especifique el número de componentes del
+grupo de personajes genéricos (como ``dos \textbf{mujeres} con dos fusiles'')
+solo se creará una anotación.
+
 \subsubsection{Personajes recurrentes sin nombre}
 \label{ss:noname}
 Ocurre en un par de ocasiones en la novela, que se narra en más de una
@@ -406,6 +412,11 @@ Por ejemplo, ``Los \textbf{voluntarios de Borbón}, \textbf{de Castilla},
 [...] y \textbf{el provincial de Soria}: 
 los \textbf{cazadores de Fernando VII}, el \textbf{regimiento de Murcia} y 
 otros cuerpos que no recuerdo, rompieron el fuego''. % (Capítulo 6).
+
+Cuando se mencione un batallón al que sabemos que pertenece un personaje
+ficticio de la novela, si dicho personaje no tuviera ninguna referencia
+inconfundible en el texto, se creará sobre el mismo texto de la tropa una
+anotación con el enlace de la base de datos a la instancia de dicho personaje.
 
 \subsubsection{Alusiones a la Virgen del Pilar} %si quitamos menciones, dejar solo la imagen en la basílica
 \label{ss:pilarica}
@@ -534,8 +545,21 @@ resto de clasificaciones se recoge en la Tabla \ref{tab:spacelabels}.
 \end{table}
 
 Para anotar lugares seguimos las reglas análogas a \ref{ss:tropa}.
-Sobre qué anotar como localización, se elegirá la referencia que mejor 
-identifique la casa o estancia en la que están los personajes en conjunto.
+Sobre qué anotar como localización, seguiremos el siguiente criterio de 
+mayor a menor prioridad:
+\begin{itemize}
+		\item Si en la misma oración que la situación apareciera una
+				referencia inconfundible de la ubicación (por ejemplo,
+				``la calle Pabostre'') lo marcaremos como localización.
+		\item Si en la misma oración que la situación aparece una referencia
+				a la ubicación, utilizando sustantivos, que por el contexto se
+				conozca la ubicación, lo marcaremos como localización.
+		\item Si la única referencia en la oración en la que marcamos la
+				situación del lugar es un adverbio (por ejemplo, ``allí''),
+				entonces anotaremos como localización 
+				la referencia inconfundible de la ubicación más cercana a 
+				la oración, prefiriendo las que aparezcan antes que esta.
+\end{itemize}
 
 La granularidad de los espacios a considerar es aproximadamente el de un
 edificio, sin diferenciarse entre más espacios cuando no hay más puntos que
@@ -551,13 +575,12 @@ los distingan (como las partes de una paralela del frente francés).
 Las expresiones temporales a anotar son las referentes a fechas y horas,
 ignorando expresiones relativas a duración (``tres días''), % TODO ground ex
 o eventos periódicos (``cada día'').
-Para marcar su tipo utilizamos la característica \texttt{T\_type}, que puede
-tomar valor \texttt{DATE} o \texttt{TIME}, y para marcar el valor usamos
+Para marcar su valor usamos
 un subconjunto de la notación normalizada de TIMEX3 y ciertos valores fuzzy
-específicos del caso de estudio (relativos a los sitios), 
+específicos del caso de estudio (relativos a los sitios de Zaragoza), 
 en la característica \texttt{T\_value}.
 
-El formato estándar para un valor temporal de tipo \texttt{TIME} (hora), que 
+El formato estándar para un valor temporal, que 
 suponemos siempre expresado en la zona horaria de Zaragoza, es 
 YYYY-MM-DDTHH:NN, donde Y son los dígitos para el año, M son los dígitos del
 día del mes, D son los dígitos del día, H son los dígitos de la hora y
@@ -593,13 +616,11 @@ Si no se conociera parte de esta
 información se enmascara con la letra ``X''. Por ejemplo, ``una tarde de
 septiembre de 1808'' sería 1808-09-XXTAF. (ver cap 5)
 
-Las expresiones de tipo \texttt{DATE} (día)
-siguen el formato análogo
-YYYY-MM-DD, donde Y son los dígitos para el año, M son los dígitos del
-día del mes y D son los dígitos del día, admitiendo también el 
-enmascaramiento. Pueden anotarse expresiones temporales superiores acortando
-la expresión general, obteniendo meses (1808-09), años (1808) y décadas (180),
-siguiendo el ejemplo anterior.
+Pueden anotarse expresiones temporales superiores acortando
+la expresión general, obteniendo 
+días (1808-12-21, ``el 21 de diciembre de 1808''), 
+meses (1808-09, ``septiembre de 1808''), años (1808) y 
+décadas (180, ``la primera década del siglo XIX'').
 
 Las estaciones del año se pueden anotar con YYYY-EE, donde Y son los dígitos
 para el año y EE representa el código de la estación, entre SP para primavera,
@@ -620,13 +641,25 @@ Zaragoza:
 				(21 de febrero de 1809 en adelante).
 \end{itemize}
 
-Evitar anotar expresiones como ``más tarde'', o ``mientras'', que no aportan
-información más específica ni información nueva, respectivamente.
-
-Sobre el \textbf{span}: coged hora entera, como ``las diez'', 
+Sobre el \textbf{span}: coged hora entera, como ``las diez de la noche'', 
 en vez de solo ``diez'',
 y ``al amanecer'' en vez de solo ``amanecer'', también incluyendo la 
 preposición si está articulada.
+
+Evitar anotar expresiones como ``más tarde'', o ``mientras'', que no aportan
+información más específica ni información nueva, respectivamente.
+Todas las expresiones temporales a anotar han de expresar explícitamente 
+la información temporal anotada dentro del contexto del libro. Es decir, 
+podemos deducir que estamos en 1808 si en otro capítulo se menciona para
+anotar ``el último día del año'' como 1808-12-31, pero no
+podemos utilizar conocimientos históricos sobre los sitios de Zaragoza para
+inferir ``los franceses tomaron el Arrabal'' como 1809-02-18. Además, esta
+última expresión no denota explícitamente ningún día ni parte de una fecha.
+
+En caso de no encontrarse ninguna expresión temporal en todo el capítulo, se
+creará de manera excepcional sobre el número del capítulo una anotación de
+tipo TIMEX con la fecha en la que se suceden la mayoría de los eventos del
+capítulo, como se recoge en el archivo dates.jsonl.
 
 \subsubsection{Casos extremos y proceso de toma de decisiones}
 Decidir fechas: se pone a disposición del anotador la fecha en la que se
@@ -674,8 +707,6 @@ Sobre el tipo de labor realizado en la situación, distinguimos estos tipos:
 				El personaje PER (quien) se alimenta a uno mismo durante el TIMEX (cuando) de la situación SIT.
 		\item cuidar\_enfermos.
 				Labor humanitaria de cuidar enfermos de tisis o heridos por la guerra realizada por el personaje PER unido a la SIT.
-		\item curar\_heridos.
-				Labor humanitaria de atención, curación y cuidado de heridos realizada por el personaje PER unido a la SIT.
 		\item destruir\_lugar.
 				Acción destructiva que tiene como efecto la destrucción del lugar LOC.
 		\item enfermar.
